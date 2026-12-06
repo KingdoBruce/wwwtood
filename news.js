@@ -26,6 +26,30 @@ if (randomPosts) {
   randomPosts.replaceChildren(...selected);
 }
 
+const tagCloud = document.querySelector('.sidebar-tags .tag-cloud');
+if (tagCloud) {
+  const tags = [...tagCloud.children];
+  const fitTagRows = () => {
+    for (const tag of tags) tag.hidden = false;
+    const rows = [];
+    const overflow = tags.filter(tag => {
+      const top = tag.offsetTop;
+      if (!rows.includes(top)) rows.push(top);
+      return rows.length > 3;
+    });
+    for (const tag of overflow) tag.hidden = true;
+  };
+  let previousWidth = -1;
+  new ResizeObserver(entries => {
+    const width = entries[0].contentRect.width;
+    if (width !== previousWidth) {
+      previousWidth = width;
+      fitTagRows();
+    }
+  }).observe(tagCloud);
+  fitTagRows();
+  document.fonts.ready.then(fitTagRows);
+}
 const sidebar = document.querySelector('.meteor-home .news-columns > .news-sidebar');
 if (sidebar) {
   const updateSidebarHeight = () => {
