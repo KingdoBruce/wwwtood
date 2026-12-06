@@ -43,53 +43,31 @@ const carousel = document.querySelector('[data-carousel]');
 const controls = carousel?.querySelector('.news-controls');
 if (controls) {
   const slides = [...carousel.querySelectorAll('.news-slide')];
-  const selectors = [...controls.querySelectorAll('[data-slide]')];
-  const pause = controls.querySelector('[data-pause]');
   const progress = controls.querySelector('.news-progress span');
-  const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  const duration = 7000;
+  const duration = 3000;
   let current = 0;
   let elapsed = 0;
   let tick = performance.now();
-  let paused = motion.matches;
-
-  function updatePause() {
-    pause.textContent = paused ? carousel.dataset.play : carousel.dataset.pauseLabel;
-  }
   function show(index) {
     current = (index + slides.length) % slides.length;
     elapsed = 0;
-    progress.style.transform = 'scaleX(0)';
+    progress.style.transform = 'scaleX(' + ((current + 1) / slides.length) + ')';
     for (const [i, slide] of slides.entries()) {
       const active = i === current;
       slide.classList.toggle('is-current', active);
       slide.inert = !active;
-      if (active) selectors[i].setAttribute('aria-current', 'true');
-      else selectors[i].removeAttribute('aria-current');
     }
   }
-  for (const button of selectors) button.addEventListener('click', () => show(Number(button.dataset.slide)));
   for (const button of controls.querySelectorAll('[data-step]')) {
     button.addEventListener('click', () => show(current + Number(button.dataset.step)));
   }
-  pause.addEventListener('click', () => {
-    paused = !paused;
-    updatePause();
-  });
-  motion.addEventListener('change', () => {
-    if (motion.matches) {
-      paused = true;
-      updatePause();
-    }
-  });
-  updatePause();
+  show(0);
   controls.hidden = false;
   setInterval(() => {
     const now = performance.now();
-    if (!paused && !document.hidden && !carousel.matches(':hover, :focus-within')) {
+    if (!document.hidden && !carousel.matches(':hover, :focus-within')) {
       elapsed += Math.min(now - tick, 120);
       if (elapsed >= duration) show(current + 1);
-      else progress.style.transform = 'scaleX(' + (elapsed / duration) + ')';
     }
     tick = now;
   }, 50);
