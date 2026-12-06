@@ -15,27 +15,35 @@
 <header class="wrap masthead">
 
 <a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<div class="brand-copy"><strong>拾光集</strong><span>独立科技博客</span></div>
 <nav aria-label="主导航">
+
 
 <a href="/">首页</a>
 
-<a href="/topics/">主题</a>
+
+<a href="/posts/" aria-current="true">文章</a>
+
+
+<a href="/topics/">分类</a>
+
 
 <a href="/tags/">标签</a>
 
-<a href="/posts/">归档</a>
+
+<a href="/search/">搜索</a>
+
 
 <a href="/about/">关于</a>
 
 </nav>
 <div class="masthead-actions">
-<a class="search-link" href="/search/">搜索 <span aria-hidden="true">↗</span></a>
 
 
 
 
 
-<a class="language-link" lang="en" data-language="en" href="/en/posts/qwen4-local/?lang=en">English</a>
+<div class="language-control"><span aria-current="true">中文</span><a class="language-link" aria-label="English" lang="en" data-language="en" href="/en/posts/qwen4-local/?lang=en">EN</a></div>
 
 </div>
 </header>
@@ -46,10 +54,18 @@
 <h1>Qwen4 发布：激活参数少，为什么本地运行仍吃内存？</h1>
 <p>从模型权重、上下文缓存和量化三个角度理解新一代开放权重模型。</p>
 
-<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/topics/ai/">AI 热点</a></div>
+<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span><a href="/topics/ai/">AI 热点</a></div>
 
 </header>
-<div class="reading-grid">
+
+<div class="reading-grid has-toc">
+<aside class="toc"><h2>本文目录</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#激活开销和加载开销是两笔账">激活开销和加载开销是两笔账</a></li>
+    <li><a href="#怎么判断它适不适合自己的机器">怎么判断它适不适合自己的机器</a></li>
+    <li><a href="#来源">来源</a></li>
+  </ul>
+</nav></aside>
 <div class="prose"><p>12 月 4 日，Qwen 团队发布 Qwen4-35B-A3B。官方模型卡给出了约 350 亿总参数、每个 token 约 30 亿激活参数，以及约百万 token 的原生上下文。vLLM 同日公布了首批适配硬件。对本地用户来说，这份新闻最容易被误读的是型号末尾的 A3B。</p>
 <h2 id="激活开销和加载开销是两笔账">激活开销和加载开销是两笔账</h2>
 <p>混合专家模型会按输入挑选一部分专家参与计算，所以每个 token 不必跑遍整个网络。但下一枚 token 可能选到不同的专家，推理引擎仍需要能访问相应权重。显存预算还要考虑缓存、临时缓冲区，以及图像输入等额外开销。只看激活参数容易把计算量误当成最低显存。</p>
@@ -61,13 +77,6 @@
 <li><a href="https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b">vLLM 发布说明</a></li>
 </ul>
 </div>
-<aside class="toc"><h2>本文目录</h2><nav id="TableOfContents">
-  <ul>
-    <li><a href="#激活开销和加载开销是两笔账">激活开销和加载开销是两笔账</a></li>
-    <li><a href="#怎么判断它适不适合自己的机器">怎么判断它适不适合自己的机器</a></li>
-    <li><a href="#来源">来源</a></li>
-  </ul>
-</nav></aside>
 </div>
 <nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/qwen/">Qwen</a><a href="/tags/local-ai/">Local AI</a></nav>
 <p class="next-post"><a href="/posts/minimax-m4-benchmarks/">继续阅读 · MiniMax M4 的大招，应该怎样用自己的任务验证？ ↗</a></p>

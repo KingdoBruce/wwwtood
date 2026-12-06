@@ -15,27 +15,35 @@
 <header class="wrap masthead">
 
 <a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<div class="brand-copy"><strong>拾光集</strong><span>独立科技博客</span></div>
 <nav aria-label="主导航">
+
 
 <a href="/">首页</a>
 
-<a href="/topics/">主题</a>
+
+<a href="/posts/" aria-current="true">文章</a>
+
+
+<a href="/topics/">分类</a>
+
 
 <a href="/tags/">标签</a>
 
-<a href="/posts/">归档</a>
+
+<a href="/search/">搜索</a>
+
 
 <a href="/about/">关于</a>
 
 </nav>
 <div class="masthead-actions">
-<a class="search-link" href="/search/">搜索 <span aria-hidden="true">↗</span></a>
 
 
 
 
 
-<a class="language-link" lang="en" data-language="en" href="/en/posts/deepl-aure-live-translation/?lang=en">English</a>
+<div class="language-control"><span aria-current="true">中文</span><a class="language-link" aria-label="English" lang="en" data-language="en" href="/en/posts/deepl-aure-live-translation/?lang=en">EN</a></div>
 
 </div>
 </header>
@@ -46,10 +54,18 @@
 <h1>DeepL Aure v2：实时译音快了一截，开会就能放心交给 AI 吗？</h1>
 <p>从延迟、语义修正和双向对话判断实时翻译是否可靠。</p>
 
-<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/topics/ai/">AI 热点</a></div>
+<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span><a href="/topics/ai/">AI 热点</a></div>
 
 </header>
-<div class="reading-grid">
+
+<div class="reading-grid has-toc">
+<aside class="toc"><h2>本文目录</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#对话顺畅取决于什么时候开口">对话顺畅取决于什么时候开口</a></li>
+    <li><a href="#用一次短会找出使用边界">用一次短会找出使用边界</a></li>
+    <li><a href="#来源">来源</a></li>
+  </ul>
+</nav></aside>
 <div class="prose"><p>DeepL 11 月 26 日发布 Aure v2。公司称，这套端到端语音翻译模型在自家的测试中把翻译延迟降低了约一半。这个结果以其前一代模型和公司的测量条件为参照，不能直接换算成你下一场会议会等待多少秒。</p>
 <h2 id="对话顺畅取决于什么时候开口">对话顺畅取决于什么时候开口</h2>
 <p>实时系统需要在说话人表达完整前尽早输出。等整句结束可以减少误译，但对话会更慢；过早开口，又可能漏掉句尾的否定或限定条件。我会优先观察模型能不能及时纠正前面的解释，以及听众能不能意识到这个纠正已经发生。</p>
@@ -60,13 +76,6 @@
 <li><a href="https://www.deepl.com/en/press-release/aure-v2">DeepL Aure v2 发布说明</a></li>
 </ul>
 </div>
-<aside class="toc"><h2>本文目录</h2><nav id="TableOfContents">
-  <ul>
-    <li><a href="#对话顺畅取决于什么时候开口">对话顺畅取决于什么时候开口</a></li>
-    <li><a href="#用一次短会找出使用边界">用一次短会找出使用边界</a></li>
-    <li><a href="#来源">来源</a></li>
-  </ul>
-</nav></aside>
 </div>
 <nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/audio/">Audio</a><a href="/tags/translation/">Translation</a></nav>
 <p class="next-post"><a href="/posts/openai-image-api-migration/">继续阅读 · 旧图像模型退役，生成工作流应该怎样迁移？ ↗</a></p>

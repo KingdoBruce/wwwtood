@@ -15,27 +15,35 @@
 <header class="wrap masthead">
 
 <a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<div class="brand-copy"><strong>拾光集</strong><span>独立科技博客</span></div>
 <nav aria-label="主导航">
+
 
 <a href="/">首页</a>
 
-<a href="/topics/">主题</a>
+
+<a href="/posts/" aria-current="true">文章</a>
+
+
+<a href="/topics/">分类</a>
+
 
 <a href="/tags/">标签</a>
 
-<a href="/posts/">归档</a>
+
+<a href="/search/">搜索</a>
+
 
 <a href="/about/">关于</a>
 
 </nav>
 <div class="masthead-actions">
-<a class="search-link" href="/search/">搜索 <span aria-hidden="true">↗</span></a>
 
 
 
 
 
-<a class="language-link" lang="en" data-language="en" href="/en/posts/aws-ai-factories-on-prem/?lang=en">English</a>
+<div class="language-control"><span aria-current="true">中文</span><a class="language-link" aria-label="English" lang="en" data-language="en" href="/en/posts/aws-ai-factories-on-prem/?lang=en">EN</a></div>
 
 </div>
 </header>
@@ -46,10 +54,18 @@
 <h1>AWS AI Factories 进客户机房，企业应该算哪几笔账？</h1>
 <p>把部署位置、服务边界和完整运营成本分开考察。</p>
 
-<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/topics/ai/">AI 热点</a></div>
+<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span><a href="/topics/ai/">AI 热点</a></div>
 
 </header>
-<div class="reading-grid">
+
+<div class="reading-grid has-toc">
+<aside class="toc"><h2>本文目录</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#模型离数据近仍需画清数据流">模型离数据近，仍需画清数据流</a></li>
+    <li><a href="#对照的是完整服务成本">对照的是完整服务成本</a></li>
+    <li><a href="#来源">来源</a></li>
+  </ul>
+</nav></aside>
 <div class="prose"><p>AWS 12 月 2 日宣布，AI Factories 可以在客户自己的数据中心提供 Anthropic 和 OpenAI 的部分模型，为有数据驻留和基础设施要求的企业提供另一种部署选项。公告描述的是由 AWS 提供的一套系统与服务，具体开通条件和能力要以合同与项目配置为准。</p>
 <h2 id="模型离数据近仍需画清数据流">模型离数据近，仍需画清数据流</h2>
 <p>我会先画出请求从哪里产生、在哪里推理、日志写往哪里、谁能访问，以及远程支持有哪些权限。一个推理节点的位置只能回答其中一个问题。例如，运行日志和备份策略的边界不清楚，哪怕模型装在本地，也难以给出完整的治理结论。</p>
@@ -60,13 +76,6 @@
 <li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/">AWS 官方公告</a></li>
 </ul>
 </div>
-<aside class="toc"><h2>本文目录</h2><nav id="TableOfContents">
-  <ul>
-    <li><a href="#模型离数据近仍需画清数据流">模型离数据近，仍需画清数据流</a></li>
-    <li><a href="#对照的是完整服务成本">对照的是完整服务成本</a></li>
-    <li><a href="#来源">来源</a></li>
-  </ul>
-</nav></aside>
 </div>
 <nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/infrastructure/">Infrastructure</a><a href="/tags/local-ai/">Local AI</a></nav>
 <p class="next-post"><a href="/posts/voxtral-transcribe-three/">继续阅读 · Voxtral Transcribe 3：会议转写最难的是哪一步？ ↗</a></p>

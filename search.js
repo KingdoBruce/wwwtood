@@ -31,10 +31,18 @@ async function showResults() {
     status.textContent = matches.length ? search.dataset.matches.replace('{count}', matches.length) : search.dataset.none;
     for (const post of matches) {
       const item = document.createElement('li');
-      const mark = document.createElement('span');
+      const mark = document.createElement(post.thumbnail ? 'img' : 'span');
       mark.className = 'result-mark';
-      mark.setAttribute('aria-hidden', 'true');
-      mark.textContent = post.topics[0] ?? 'TOOD';
+      if (post.thumbnail) {
+        mark.src = post.thumbnail;
+        mark.alt = '';
+        mark.loading = 'lazy';
+        mark.width = 328;
+        mark.height = 208;
+      } else {
+        mark.setAttribute('aria-hidden', 'true');
+        mark.textContent = post.topics[0] ?? 'TOOD';
+      }
       const details = document.createElement('div');
       const title = document.createElement('h2');
       const link = document.createElement('a');
@@ -55,6 +63,11 @@ async function showResults() {
         date.dateTime = post.date;
         date.textContent = post.date;
         meta.append(date);
+      }
+      if (post.readingTime) {
+        const length = document.createElement('small');
+        length.textContent = post.readingTime;
+        meta.append(length);
       }
       details.append(title, summary, meta);
       item.append(mark, details);

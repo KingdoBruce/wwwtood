@@ -15,27 +15,35 @@
 <header class="wrap masthead">
 
 <a class="brand" href="/en/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<div class="brand-copy"><strong>TOOD Journal</strong><span>Independent tech blog</span></div>
 <nav aria-label="Main navigation">
+
 
 <a href="/en/">Home</a>
 
-<a href="/en/topics/">Topics</a>
+
+<a href="/en/posts/" aria-current="true">Articles</a>
+
+
+<a href="/en/topics/">Categories</a>
+
 
 <a href="/en/tags/">Tags</a>
 
-<a href="/en/posts/">Archive</a>
+
+<a href="/en/search/">Search</a>
+
 
 <a href="/en/about/">About</a>
 
 </nav>
 <div class="masthead-actions">
-<a class="search-link" href="/en/search/">Search <span aria-hidden="true">↗</span></a>
 
 
 
 
 
-<a class="language-link" lang="zh" data-language="zh" href="/posts/h3-vulkan-memory/?lang=zh">中文</a>
+<div class="language-control"><span aria-current="true">EN</span><a class="language-link" aria-label="中文" lang="zh" data-language="zh" href="/posts/h3-vulkan-memory/?lang=zh">中文</a></div>
 
 </div>
 </header>
@@ -46,15 +54,16 @@
 <h1>What a low-VRAM MiniMax H3 run actually saves</h1>
 <p>Consider disk, system memory, and render time alongside Vulkan GPU memory.</p>
 
-<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/en/topics/tools/">Tools</a></div>
+<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span><a href="/en/topics/tools/">Tools</a></div>
 
 </header>
+
 <div class="reading-grid">
+
 <div class="prose"><p><em>TOOD Journal</em></p>
 <p>The community project h3-ncnn-vulkan brings MiniMax H3 video and audio generation to a Vulkan runtime, giving users outside the CUDA ecosystem another route to try. The original article pairs a low-VRAM example with a three-digit-gigabyte model download. One affects runtime memory; the other affects disk space and initial setup time.</p>
 <p>For occasional title clips, render one short example. Time it from launch to the saved file, then play it back and check the audio track. Generation time and audio sync will tell you more about everyday use than spare VRAM alone.</p>
 </div>
-
 </div>
 <nav class="tag-cloud article-tags" aria-label="Tags"><a href="/en/tags/minimax/">MiniMax</a><a href="/en/tags/local-ai/">Local AI</a><a href="/en/tags/video-generation/">Video Generation</a></nav>
 <p class="next-post"><a href="/en/posts/muse-agent-first-task/">Continue reading · A first Muse.ai task without connecting personal accounts ↗</a></p>

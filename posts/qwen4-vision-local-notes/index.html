@@ -15,27 +15,35 @@
 <header class="wrap masthead">
 
 <a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<div class="brand-copy"><strong>拾光集</strong><span>独立科技博客</span></div>
 <nav aria-label="主导航">
+
 
 <a href="/">首页</a>
 
-<a href="/topics/">主题</a>
+
+<a href="/posts/" aria-current="true">文章</a>
+
+
+<a href="/topics/">分类</a>
+
 
 <a href="/tags/">标签</a>
 
-<a href="/posts/">归档</a>
+
+<a href="/search/">搜索</a>
+
 
 <a href="/about/">关于</a>
 
 </nav>
 <div class="masthead-actions">
-<a class="search-link" href="/search/">搜索 <span aria-hidden="true">↗</span></a>
 
 
 
 
 
-<a class="language-link" lang="en" data-language="en" href="/en/posts/qwen4-vision-local-notes/?lang=en">English</a>
+<div class="language-control"><span aria-current="true">中文</span><a class="language-link" aria-label="English" lang="en" data-language="en" href="/en/posts/qwen4-vision-local-notes/?lang=en">EN</a></div>
 
 </div>
 </header>
@@ -46,15 +54,16 @@
 <h1>Qwen4 在家读图，先拿三份材料试试</h1>
 <p>用截图、扫描件和短视频评估本地多模态模型。</p>
 
-<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/topics/ai/">AI 热点</a></div>
+<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span><a href="/topics/ai/">AI 热点</a></div>
 
 </header>
+
 <div class="reading-grid">
+
 <div class="prose"><p><em>拾光集编辑部</em></p>
 <p>装好 Qwen4-35B-A3B 后，先别急着把上下文拉到最大。用一张带小字的设置截图、一页扫描件和一段短视频，问三个可以对照原件的问题。例如某个开关是否打开、表格中金额用的什么单位、视频里哪件事先发生。视频这项要先确认所用客户端确实支持。只跑文字，很难发现视觉组件没加载或抽帧太稀的问题。</p>
 <p>来源文章给出了消费级显卡上的运行示例，但速度会随量化、推理引擎、内存分配和输入长度变化。更实用的记录是：三份材料各花多久，答错在哪儿。硬件预算可参考站内的 <a href="/posts/qwen4-local/">Qwen4 本地运行分析</a>。</p>
 </div>
-
 </div>
 <nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/qwen/">Qwen</a><a href="/tags/local-ai/">Local AI</a><a href="/tags/multimodal/">Multimodal</a></nav>
 <p class="next-post"><a href="/posts/h3-vulkan-memory/">继续阅读 · 低显存跑 MiniMax H3，省下的是哪部分？ ↗</a></p>

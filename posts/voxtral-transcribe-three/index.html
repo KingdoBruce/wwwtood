@@ -15,27 +15,35 @@
 <header class="wrap masthead">
 
 <a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<div class="brand-copy"><strong>拾光集</strong><span>独立科技博客</span></div>
 <nav aria-label="主导航">
+
 
 <a href="/">首页</a>
 
-<a href="/topics/">主题</a>
+
+<a href="/posts/" aria-current="true">文章</a>
+
+
+<a href="/topics/">分类</a>
+
 
 <a href="/tags/">标签</a>
 
-<a href="/posts/">归档</a>
+
+<a href="/search/">搜索</a>
+
 
 <a href="/about/">关于</a>
 
 </nav>
 <div class="masthead-actions">
-<a class="search-link" href="/search/">搜索 <span aria-hidden="true">↗</span></a>
 
 
 
 
 
-<a class="language-link" lang="en" data-language="en" href="/en/posts/voxtral-transcribe-three/?lang=en">English</a>
+<div class="language-control"><span aria-current="true">中文</span><a class="language-link" aria-label="English" lang="en" data-language="en" href="/en/posts/voxtral-transcribe-three/?lang=en">EN</a></div>
 
 </div>
 </header>
@@ -46,10 +54,18 @@
 <h1>Voxtral Transcribe 3：会议转写最难的是哪一步？</h1>
 <p>用真实会议里的口音、重叠说话和专有名词评估转写。</p>
 
-<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/topics/ai/">AI 热点</a></div>
+<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span><a href="/topics/ai/">AI 热点</a></div>
 
 </header>
-<div class="reading-grid">
+
+<div class="reading-grid has-toc">
+<aside class="toc"><h2>本文目录</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#转对词和分对人都重要">转对词和分对人都重要</a></li>
+    <li><a href="#用自己的录音做三段小测试">用自己的录音做三段小测试</a></li>
+    <li><a href="#来源">来源</a></li>
+  </ul>
+</nav></aside>
 <div class="prose"><p>Mistral 在 12 月 1 日发布 Voxtral Transcribe 3 的技术说明，介绍了批量和实时语音识别以及说话人归属，并将支持语言扩展到 53 种。该团队还讲解了如何向模型提供词汇上下文。对于要做会议纪要的人，最值得关注的是谁说了什么，以及关键细节会不会被改写。</p>
 <h2 id="转对词和分对人都重要">转对词和分对人都重要</h2>
 <p>一句「我周五完成」一旦被归给另一位同事，任务分配就错了，即使每个字都识别正确。反过来，发言归属全部正确，但日期、否定词和产品型号出错，也会让会议纪要失去价值。我会把逐字质量、说话人标签和行动项准确性分别核对。</p>
@@ -60,13 +76,6 @@
 <li><a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/">Mistral 技术说明</a></li>
 </ul>
 </div>
-<aside class="toc"><h2>本文目录</h2><nav id="TableOfContents">
-  <ul>
-    <li><a href="#转对词和分对人都重要">转对词和分对人都重要</a></li>
-    <li><a href="#用自己的录音做三段小测试">用自己的录音做三段小测试</a></li>
-    <li><a href="#来源">来源</a></li>
-  </ul>
-</nav></aside>
 </div>
 <nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/audio/">Audio</a><a href="/tags/transcription/">Transcription</a></nav>
 <p class="next-post"><a href="/posts/deepl-aure-live-translation/">继续阅读 · DeepL Aure v2：实时译音快了一截，开会就能放心交给 AI 吗？ ↗</a></p>

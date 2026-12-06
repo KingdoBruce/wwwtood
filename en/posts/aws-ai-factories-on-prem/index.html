@@ -15,27 +15,35 @@
 <header class="wrap masthead">
 
 <a class="brand" href="/en/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<div class="brand-copy"><strong>TOOD Journal</strong><span>Independent tech blog</span></div>
 <nav aria-label="Main navigation">
+
 
 <a href="/en/">Home</a>
 
-<a href="/en/topics/">Topics</a>
+
+<a href="/en/posts/" aria-current="true">Articles</a>
+
+
+<a href="/en/topics/">Categories</a>
+
 
 <a href="/en/tags/">Tags</a>
 
-<a href="/en/posts/">Archive</a>
+
+<a href="/en/search/">Search</a>
+
 
 <a href="/en/about/">About</a>
 
 </nav>
 <div class="masthead-actions">
-<a class="search-link" href="/en/search/">Search <span aria-hidden="true">↗</span></a>
 
 
 
 
 
-<a class="language-link" lang="zh" data-language="zh" href="/posts/aws-ai-factories-on-prem/?lang=zh">中文</a>
+<div class="language-control"><span aria-current="true">EN</span><a class="language-link" aria-label="中文" lang="zh" data-language="zh" href="/posts/aws-ai-factories-on-prem/?lang=zh">中文</a></div>
 
 </div>
 </header>
@@ -46,10 +54,18 @@
 <h1>What AWS AI Factories change for on-premises AI</h1>
 <p>Distinguish where the model runs from who operates the service and what it costs.</p>
 
-<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/en/topics/ai/">AI in Focus</a></div>
+<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span><a href="/en/topics/ai/">AI in Focus</a></div>
 
 </header>
-<div class="reading-grid">
+
+<div class="reading-grid has-toc">
+<aside class="toc"><h2>Contents</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#draw-the-data-flows-first">Draw the data flows first</a></li>
+    <li><a href="#compare-the-cost-of-a-complete-service">Compare the cost of a complete service</a></li>
+    <li><a href="#sources">Sources</a></li>
+  </ul>
+</nav></aside>
 <div class="prose"><p>On December 2, AWS announced that AI Factories can bring selected Anthropic and OpenAI models to customer data centers. The announcement describes an AWS-provided system and services. The capabilities and eligibility relevant to a particular deployment depend on its contract and configuration.</p>
 <h2 id="draw-the-data-flows-first">Draw the data flows first</h2>
 <p>Map where requests originate, where inference runs, where logs go, who can access them, and what remote support can do. The location of an inference node answers one part of this. Unclear logging and backup boundaries can prevent an organization from making an informed governance decision even if the model runs in its own building.</p>
@@ -60,13 +76,6 @@
 <li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/">AWS announcement</a></li>
 </ul>
 </div>
-<aside class="toc"><h2>Contents</h2><nav id="TableOfContents">
-  <ul>
-    <li><a href="#draw-the-data-flows-first">Draw the data flows first</a></li>
-    <li><a href="#compare-the-cost-of-a-complete-service">Compare the cost of a complete service</a></li>
-    <li><a href="#sources">Sources</a></li>
-  </ul>
-</nav></aside>
 </div>
 <nav class="tag-cloud article-tags" aria-label="Tags"><a href="/en/tags/infrastructure/">Infrastructure</a><a href="/en/tags/local-ai/">Local AI</a></nav>
 <p class="next-post"><a href="/en/posts/voxtral-transcribe-three/">Continue reading · Voxtral Transcribe 3 and the hard parts of meeting transcripts ↗</a></p>

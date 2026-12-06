@@ -15,27 +15,35 @@
 <header class="wrap masthead">
 
 <a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<div class="brand-copy"><strong>拾光集</strong><span>独立科技博客</span></div>
 <nav aria-label="主导航">
+
 
 <a href="/">首页</a>
 
-<a href="/topics/">主题</a>
+
+<a href="/posts/" aria-current="true">文章</a>
+
+
+<a href="/topics/">分类</a>
+
 
 <a href="/tags/">标签</a>
 
-<a href="/posts/">归档</a>
+
+<a href="/search/">搜索</a>
+
 
 <a href="/about/">关于</a>
 
 </nav>
 <div class="masthead-actions">
-<a class="search-link" href="/search/">搜索 <span aria-hidden="true">↗</span></a>
 
 
 
 
 
-<a class="language-link" lang="en" data-language="en" href="/en/posts/gemini-neon-agent-swarms/?lang=en">English</a>
+<div class="language-control"><span aria-current="true">中文</span><a class="language-link" aria-label="English" lang="en" data-language="en" href="/en/posts/gemini-neon-agent-swarms/?lang=en">EN</a></div>
 
 </div>
 </header>
@@ -46,10 +54,18 @@
 <h1>Gemini 4 Neon 把照片做成表格：多 Agent 何时划算？</h1>
 <p>从 Google 的表格演示拆解并行协作、校验和收尾成本。</p>
 
-<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/topics/ai/">AI 热点</a></div>
+<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span><a href="/topics/ai/">AI 热点</a></div>
 
 </header>
-<div class="reading-grid">
+
+<div class="reading-grid has-toc">
+<aside class="toc"><h2>本文目录</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#可拆分的任务更容易并行">可拆分的任务更容易并行</a></li>
+    <li><a href="#试做一次关注合并之后的时间">试做一次，关注合并之后的时间</a></li>
+    <li><a href="#来源">来源</a></li>
+  </ul>
+</nav></aside>
 <div class="prose"><p>Google 在 11 月 18 日介绍 Gemini 4 Neon 时展示了一张特别的表格。其 Antigravity 平台用一组代理把一张照片变成约 10 万格结果，由原生公式实现视觉效果。Google 披露其中有超过 50 万条活跃公式。这是一份厂商演示，报道它的价值在于任务形态，而非证明多代理对所有工作都更快。</p>
 <h2 id="可拆分的任务更容易并行">可拆分的任务更容易并行</h2>
 <p>如果一组工作能按区域或功能切开，而且每部分有明确的输入输出，就适合让多个代理同时推进。假如所有成员都要更改同一份核心数据，它们还需要等待、合并和复核，节省的生成时间可能被后续协调抵消。计算任务可以通过校验公式或对照样例快速检查，风格一致性则更难自动判断。</p>
@@ -60,13 +76,6 @@
 <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/">Google Gemini 4 Neon 发布</a></li>
 </ul>
 </div>
-<aside class="toc"><h2>本文目录</h2><nav id="TableOfContents">
-  <ul>
-    <li><a href="#可拆分的任务更容易并行">可拆分的任务更容易并行</a></li>
-    <li><a href="#试做一次关注合并之后的时间">试做一次，关注合并之后的时间</a></li>
-    <li><a href="#来源">来源</a></li>
-  </ul>
-</nav></aside>
 </div>
 <nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/ai-agents/">AI Agents</a><a href="/tags/gemini/">Gemini</a></nav>
 <p class="next-post"><a href="/posts/aws-ai-factories-on-prem/">继续阅读 · AWS AI Factories 进客户机房，企业应该算哪几笔账？ ↗</a></p>
