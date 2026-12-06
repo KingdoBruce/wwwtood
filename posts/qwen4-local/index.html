@@ -57,17 +57,18 @@
 <label for="quick-query">关键词</label><input id="quick-query" name="q" type="search" required><button>搜索</button></form>
 </dialog>
 <main class="wrap" id="main">
-<article class="reading">
-<header class="page-head">
-<a class="eyebrow" href="/posts/">← 文章归档</a>
-<h1>Qwen4 发布：激活参数少，为什么本地运行仍吃内存？</h1>
-<p>从模型权重、上下文缓存和量化三个角度理解新一代开放权重模型。</p>
 
-<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span><a href="/topics/ai/">AI 热点</a></div>
 
-</header>
 
-<div class="news-columns inner-columns">
+
+<nav class="breadcrumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/topics/ai/">AI 热点</a><span aria-hidden="true">/</span><span aria-current="page">Qwen4 发布：激活参数少，为什么本地运行仍吃内存？</span></nav>
+<div class="news-columns detail-columns">
+<article class="article-body">
+<header class="page-head article-head"><h1>Qwen4 发布：激活参数少，为什么本地运行仍吃内存？</h1><p>从模型权重、上下文缓存和量化三个角度理解新一代开放权重模型。</p>
+<div class="metadata"><a class="article-byline" href="/about/">拾光集</a><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></header>
+
+
+<img class="article-cover" src="/brand/tech-chip_hu_cc0c0201c511d0f5.jpg" width="1140" height="480" alt="" fetchpriority="high">
 <div class="prose"><p>12 月 4 日，Qwen 团队发布 Qwen4-35B-A3B。官方模型卡给出了约 350 亿总参数、每个 token 约 30 亿激活参数，以及约百万 token 的原生上下文。vLLM 同日公布了首批适配硬件。对本地用户来说，这份新闻最容易被误读的是型号末尾的 A3B。</p>
 <h2 id="激活开销和加载开销是两笔账">激活开销和加载开销是两笔账</h2>
 <p>混合专家模型会按输入挑选一部分专家参与计算，所以每个 token 不必跑遍整个网络。但下一枚 token 可能选到不同的专家，推理引擎仍需要能访问相应权重。显存预算还要考虑缓存、临时缓冲区，以及图像输入等额外开销。只看激活参数容易把计算量误当成最低显存。</p>
@@ -79,19 +80,87 @@
 <li><a href="https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b">vLLM 发布说明</a></li>
 </ul>
 </div>
-<aside class="toc news-panel"><h2>本文目录</h2><nav id="TableOfContents">
+<nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/qwen/">Qwen</a><a href="/tags/local-ai/">Local AI</a></nav>
+<aside class="article-about"><h2><a href="/about/">拾光集</a></h2><p>关于数字工具、动手实践与日常发现的独立博客。</p></aside>
+<nav class="article-neighbors" aria-label="文章">
+<a href="/posts/minimax-m4-benchmarks/"><small>← 上一篇</small><strong>MiniMax M4 的大招，应该怎样用自己的任务验证？</strong></a>
+<a href="/posts/qwen-max-fable-comparison/"><small>下一篇 →</small><strong>Qwen4-Max 和 Claude Fable 5.2 怎样公平对比？</strong></a>
+</nav>
+
+
+<section class="related-posts"><div class="section-head"><h2>延伸阅读</h2></div>
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
+<h3><a href="/posts/qwen4-vision-local-notes/">Qwen4 在家读图，先拿三份材料试试</a></h3><p>用截图、扫描件和短视频评估本地多模态模型。</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
+</article>
+
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
+<h3><a href="/posts/inkling-mini-local-coding/">Inkling 2 Mini 写代码，怎么判断改动能不能合并？</a></h3><p>用小修复和文件约束检验本地编码模型。</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
+</article>
+
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
+<h3><a href="/posts/qwen-max-fable-comparison/">Qwen4-Max 和 Claude Fable 5.2 怎样公平对比？</a></h3><p>用同一份源码、验收条件和费用上限比较实际交付。</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
+</article>
+</section>
+
+</article>
+
+
+<aside class="news-sidebar">
+<section class="news-panel sidebar-intro"><h2><a href="/about/">拾光集</a></h2><p>关于数字工具、动手实践与日常发现的独立博客。</p><a href="/index.xml">RSS 订阅 ↗</a></section>
+<form class="search-form sidebar-search" action="/search/" role="search">
+<label class="visually-hidden" for="sidebar-query">关键词</label><input id="sidebar-query" name="q" type="search" placeholder="搜索" required><button>搜索</button>
+</form>
+<section class="toc news-panel"><h2>本文目录</h2><nav id="TableOfContents">
   <ul>
     <li><a href="#激活开销和加载开销是两笔账">激活开销和加载开销是两笔账</a></li>
     <li><a href="#怎么判断它适不适合自己的机器">怎么判断它适不适合自己的机器</a></li>
     <li><a href="#来源">来源</a></li>
   </ul>
-</nav></aside>
+</nav></section>
+
+<section class="news-panel"><h2>分类</h2><ul class="topic-list">
+
+
+
+<li><a href="/topics/ai/"><span class="topic-icon topic-icon-chip" aria-hidden="true">✧</span><span><strong>AI 热点</strong><small>13 篇</small></span></a></li>
+
+
+
+<li><a href="/topics/%E7%AC%94%E8%AE%B0/"><span class="topic-icon topic-icon-notes" aria-hidden="true">≡</span><span><strong>笔记</strong><small>3 篇</small></span></a></li>
+
+
+
+<li><a href="/topics/%E5%B7%A5%E5%85%B7/"><span class="topic-icon topic-icon-tools" aria-hidden="true">⌘</span><span><strong>工具</strong><small>3 篇</small></span></a></li>
+
+
+
+<li><a href="/topics/%E6%95%99%E7%A8%8B/"><span class="topic-icon topic-icon-tutorials" aria-hidden="true">›_</span><span><strong>教程</strong><small>2 篇</small></span></a></li>
+
+</ul>
+</section>
+
+
+<section class="news-panel"><h2><a href="/tags/">标签</a></h2><div class="tag-cloud"><a href="/tags/ai-agents/">AI Agents</a><a href="/tags/ai-safety/">AI Safety</a><a href="/tags/audio/">Audio</a><a href="/tags/claude/">Claude</a><a href="/tags/coding/">Coding</a><a href="/tags/comfyui/">ComfyUI</a><a href="/tags/cryptography/">Cryptography</a><a href="/tags/deepseek/">DeepSeek</a><a href="/tags/gemini/">Gemini</a><a href="/tags/governance/">Governance</a></div></section>
+
+</aside>
 
 </div>
-<nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/qwen/">Qwen</a><a href="/tags/local-ai/">Local AI</a></nav>
-<p class="next-post"><a href="/posts/minimax-m4-benchmarks/">继续阅读 · MiniMax M4 的大招，应该怎样用自己的任务验证？ ↗</a></p>
-</article>
+
 </main>
-<footer class="wrap footer"><span>© 2026 拾光集</span><a href="/index.xml">RSS 订阅 ↗</a></footer>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid"><section><a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a><p>关于数字工具、动手实践与日常发现的独立博客。</p></section>
+<section><h2>文章</h2><a href="/posts/">归档</a><a href="/tags/">标签</a><a href="/search/">搜索</a></section>
+<section><h2>分类</h2><a href="/topics/ai/">AI 热点</a><a href="/topics/%E7%AC%94%E8%AE%B0/">笔记</a><a href="/topics/%E5%B7%A5%E5%85%B7/">工具</a><a href="/topics/%E6%95%99%E7%A8%8B/">教程</a></section>
+<section><h2>拾光集</h2><a href="/about/">关于</a><a href="/index.xml">RSS 订阅 ↗</a></section></div>
+<div class="footer"><span>© 2026 拾光集</span></div></div></footer>
 </body>
 </html>

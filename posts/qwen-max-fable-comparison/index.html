@@ -57,22 +57,62 @@
 <label for="quick-query">关键词</label><input id="quick-query" name="q" type="search" required><button>搜索</button></form>
 </dialog>
 <main class="wrap" id="main">
-<article class="reading">
-<header class="page-head">
-<a class="eyebrow" href="/posts/">← 文章归档</a>
-<h1>Qwen4-Max 和 Claude Fable 5.2 怎样公平对比？</h1>
-<p>用同一份源码、验收条件和费用上限比较实际交付。</p>
 
-<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span><a href="/topics/ai/">AI 热点</a></div>
 
-</header>
 
-<div class="news-columns inner-columns">
+
+<nav class="breadcrumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/topics/ai/">AI 热点</a><span aria-hidden="true">/</span><span aria-current="page">Qwen4-Max 和 Claude Fable 5.2 怎样公平对比？</span></nav>
+<div class="news-columns detail-columns">
+<article class="article-body">
+<header class="page-head article-head"><h1>Qwen4-Max 和 Claude Fable 5.2 怎样公平对比？</h1><p>用同一份源码、验收条件和费用上限比较实际交付。</p>
+<div class="metadata"><a class="article-byline" href="/about/">拾光集</a><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></header>
+
+
+<img class="article-cover" src="/brand/tech-chip_hu_cc0c0201c511d0f5.jpg" width="1140" height="480" alt="" fetchpriority="high">
 <div class="prose"><p><em>拾光集编辑部</em></p>
 <p>原文用相同提示词比较 Qwen4-Max 和 Claude Fable 5.2，还提到一些耗时较长的项目展示。给出同样的提示词是起点，工具权限、重试机会和预算也会改变结果。</p>
 <p>更容易复现的做法是挑一份真需要修改的代码，给两边相同的起始提交、可用工具、运行时限和验收用例。记录首次可用时间、测试通过率和人工改了什么。注意区分通过 API 使用的 Qwen4-Max 与可本地运行的 Qwen4-35B-A3B。把不同版本和运行方式混在一张表里，比较结果会失去意义。</p>
 </div>
+<nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/qwen/">Qwen</a><a href="/tags/claude/">Claude</a><a href="/tags/coding/">Coding</a></nav>
+<aside class="article-about"><h2><a href="/about/">拾光集</a></h2><p>关于数字工具、动手实践与日常发现的独立博客。</p></aside>
+<nav class="article-neighbors" aria-label="文章">
+<a href="/posts/qwen4-local/"><small>← 上一篇</small><strong>Qwen4 发布：激活参数少，为什么本地运行仍吃内存？</strong></a>
+<a href="/posts/h3-image-resolution-editing/"><small>下一篇 →</small><strong>MiniMax H3-Image，分辨率之外还该看什么？</strong></a>
+</nav>
+
+
+<section class="related-posts"><div class="section-head"><h2>延伸阅读</h2></div>
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
+<h3><a href="/posts/qwen4-vision-local-notes/">Qwen4 在家读图，先拿三份材料试试</a></h3><p>用截图、扫描件和短视频评估本地多模态模型。</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
+</article>
+
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
+<h3><a href="/posts/inkling-mini-local-coding/">Inkling 2 Mini 写代码，怎么判断改动能不能合并？</a></h3><p>用小修复和文件约束检验本地编码模型。</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
+</article>
+
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
+<h3><a href="/posts/qwen4-local/">Qwen4 发布：激活参数少，为什么本地运行仍吃内存？</a></h3><p>从模型权重、上下文缓存和量化三个角度理解新一代开放权重模型。</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
+</article>
+</section>
+
+</article>
+
+
 <aside class="news-sidebar">
+<section class="news-panel sidebar-intro"><h2><a href="/about/">拾光集</a></h2><p>关于数字工具、动手实践与日常发现的独立博客。</p><a href="/index.xml">RSS 订阅 ↗</a></section>
+<form class="search-form sidebar-search" action="/search/" role="search">
+<label class="visually-hidden" for="sidebar-query">关键词</label><input id="sidebar-query" name="q" type="search" placeholder="搜索" required><button>搜索</button>
+</form>
+
 
 <section class="news-panel"><h2>分类</h2><ul class="topic-list">
 
@@ -101,10 +141,13 @@
 </aside>
 
 </div>
-<nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/qwen/">Qwen</a><a href="/tags/claude/">Claude</a><a href="/tags/coding/">Coding</a></nav>
-<p class="next-post"><a href="/posts/qwen4-local/">继续阅读 · Qwen4 发布：激活参数少，为什么本地运行仍吃内存？ ↗</a></p>
-</article>
+
 </main>
-<footer class="wrap footer"><span>© 2026 拾光集</span><a href="/index.xml">RSS 订阅 ↗</a></footer>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid"><section><a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a><p>关于数字工具、动手实践与日常发现的独立博客。</p></section>
+<section><h2>文章</h2><a href="/posts/">归档</a><a href="/tags/">标签</a><a href="/search/">搜索</a></section>
+<section><h2>分类</h2><a href="/topics/ai/">AI 热点</a><a href="/topics/%E7%AC%94%E8%AE%B0/">笔记</a><a href="/topics/%E5%B7%A5%E5%85%B7/">工具</a><a href="/topics/%E6%95%99%E7%A8%8B/">教程</a></section>
+<section><h2>拾光集</h2><a href="/about/">关于</a><a href="/index.xml">RSS 订阅 ↗</a></section></div>
+<div class="footer"><span>© 2026 拾光集</span></div></div></footer>
 </body>
 </html>

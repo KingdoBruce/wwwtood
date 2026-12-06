@@ -57,22 +57,55 @@
 <label for="quick-query">关键词</label><input id="quick-query" name="q" type="search" required><button>搜索</button></form>
 </dialog>
 <main class="wrap" id="main">
-<article class="reading">
-<header class="page-head">
-<a class="eyebrow" href="/posts/">← 文章归档</a>
-<h1>4B 和 9B 蒸馏模型，别光看它答得多不多</h1>
-<p>比较小模型的正确率、稳定性和复核成本。</p>
 
-<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span><a href="/topics/%E7%AC%94%E8%AE%B0/">笔记</a></div>
 
-</header>
 
-<div class="news-columns inner-columns">
+
+<nav class="breadcrumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/topics/%E7%AC%94%E8%AE%B0/">笔记</a><span aria-hidden="true">/</span><span aria-current="page">4B 和 9B 蒸馏模型，别光看它答得多不多</span></nav>
+<div class="news-columns detail-columns">
+<article class="article-body">
+<header class="page-head article-head"><h1>4B 和 9B 蒸馏模型，别光看它答得多不多</h1><p>比较小模型的正确率、稳定性和复核成本。</p>
+<div class="metadata"><a class="article-byline" href="/about/">拾光集</a><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></header>
+
+
+<img class="article-cover" src="/brand/tech-notes_hu_bc60d32f1faff3de.jpg" width="1140" height="480" alt="" fetchpriority="high">
 <div class="prose"><p><em>拾光集编辑部</em></p>
 <p>来源文章讨论了两款社区蒸馏的小模型。蒸馏可以让小模型接触更大模型给出的答案或推理样例，实际效果仍要看任务。答得多只说明更常给出回应，无法告诉你账算没算对、引用有没有编出来。</p>
 <p>挑自己常用的三种任务，各备几道能核对的题。同一个问题换个说法再问一遍。快速提取字段时，4B 可能已够用；多条件推理和长材料能不能稳住，需要单独测。把正确率和人工复核时间一起记下来，比比较单一数字更有用。</p>
 </div>
+<nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/local-ai/">Local AI</a><a href="/tags/deepseek/">DeepSeek</a></nav>
+<aside class="article-about"><h2><a href="/about/">拾光集</a></h2><p>关于数字工具、动手实践与日常发现的独立博客。</p></aside>
+<nav class="article-neighbors" aria-label="文章">
+<a href="/posts/h3-image-resolution-editing/"><small>← 上一篇</small><strong>MiniMax H3-Image，分辨率之外还该看什么？</strong></a>
+<a href="/posts/local-lip-sync-workflow/"><small>下一篇 →</small><strong>一张图做对口型，音频先处理好</strong></a>
+</nav>
+
+
+<section class="related-posts"><div class="section-head"><h2>延伸阅读</h2></div>
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-notes_hu_deb99be008eac263.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/topics/%E7%AC%94%E8%AE%B0/">笔记</a></div>
+<h3><a href="/posts/sulphur3-vram-budget/">Sulphur-3 模型文件的大小，能当显存预算吗？</a></h3><p>拆开量化文件体积和视频生成时的显存峰值。</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
+</article>
+
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-notes_hu_deb99be008eac263.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/topics/%E7%AC%94%E8%AE%B0/">笔记</a></div>
+<h3><a href="/posts/hello-tood/">你好，欢迎来到拾光集</a></h3><p>从一页空白重新开始，记录值得留下的工具、实践和发现。</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
+</article>
+</section>
+
+</article>
+
+
 <aside class="news-sidebar">
+<section class="news-panel sidebar-intro"><h2><a href="/about/">拾光集</a></h2><p>关于数字工具、动手实践与日常发现的独立博客。</p><a href="/index.xml">RSS 订阅 ↗</a></section>
+<form class="search-form sidebar-search" action="/search/" role="search">
+<label class="visually-hidden" for="sidebar-query">关键词</label><input id="sidebar-query" name="q" type="search" placeholder="搜索" required><button>搜索</button>
+</form>
+
 
 <section class="news-panel"><h2>分类</h2><ul class="topic-list">
 
@@ -101,10 +134,13 @@
 </aside>
 
 </div>
-<nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/local-ai/">Local AI</a><a href="/tags/deepseek/">DeepSeek</a></nav>
-<p class="next-post"><a href="/posts/h3-image-resolution-editing/">继续阅读 · MiniMax H3-Image，分辨率之外还该看什么？ ↗</a></p>
-</article>
+
 </main>
-<footer class="wrap footer"><span>© 2026 拾光集</span><a href="/index.xml">RSS 订阅 ↗</a></footer>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid"><section><a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a><p>关于数字工具、动手实践与日常发现的独立博客。</p></section>
+<section><h2>文章</h2><a href="/posts/">归档</a><a href="/tags/">标签</a><a href="/search/">搜索</a></section>
+<section><h2>分类</h2><a href="/topics/ai/">AI 热点</a><a href="/topics/%E7%AC%94%E8%AE%B0/">笔记</a><a href="/topics/%E5%B7%A5%E5%85%B7/">工具</a><a href="/topics/%E6%95%99%E7%A8%8B/">教程</a></section>
+<section><h2>拾光集</h2><a href="/about/">关于</a><a href="/index.xml">RSS 订阅 ↗</a></section></div>
+<div class="footer"><span>© 2026 拾光集</span></div></div></footer>
 </body>
 </html>

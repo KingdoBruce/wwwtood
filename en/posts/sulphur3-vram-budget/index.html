@@ -57,22 +57,55 @@
 <label for="quick-query">Keyword</label><input id="quick-query" name="q" type="search" required><button>Search</button></form>
 </dialog>
 <main class="wrap" id="main">
-<article class="reading">
-<header class="page-head">
-<a class="eyebrow" href="/en/posts/">← Archive</a>
-<h1>Why a Sulphur-3 download is not a VRAM estimate</h1>
-<p>Separate checkpoint size from peak VRAM during video generation.</p>
 
-<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span><a href="/en/topics/notes/">Notes</a></div>
 
-</header>
 
-<div class="news-columns inner-columns">
+
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/en/">Home</a><span aria-hidden="true">/</span><a href="/en/topics/notes/">Notes</a><span aria-hidden="true">/</span><span aria-current="page">Why a Sulphur-3 download is not a VRAM estimate</span></nav>
+<div class="news-columns detail-columns">
+<article class="article-body">
+<header class="page-head article-head"><h1>Why a Sulphur-3 download is not a VRAM estimate</h1><p>Separate checkpoint size from peak VRAM during video generation.</p>
+<div class="metadata"><a class="article-byline" href="/en/about/">TOOD Journal</a><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></header>
+
+
+<img class="article-cover" src="/brand/tech-notes_hu_bc60d32f1faff3de.jpg" width="1140" height="480" alt="" fetchpriority="high">
 <div class="prose"><p><em>TOOD Journal</em></p>
 <p>The source describes a quantized Sulphur-3 file of about 11.43 GB. Generating video also needs room for intermediate tensors, decoding, and the other parts of the workflow. Subtracting the checkpoint size from a 16 GB card is not a useful compatibility test.</p>
 <p>Measure one short render at a fixed resolution and workflow, then increase a single setting. A load-time failure points toward weights or backend compatibility. A failure near the end is a reason to examine decoding and the extra memory required by additional frames.</p>
 </div>
+<nav class="tag-cloud article-tags" aria-label="Tags"><a href="/en/tags/video-generation/">Video Generation</a><a href="/en/tags/gpu/">GPU</a></nav>
+<aside class="article-about"><h2><a href="/en/about/">TOOD Journal</a></h2><p>An independent blog about digital tools, hands-on projects, and everyday discoveries.</p></aside>
+<nav class="article-neighbors" aria-label="Articles">
+<a href="/en/posts/inkling-mini-local-coding/"><small>← Older post</small><strong>Can Inkling 2 Mini produce a patch worth merging?</strong></a>
+<a href="/en/posts/video-motion-transfer-first-shot/"><small>Newer post →</small><strong>Start motion transfer with a five-second shot</strong></a>
+</nav>
+
+
+<section class="related-posts"><div class="section-head"><h2>Related reading</h2></div>
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-notes_hu_deb99be008eac263.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/en/topics/notes/">Notes</a></div>
+<h3><a href="/en/posts/small-distilled-model-test/">How to judge a small distilled model beyond answer rate</a></h3><p>Judge a distilled model by correctness, consistency, and review time.</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
+</article>
+
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-notes_hu_deb99be008eac263.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/en/topics/notes/">Notes</a></div>
+<h3><a href="/en/posts/hello-tood/">Hello, and welcome to TOOD Journal</a></h3><p>A fresh start for useful tools, practical lessons, and everyday discoveries.</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
+</article>
+</section>
+
+</article>
+
+
 <aside class="news-sidebar">
+<section class="news-panel sidebar-intro"><h2><a href="/en/about/">TOOD Journal</a></h2><p>An independent blog about digital tools, hands-on projects, and everyday discoveries.</p><a href="/en/index.xml">RSS ↗</a></section>
+<form class="search-form sidebar-search" action="/en/search/" role="search">
+<label class="visually-hidden" for="sidebar-query">Keyword</label><input id="sidebar-query" name="q" type="search" placeholder="Search" required><button>Search</button>
+</form>
+
 
 <section class="news-panel"><h2>Categories</h2><ul class="topic-list">
 
@@ -101,10 +134,13 @@
 </aside>
 
 </div>
-<nav class="tag-cloud article-tags" aria-label="Tags"><a href="/en/tags/video-generation/">Video Generation</a><a href="/en/tags/gpu/">GPU</a></nav>
-<p class="next-post"><a href="/en/posts/inkling-mini-local-coding/">Continue reading · Can Inkling 2 Mini produce a patch worth merging? ↗</a></p>
-</article>
+
 </main>
-<footer class="wrap footer"><span>© 2026 TOOD Journal</span><a href="/en/index.xml">RSS ↗</a></footer>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid"><section><a class="brand" href="/en/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a><p>An independent blog about digital tools, hands-on projects, and everyday discoveries.</p></section>
+<section><h2>Articles</h2><a href="/en/posts/">Archive</a><a href="/en/tags/">Tags</a><a href="/en/search/">Search</a></section>
+<section><h2>Categories</h2><a href="/en/topics/ai/">AI in Focus</a><a href="/en/topics/notes/">Notes</a><a href="/en/topics/tools/">Tools</a><a href="/en/topics/tutorials/">Tutorials</a></section>
+<section><h2>TOOD Journal</h2><a href="/en/about/">About</a><a href="/en/index.xml">RSS ↗</a></section></div>
+<div class="footer"><span>© 2026 TOOD Journal</span></div></div></footer>
 </body>
 </html>
