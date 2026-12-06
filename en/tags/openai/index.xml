@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>OpenAI on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/openai/</link>
+    <description>Recent content in OpenAI on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 09:04:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/openai/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What to retest after an image model retires</title>
+      <link>https://www.tood.win/en/posts/openai-image-api-migration/</link>
+      <pubDate>Sun, 06 Dec 2026 09:04:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/openai-image-api-migration/</guid>
+      <description>&lt;p&gt;OpenAI’s API documentation records the December 1 shutdown of GPT Image 1.5 and related model IDs. It lists GPT Image 2.6 Sunburst and Flare as Image API replacements. Teams with pinned model IDs should inspect configuration and the actual API path their scripts call.&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-same-prompt-can-produce-different-production-problems&#34;&gt;The same prompt can produce different production problems&lt;/h2&gt;&#xA;&lt;p&gt;A replacement model may change framing, omit lettering, or leave a different margin. An image can look better and still fail if the logo is misspelled or the background is unexpectedly opaque. I would separate brand constraints from visual preferences. Verify spelling, output size, safe margins, and transparency before judging style.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What Agent Builder’s retirement teaches about portable workflows</title>
+      <link>https://www.tood.win/en/posts/agent-builder-retirement/</link>
+      <pubDate>Sun, 06 Dec 2026 09:03:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/agent-builder-retirement/</guid>
+      <description>&lt;p&gt;OpenAI’s API deprecation list sets November 30 as the retirement date for Agent Builder and points users to Agents SDK or ChatGPT Workspace Agents. The change illustrates how a visual builder makes a workflow easy to draw while leaving some of its behavior implicit.&lt;/p&gt;&#xA;&lt;h2 id=&#34;record-what-the-workflow-does-before-choosing-a-platform&#34;&gt;Record what the workflow does before choosing a platform&lt;/h2&gt;&#xA;&lt;p&gt;For a regular research roundup, document input formats, missing-information handling, standards for checking sources, and approval before publication. Pay special attention to retries, error messages, and manual review. These paths rarely show up in a successful demonstration and are easy to lose in a migration.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

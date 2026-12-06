@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Local AI on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/local-ai/</link>
+    <description>Recent content in Local AI on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:10:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/local-ai/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Three files to try with Qwen4 at home</title>
+      <link>https://www.tood.win/en/posts/qwen4-vision-local-notes/</link>
+      <pubDate>Sun, 06 Dec 2026 12:10:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/qwen4-vision-local-notes/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Start with a settings screenshot containing fine print, one scanned page, and a short clip. Ask questions you can check: whether a toggle is on, what unit a table uses, or which event happens first. Confirm that your client supports video before testing it. Text prompts alone will miss a missing vision component or sparse frame sampling.&lt;/p&gt;&#xA;&lt;p&gt;The source describes a run on consumer hardware. Quantization, the engine, memory allocation, and input length all affect speed. Note how long each file takes and where the answers go wrong. Our &lt;a href=&#34;https://www.tood.win/en/posts/qwen4-local/&#34;&gt;Qwen4 memory article&lt;/a&gt; covers the hardware budget.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What a low-VRAM MiniMax H3 run actually saves</title>
+      <link>https://www.tood.win/en/posts/h3-vulkan-memory/</link>
+      <pubDate>Sun, 06 Dec 2026 12:09:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/h3-vulkan-memory/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The community project h3-ncnn-vulkan brings MiniMax H3 video and audio generation to a Vulkan runtime, giving users outside the CUDA ecosystem another route to try. The original article pairs a low-VRAM example with a three-digit-gigabyte model download. One affects runtime memory; the other affects disk space and initial setup time.&lt;/p&gt;&#xA;&lt;p&gt;For occasional title clips, render one short example. Time it from launch to the saved file, then play it back and check the audio track. Generation time and audio sync will tell you more about everyday use than spare VRAM alone.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Can Inkling 2 Mini produce a patch worth merging?</title>
+      <link>https://www.tood.win/en/posts/inkling-mini-local-coding/</link>
+      <pubDate>Sun, 06 Dec 2026 12:05:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/inkling-mini-local-coding/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Inkling 2 Mini is pitched for coding and tool use. Give it a narrow bug in an existing project: a search box returns everything for a whitespace-only query, for example. Restrict the change to the search logic and ask how it will verify the result.&lt;/p&gt;&#xA;&lt;p&gt;Count the files changed, check that existing behavior survives, and note how many follow-ups you needed. Try an empty string, Chinese input, and repeated submissions. A small reproducible patch is often a better guide to everyday usefulness than an impressive page built from scratch.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How to judge a small distilled model beyond answer rate</title>
+      <link>https://www.tood.win/en/posts/small-distilled-model-test/</link>
+      <pubDate>Sun, 06 Dec 2026 12:03:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/small-distilled-model-test/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The source discusses two small community-distilled models. Distillation exposes a smaller model to outputs from a larger one, but what survives depends on the task. Answer frequency says little about arithmetic errors or invented citations.&lt;/p&gt;&#xA;&lt;p&gt;Pick three recurring tasks and prepare a few questions with known answers. Rephrase each prompt once to see whether the result holds up. A 4B model may handle simple extraction; reasoning over several conditions or a long document deserves its own test. Record correctness and review time together.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Qwen4 and the memory cost of running AI locally</title>
+      <link>https://www.tood.win/en/posts/qwen4-local/</link>
+      <pubDate>Sun, 06 Dec 2026 09:10:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/qwen4-local/</guid>
+      <description>&lt;p&gt;On December 4, Qwen released Qwen4-35B-A3B. Its model card describes roughly 35 billion total parameters, about 3 billion active per token, and a native context window of around one million tokens. vLLM announced day-one support for several accelerator families. The most easily misunderstood part of the news is the A3B label.&lt;/p&gt;&#xA;&lt;h2 id=&#34;compute-and-memory-are-separate-budgets&#34;&gt;Compute and memory are separate budgets&lt;/h2&gt;&#xA;&lt;p&gt;In a mixture-of-experts model, each token selects a subset of the network. The next token may select different experts, so the runtime still needs access to the relevant weights. Memory also goes to context caches, temporary buffers, and any additional processing for images. Active parameters help explain per-token compute. They are a poor shortcut for the minimum memory needed to load the model.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What AWS AI Factories change for on-premises AI</title>
+      <link>https://www.tood.win/en/posts/aws-ai-factories-on-prem/</link>
+      <pubDate>Sun, 06 Dec 2026 09:07:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/aws-ai-factories-on-prem/</guid>
+      <description>&lt;p&gt;On December 2, AWS announced that AI Factories can bring selected Anthropic and OpenAI models to customer data centers. The announcement describes an AWS-provided system and services. The capabilities and eligibility relevant to a particular deployment depend on its contract and configuration.&lt;/p&gt;&#xA;&lt;h2 id=&#34;draw-the-data-flows-first&#34;&gt;Draw the data flows first&lt;/h2&gt;&#xA;&lt;p&gt;Map where requests originate, where inference runs, where logs go, who can access them, and what remote support can do. The location of an inference node answers one part of this. Unclear logging and backup boundaries can prevent an organization from making an informed governance decision even if the model runs in its own building.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

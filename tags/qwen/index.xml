@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Qwen on 拾光集</title>
+    <link>https://www.tood.win/tags/qwen/</link>
+    <description>Recent content in Qwen on 拾光集</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:10:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/tags/qwen/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Qwen4 在家读图，先拿三份材料试试</title>
+      <link>https://www.tood.win/posts/qwen4-vision-local-notes/</link>
+      <pubDate>Sun, 06 Dec 2026 12:10:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/qwen4-vision-local-notes/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;装好 Qwen4-35B-A3B 后，先别急着把上下文拉到最大。用一张带小字的设置截图、一页扫描件和一段短视频，问三个可以对照原件的问题。例如某个开关是否打开、表格中金额用的什么单位、视频里哪件事先发生。视频这项要先确认所用客户端确实支持。只跑文字，很难发现视觉组件没加载或抽帧太稀的问题。&lt;/p&gt;&#xA;&lt;p&gt;来源文章给出了消费级显卡上的运行示例，但速度会随量化、推理引擎、内存分配和输入长度变化。更实用的记录是：三份材料各花多久，答错在哪儿。硬件预算可参考站内的 &lt;a href=&#34;https://www.tood.win/posts/qwen4-local/&#34;&gt;Qwen4 本地运行分析&lt;/a&gt;。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Qwen4-Max 和 Claude Fable 5.2 怎样公平对比？</title>
+      <link>https://www.tood.win/posts/qwen-max-fable-comparison/</link>
+      <pubDate>Sun, 06 Dec 2026 12:01:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/qwen-max-fable-comparison/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;原文用相同提示词比较 Qwen4-Max 和 Claude Fable 5.2，还提到一些耗时较长的项目展示。给出同样的提示词是起点，工具权限、重试机会和预算也会改变结果。&lt;/p&gt;&#xA;&lt;p&gt;更容易复现的做法是挑一份真需要修改的代码，给两边相同的起始提交、可用工具、运行时限和验收用例。记录首次可用时间、测试通过率和人工改了什么。注意区分通过 API 使用的 Qwen4-Max 与可本地运行的 Qwen4-35B-A3B。把不同版本和运行方式混在一张表里，比较结果会失去意义。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Qwen4 发布：激活参数少，为什么本地运行仍吃内存？</title>
+      <link>https://www.tood.win/posts/qwen4-local/</link>
+      <pubDate>Sun, 06 Dec 2026 09:10:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/qwen4-local/</guid>
+      <description>&lt;p&gt;12 月 4 日，Qwen 团队发布 Qwen4-35B-A3B。官方模型卡给出了约 350 亿总参数、每个 token 约 30 亿激活参数，以及约百万 token 的原生上下文。vLLM 同日公布了首批适配硬件。对本地用户来说，这份新闻最容易被误读的是型号末尾的 A3B。&lt;/p&gt;&#xA;&lt;h2 id=&#34;激活开销和加载开销是两笔账&#34;&gt;激活开销和加载开销是两笔账&lt;/h2&gt;&#xA;&lt;p&gt;混合专家模型会按输入挑选一部分专家参与计算，所以每个 token 不必跑遍整个网络。但下一枚 token 可能选到不同的专家，推理引擎仍需要能访问相应权重。显存预算还要考虑缓存、临时缓冲区，以及图像输入等额外开销。只看激活参数容易把计算量误当成最低显存。&lt;/p&gt;&#xA;&lt;h2 id=&#34;怎么判断它适不适合自己的机器&#34;&gt;怎么判断它适不适合自己的机器&lt;/h2&gt;&#xA;&lt;p&gt;我会先用短上下文跑三种真实任务，例如文档问答、图片识别、结构化输出，记录首字延迟、生成速度和实际内存峰值。再把最长一份工作文档放进去，看看长输入有没有拖慢到无法使用。量化版本之间也要用相同题目比较，重点看短小但难验的字段，例如表格里的单位或脚注。百万上下文适合当能力上限，日常配置应该由手头的材料决定。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://huggingface.co/Qwen/Qwen4-35B-A3B&#34;&gt;Qwen 模型卡&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b&#34;&gt;vLLM 发布说明&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -25,16 +25,39 @@ async function showResults() {
     if (input.value.trim() !== query) return;
     const terms = query.toLowerCase().split(/\s+/);
     const matches = posts.filter(post => {
-      const text = [post.title, post.description, ...post.topics].join(' ').toLowerCase();
+      const text = [post.title, post.description, ...post.topics, ...(post.tags ?? [])].join(' ').toLowerCase();
       return terms.every(term => text.includes(term));
     });
     status.textContent = matches.length ? search.dataset.matches.replace('{count}', matches.length) : search.dataset.none;
     for (const post of matches) {
       const item = document.createElement('li');
+      const mark = document.createElement('span');
+      mark.className = 'result-mark';
+      mark.setAttribute('aria-hidden', 'true');
+      mark.textContent = post.topics[0] ?? 'TOOD';
+      const details = document.createElement('div');
+      const title = document.createElement('h2');
       const link = document.createElement('a');
       link.href = post.url;
       link.textContent = post.title;
-      item.append(link);
+      title.append(link);
+      const summary = document.createElement('p');
+      summary.textContent = post.description;
+      const meta = document.createElement('div');
+      meta.className = 'result-meta';
+      for (const topic of post.topics) {
+        const badge = document.createElement('span');
+        badge.textContent = topic;
+        meta.append(badge);
+      }
+      if (post.date) {
+        const date = document.createElement('time');
+        date.dateTime = post.date;
+        date.textContent = post.date;
+        meta.append(date);
+      }
+      details.append(title, summary, meta);
+      item.append(mark, details);
       results.append(item);
     }
   } catch {

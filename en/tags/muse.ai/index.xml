@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Muse.ai on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/muse.ai/</link>
+    <description>Recent content in Muse.ai on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:08:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/muse.ai/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A first Muse.ai task without connecting personal accounts</title>
+      <link>https://www.tood.win/en/posts/muse-agent-first-task/</link>
+      <pubDate>Sun, 06 Dec 2026 12:08:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/muse-agent-first-task/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The source describes Muse.ai as a personal agent that can work through web tasks. Start by giving it three public product manuals and asking for a comparison with links and access dates. That is easy to check and does not require sharing email, calendars, or payment details.&lt;/p&gt;&#xA;&lt;p&gt;See whether the agent flags missing information, stops before submitting a form, and leaves a task history you can find later. Check the service’s current help pages for availability and trial allowances.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

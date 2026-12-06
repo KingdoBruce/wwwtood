@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Coding on 拾光集</title>
+    <link>https://www.tood.win/tags/coding/</link>
+    <description>Recent content in Coding on 拾光集</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:05:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/tags/coding/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Inkling 2 Mini 写代码，怎么判断改动能不能合并？</title>
+      <link>https://www.tood.win/posts/inkling-mini-local-coding/</link>
+      <pubDate>Sun, 06 Dec 2026 12:05:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/inkling-mini-local-coding/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Inkling 2 Mini 的介绍强调了编码和工具调用。测试这类模型，我更愿意给它一个现有项目的小问题。比如搜索框遇到空格会返回全部结果，让它只改搜索逻辑，并写明怎样验证。&lt;/p&gt;&#xA;&lt;p&gt;验收时数三样东西：改了几个文件，原来的功能有没有坏，需要人补几轮。能跑通一个样例还不够，最好再看空字符串、中文输入和连续提交。对日常开发来说，一次清楚、可复现的修复，比让它从零生成漂亮页面更有参考价值。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Qwen4-Max 和 Claude Fable 5.2 怎样公平对比？</title>
+      <link>https://www.tood.win/posts/qwen-max-fable-comparison/</link>
+      <pubDate>Sun, 06 Dec 2026 12:01:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/qwen-max-fable-comparison/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;原文用相同提示词比较 Qwen4-Max 和 Claude Fable 5.2，还提到一些耗时较长的项目展示。给出同样的提示词是起点，工具权限、重试机会和预算也会改变结果。&lt;/p&gt;&#xA;&lt;p&gt;更容易复现的做法是挑一份真需要修改的代码，给两边相同的起始提交、可用工具、运行时限和验收用例。记录首次可用时间、测试通过率和人工改了什么。注意区分通过 API 使用的 Qwen4-Max 与可本地运行的 Qwen4-35B-A3B。把不同版本和运行方式混在一张表里，比较结果会失去意义。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MiniMax M4 的大招，应该怎样用自己的任务验证？</title>
+      <link>https://www.tood.win/posts/minimax-m4-benchmarks/</link>
+      <pubDate>Sun, 06 Dec 2026 09:09:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/minimax-m4-benchmarks/</guid>
+      <description>&lt;p&gt;MiniMax 在 12 月 4 日的介绍中公布了 M4 的 2.74 万亿总参数、660 亿激活参数和百万 token 上下文。官方展示了浏览器、互动场景和三维校园等长任务样例，并表示计划在完成相关评估后继续开放权重。这些数字和演示展示了厂商选择公开的结果，尚不能推断普通项目的完成率。&lt;/p&gt;&#xA;&lt;h2 id=&#34;有成果的演示离可交付还有多远&#34;&gt;有成果的演示，离可交付还有多远&lt;/h2&gt;&#xA;&lt;p&gt;一个可以打开的网页已经能说明模型持续组织了多步工作。真实交付还需要处理移动端、异常输入、编辑后的行为，以及别人能否从同样的源码重新构建。我认为最有价值的变化，是有人开始用完整产物衡量模型，而我们可以再往前一步，把验收和维护成本放进同一张记录里。&lt;/p&gt;&#xA;&lt;h2 id=&#34;用两个任务做一次对照&#34;&gt;用两个任务做一次对照&lt;/h2&gt;&#xA;&lt;p&gt;给候选模型同样的初始文件和验收条件。一个任务从零做一份带交互的页面，另一个任务修复存量项目里边界明确的问题。记录初次输出可用比例、需要人工追问几次、总耗时，以及产物能不能被第三人接手。只要后者的返工被隐藏，即使前者的演示很漂亮，也很难判断值不值得迁入日常工作。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.minimax.io/blog/m4&#34;&gt;MiniMax M4 官方发布&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

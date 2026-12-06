@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>TOOD on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/tood/</link>
+    <description>Recent content in TOOD on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/tood/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hello, and welcome to TOOD Journal</title>
+      <link>https://www.tood.win/en/posts/hello-tood/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.tood.win/en/posts/hello-tood/</guid>
+      <description>&lt;p&gt;TOOD Journal is an independent blog about the tools I&amp;rsquo;ve used, the problems I&amp;rsquo;ve solved, and the things I&amp;rsquo;d like to remember.&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-youll-find-here&#34;&gt;What you&amp;rsquo;ll find here&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Tutorials&lt;/strong&gt; explain repeatable steps and the problems that can come up along the way.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Tools&lt;/strong&gt; cover useful software and ways of working.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Notes&lt;/strong&gt; collect observations and discoveries that don&amp;rsquo;t need a full tutorial.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;how-to-follow-along&#34;&gt;How to follow along&lt;/h2&gt;&#xA;&lt;p&gt;Browse by &lt;a href=&#34;https://www.tood.win/en/topics/&#34;&gt;topic&lt;/a&gt; or see every post in the &lt;a href=&#34;https://www.tood.win/en/posts/&#34;&gt;archive&lt;/a&gt;. You can also subscribe via &lt;a href=&#34;https://www.tood.win/en/index.xml&#34;&gt;RSS&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

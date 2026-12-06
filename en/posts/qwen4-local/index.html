@@ -21,6 +21,8 @@
 
 <a href="/en/topics/">Topics</a>
 
+<a href="/en/tags/">Tags</a>
+
 <a href="/en/posts/">Archive</a>
 
 <a href="/en/about/">About</a>
@@ -47,7 +49,7 @@
 <div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/en/topics/ai/">AI in Focus</a></div>
 
 </header>
-
+<div class="reading-grid">
 <div class="prose"><p>On December 4, Qwen released Qwen4-35B-A3B. Its model card describes roughly 35 billion total parameters, about 3 billion active per token, and a native context window of around one million tokens. vLLM announced day-one support for several accelerator families. The most easily misunderstood part of the news is the A3B label.</p>
 <h2 id="compute-and-memory-are-separate-budgets">Compute and memory are separate budgets</h2>
 <p>In a mixture-of-experts model, each token selects a subset of the network. The next token may select different experts, so the runtime still needs access to the relevant weights. Memory also goes to context caches, temporary buffers, and any additional processing for images. Active parameters help explain per-token compute. They are a poor shortcut for the minimum memory needed to load the model.</p>
@@ -59,6 +61,15 @@
 <li><a href="https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b">vLLM release notes</a></li>
 </ul>
 </div>
+<aside class="toc"><h2>Contents</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#compute-and-memory-are-separate-budgets">Compute and memory are separate budgets</a></li>
+    <li><a href="#try-your-workload-before-changing-hardware">Try your workload before changing hardware</a></li>
+    <li><a href="#sources">Sources</a></li>
+  </ul>
+</nav></aside>
+</div>
+<nav class="tag-cloud article-tags" aria-label="Tags"><a href="/en/tags/qwen/">Qwen</a><a href="/en/tags/local-ai/">Local AI</a></nav>
 <p class="next-post"><a href="/en/posts/minimax-m4-benchmarks/">Continue reading · Testing MiniMax M4 beyond the demo reel ↗</a></p>
 </article>
 </main>

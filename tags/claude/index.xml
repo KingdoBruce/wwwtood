@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Claude on 拾光集</title>
+    <link>https://www.tood.win/tags/claude/</link>
+    <description>Recent content in Claude on 拾光集</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:01:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/tags/claude/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Qwen4-Max 和 Claude Fable 5.2 怎样公平对比？</title>
+      <link>https://www.tood.win/posts/qwen-max-fable-comparison/</link>
+      <pubDate>Sun, 06 Dec 2026 12:01:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/qwen-max-fable-comparison/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;原文用相同提示词比较 Qwen4-Max 和 Claude Fable 5.2，还提到一些耗时较长的项目展示。给出同样的提示词是起点，工具权限、重试机会和预算也会改变结果。&lt;/p&gt;&#xA;&lt;p&gt;更容易复现的做法是挑一份真需要修改的代码，给两边相同的起始提交、可用工具、运行时限和验收用例。记录首次可用时间、测试通过率和人工改了什么。注意区分通过 API 使用的 Qwen4-Max 与可本地运行的 Qwen4-35B-A3B。把不同版本和运行方式混在一张表里，比较结果会失去意义。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

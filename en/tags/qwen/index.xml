@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Qwen on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/qwen/</link>
+    <description>Recent content in Qwen on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:10:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/qwen/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Three files to try with Qwen4 at home</title>
+      <link>https://www.tood.win/en/posts/qwen4-vision-local-notes/</link>
+      <pubDate>Sun, 06 Dec 2026 12:10:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/qwen4-vision-local-notes/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Start with a settings screenshot containing fine print, one scanned page, and a short clip. Ask questions you can check: whether a toggle is on, what unit a table uses, or which event happens first. Confirm that your client supports video before testing it. Text prompts alone will miss a missing vision component or sparse frame sampling.&lt;/p&gt;&#xA;&lt;p&gt;The source describes a run on consumer hardware. Quantization, the engine, memory allocation, and input length all affect speed. Note how long each file takes and where the answers go wrong. Our &lt;a href=&#34;https://www.tood.win/en/posts/qwen4-local/&#34;&gt;Qwen4 memory article&lt;/a&gt; covers the hardware budget.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A fairer comparison of Qwen4-Max and Claude Fable 5.2</title>
+      <link>https://www.tood.win/en/posts/qwen-max-fable-comparison/</link>
+      <pubDate>Sun, 06 Dec 2026 12:01:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/qwen-max-fable-comparison/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The original comparison used matching prompts for Qwen4-Max and Claude Fable 5.2, alongside examples of longer projects. Matching prompts is a start. Tool access, retries, and budget can change what gets delivered.&lt;/p&gt;&#xA;&lt;p&gt;Take code that actually needs changing. Give both models the same starting commit, tools, time limit, and acceptance tests. Record time to the first usable result, tests passed, and what a human had to fix. Keep the API-accessed Qwen4-Max separate from the local Qwen4-35B-A3B. Mixing model variants or execution setups undermines the comparison.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Qwen4 and the memory cost of running AI locally</title>
+      <link>https://www.tood.win/en/posts/qwen4-local/</link>
+      <pubDate>Sun, 06 Dec 2026 09:10:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/qwen4-local/</guid>
+      <description>&lt;p&gt;On December 4, Qwen released Qwen4-35B-A3B. Its model card describes roughly 35 billion total parameters, about 3 billion active per token, and a native context window of around one million tokens. vLLM announced day-one support for several accelerator families. The most easily misunderstood part of the news is the A3B label.&lt;/p&gt;&#xA;&lt;h2 id=&#34;compute-and-memory-are-separate-budgets&#34;&gt;Compute and memory are separate budgets&lt;/h2&gt;&#xA;&lt;p&gt;In a mixture-of-experts model, each token selects a subset of the network. The next token may select different experts, so the runtime still needs access to the relevant weights. Memory also goes to context caches, temporary buffers, and any additional processing for images. Active parameters help explain per-token compute. They are a poor shortcut for the minimum memory needed to load the model.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

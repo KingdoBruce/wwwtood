@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Safety on 拾光集</title>
+    <link>https://www.tood.win/tags/ai-safety/</link>
+    <description>Recent content in AI Safety on 拾光集</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 06 Dec 2026 09:02:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/tags/ai-safety/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 治理的新倡议，如何变成组织里可以验收的动作？</title>
+      <link>https://www.tood.win/posts/dumfries-ai-governance/</link>
+      <pubDate>Sun, 06 Dec 2026 09:02:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/dumfries-ai-governance/</guid>
+      <description>&lt;p&gt;12 月 4 日，Ditchley 基金会发布《杜姆弗里斯宫人工智能原则》，提出以人为中心的 AI 开发和应用框架。美联社报道，多家大型 AI 企业代表参与相关活动。它是一项治理倡议；具体适用的法律义务仍需按行业和地区另行判断。&lt;/p&gt;&#xA;&lt;h2 id=&#34;用三个问题检查内部流程&#34;&gt;用三个问题检查内部流程&lt;/h2&gt;&#xA;&lt;p&gt;第一，谁对最终结果负责？第二，有哪些材料可以追溯决定？第三，谁有权暂停系统？拿内容网站举例，最简单的实践是由编辑决定是否发布，同时保存来源、版本和更正记录。问题出现时，可以先撤稿核实，避免等平台或供应商替自己做决定。&lt;/p&gt;&#xA;&lt;h2 id=&#34;让记录随着风险升级&#34;&gt;让记录随着风险升级&lt;/h2&gt;&#xA;&lt;p&gt;简单的摘要任务，只需要抽样核对原文。遇到会影响个人权益的分类或决定，就需要更明确的复核人、申诉路径和可追溯记录。我更看重组织能否拿出一条实际完成的复核记录，例如指出某次模型建议为何被驳回，以及后来修改了什么，而不是只看是否发布了一份原则文件。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai&#34;&gt;Ditchley 基金会发布&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://apnews.com/article/5f2f92509d12c167bd21d9f0964b2625&#34;&gt;美联社报道&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>AI 发现密码学弱点：先分清数学研究和公众实际影响</title>
+      <link>https://www.tood.win/posts/ai-cryptography-post-quantum/</link>
+      <pubDate>Sun, 06 Dec 2026 09:01:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/ai-cryptography-post-quantum/</guid>
+      <description>&lt;p&gt;12 月 5 日，OpenAI 和 Anthropic 发表联合声明，称两家公司在测试未发布的模型时分别发现部分现有密码学方法的底层数学弱点。声明称发现不影响 NIST 后量子密码标准，也不存在对公众的即时威胁。公开的信息到这个层面为止，无法据此判断任一具体服务受到影响。&lt;/p&gt;&#xA;&lt;h2 id=&#34;把三个层面的说法分开看&#34;&gt;把三个层面的说法分开看&lt;/h2&gt;&#xA;&lt;p&gt;研究人员发现理论弱点、工程系统使用涉及的算法、攻击已经对某个服务造成影响，是三个不同的判断。它们各自需要证据。我的理解是，这条消息足以让负责长期系统的人重新检查迁移计划，但不足以从标题推导出「互联网加密已被破解」。&lt;/p&gt;&#xA;&lt;h2 id=&#34;先弄清自己依赖什么&#34;&gt;先弄清自己依赖什么&lt;/h2&gt;&#xA;&lt;p&gt;负责网站或应用的团队可以整理证书、第三方服务、签名组件和长期敏感数据的位置，标明其中哪些组件由供应商维护。关注厂商的正式更新，以及能否在需要时替换算法或升级组件。这样做的收获很具体：即使没有紧急事件，也知道要联系谁、哪些系统更新最快、哪些旧设备需要更长准备时间。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://openai.com/index/joint-statement-recent-advances-cryptography/&#34;&gt;OpenAI 与 Anthropic 联合声明&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592&#34;&gt;美联社报道&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ComfyUI on 拾光集</title>
+    <link>https://www.tood.win/tags/comfyui/</link>
+    <description>Recent content in ComfyUI on 拾光集</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:07:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/tags/comfyui/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>视频动作迁移，先做一个五秒镜头</title>
+      <link>https://www.tood.win/posts/video-motion-transfer-first-shot/</link>
+      <pubDate>Sun, 06 Dec 2026 12:07:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/video-motion-transfer-first-shot/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;把动作从一段视频移到另一张角色图上，最好从一个清楚的动作开始，比如转身或挥手。选一段镜头稳定、手脚没有长时间离开画面的参考视频，搭配一张姿态和拍摄角度接近的角色图。素材用自己拍摄或有权使用的版本。&lt;/p&gt;&#xA;&lt;p&gt;第一次出片先看三处：第一帧人物是否对得上，动作转折有没有跳帧，结束时衣服和脸是否变样。先换参考视频或缩短动作，再考虑加节点、拉长时长。两个变量一起改，很难看出哪一步解决了问题。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

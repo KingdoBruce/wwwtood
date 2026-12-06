@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Translation on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/translation/</link>
+    <description>Recent content in Translation on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 09:05:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/translation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DeepL Aure v2 and the real test of live interpretation</title>
+      <link>https://www.tood.win/en/posts/deepl-aure-live-translation/</link>
+      <pubDate>Sun, 06 Dec 2026 09:05:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/deepl-aure-live-translation/</guid>
+      <description>&lt;p&gt;DeepL launched Aure v2 on November 26. The company says its end-to-end speech translation model cut translation delays by around half compared with its predecessor in internal measurements. That comparison cannot tell you exactly how long the next meeting will pause between speakers.&lt;/p&gt;&#xA;&lt;h2 id=&#34;timing-changes-what-listeners-understand&#34;&gt;Timing changes what listeners understand&lt;/h2&gt;&#xA;&lt;p&gt;A live system has to start producing a translation before the speaker is necessarily done. Waiting for a complete sentence can improve accuracy at the cost of a slower conversation. Starting early can miss a final negation or qualification. I would watch how quickly the system corrects itself and whether listeners notice the correction.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

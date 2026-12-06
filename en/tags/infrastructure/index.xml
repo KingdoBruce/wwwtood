@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Infrastructure on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/infrastructure/</link>
+    <description>Recent content in Infrastructure on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 09:07:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/infrastructure/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What AWS AI Factories change for on-premises AI</title>
+      <link>https://www.tood.win/en/posts/aws-ai-factories-on-prem/</link>
+      <pubDate>Sun, 06 Dec 2026 09:07:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/aws-ai-factories-on-prem/</guid>
+      <description>&lt;p&gt;On December 2, AWS announced that AI Factories can bring selected Anthropic and OpenAI models to customer data centers. The announcement describes an AWS-provided system and services. The capabilities and eligibility relevant to a particular deployment depend on its contract and configuration.&lt;/p&gt;&#xA;&lt;h2 id=&#34;draw-the-data-flows-first&#34;&gt;Draw the data flows first&lt;/h2&gt;&#xA;&lt;p&gt;Map where requests originate, where inference runs, where logs go, who can access them, and what remote support can do. The location of an inference node answers one part of this. Unclear logging and backup boundaries can prevent an organization from making an informed governance decision even if the model runs in its own building.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

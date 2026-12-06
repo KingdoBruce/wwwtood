@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>TOOD on 拾光集</title>
+    <link>https://www.tood.win/tags/tood/</link>
+    <description>Recent content in TOOD on 拾光集</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://www.tood.win/tags/tood/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>你好，欢迎来到拾光集</title>
+      <link>https://www.tood.win/posts/hello-tood/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.tood.win/posts/hello-tood/</guid>
+      <description>&lt;p&gt;拾光集是一个独立的中文博客。这里记录实际用过的工具、解决过的问题，以及想留给以后的经验。&lt;/p&gt;&#xA;&lt;h2 id=&#34;这里会写什么&#34;&gt;这里会写什么&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;教程&lt;/strong&gt;记录可以复现的步骤，以及过程中遇到的问题。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;工具&lt;/strong&gt;介绍实用的软件和工作方法。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;笔记&lt;/strong&gt;留给不必写成教程的观察与发现。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;如何阅读&#34;&gt;如何阅读&lt;/h2&gt;&#xA;&lt;p&gt;可以从&lt;a href=&#34;https://www.tood.win/topics/&#34;&gt;主题索引&lt;/a&gt;找感兴趣的方向，也可以打开&lt;a href=&#34;https://www.tood.win/posts/&#34;&gt;归档&lt;/a&gt;按时间回看。站点提供 &lt;a href=&#34;https://www.tood.win/index.xml&#34;&gt;RSS 订阅&lt;/a&gt;，方便在阅读器里接收更新。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

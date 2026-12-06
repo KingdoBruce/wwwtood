@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Claude on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/claude/</link>
+    <description>Recent content in Claude on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:01:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/claude/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A fairer comparison of Qwen4-Max and Claude Fable 5.2</title>
+      <link>https://www.tood.win/en/posts/qwen-max-fable-comparison/</link>
+      <pubDate>Sun, 06 Dec 2026 12:01:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/qwen-max-fable-comparison/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The original comparison used matching prompts for Qwen4-Max and Claude Fable 5.2, alongside examples of longer projects. Matching prompts is a start. Tool access, retries, and budget can change what gets delivered.&lt;/p&gt;&#xA;&lt;p&gt;Take code that actually needs changing. Give both models the same starting commit, tools, time limit, and acceptance tests. Record time to the first usable result, tests passed, and what a human had to fix. Keep the API-accessed Qwen4-Max separate from the local Qwen4-35B-A3B. Mixing model variants or execution setups undermines the comparison.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

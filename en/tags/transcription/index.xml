@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Transcription on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/transcription/</link>
+    <description>Recent content in Transcription on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 09:06:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/transcription/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Voxtral Transcribe 3 and the hard parts of meeting transcripts</title>
+      <link>https://www.tood.win/en/posts/voxtral-transcribe-three/</link>
+      <pubDate>Sun, 06 Dec 2026 09:06:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/voxtral-transcribe-three/</guid>
+      <description>&lt;p&gt;Mistral’s December 1 technical article describes Voxtral Transcribe 3 and its real-time sibling, speaker attribution, and an expansion to 53 supported languages. It also discusses supplying vocabulary context. For meeting notes, the questions I would ask are who said what, and whether the details that drive decisions survived transcription.&lt;/p&gt;&#xA;&lt;h2 id=&#34;a-correct-sentence-can-still-create-the-wrong-action&#34;&gt;A correct sentence can still create the wrong action&lt;/h2&gt;&#xA;&lt;p&gt;If a transcript attributes “I’ll finish Friday” to the wrong colleague, the assignment is wrong even if every word is right. Accurate attribution does not make up for the wrong date, a missing negation, or a misheard product name. Score transcription quality, attribution, and extracted action items independently.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

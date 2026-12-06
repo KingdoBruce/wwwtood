@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Image Generation on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/image-generation/</link>
+    <description>Recent content in Image Generation on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:02:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/image-generation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What to check in MiniMax H3-Image besides resolution</title>
+      <link>https://www.tood.win/en/posts/h3-image-resolution-editing/</link>
+      <pubDate>Sun, 06 Dec 2026 12:02:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/h3-image-resolution-editing/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;MiniMax H3-Image combines prompt-based generation and reference-image editing. The source highlights high-resolution output. For a blog illustration, try three jobs with the same brief: build a new composition, change only the background color, and replace text while retaining the layout.&lt;/p&gt;&#xA;&lt;p&gt;An edit can reveal problems a first render conceals. Background color may be correct while proportions drift, or a larger image may still have a misspelled heading. Check composition and text with a small preview before committing to a high-resolution render. Review the final image at the actual size your site displays.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What to retest after an image model retires</title>
+      <link>https://www.tood.win/en/posts/openai-image-api-migration/</link>
+      <pubDate>Sun, 06 Dec 2026 09:04:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/openai-image-api-migration/</guid>
+      <description>&lt;p&gt;OpenAI’s API documentation records the December 1 shutdown of GPT Image 1.5 and related model IDs. It lists GPT Image 2.6 Sunburst and Flare as Image API replacements. Teams with pinned model IDs should inspect configuration and the actual API path their scripts call.&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-same-prompt-can-produce-different-production-problems&#34;&gt;The same prompt can produce different production problems&lt;/h2&gt;&#xA;&lt;p&gt;A replacement model may change framing, omit lettering, or leave a different margin. An image can look better and still fail if the logo is misspelled or the background is unexpectedly opaque. I would separate brand constraints from visual preferences. Verify spelling, output size, safe margins, and transparency before judging style.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

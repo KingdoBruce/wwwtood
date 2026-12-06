@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Video Generation on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/video-generation/</link>
+    <description>Recent content in Video Generation on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:09:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/video-generation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What a low-VRAM MiniMax H3 run actually saves</title>
+      <link>https://www.tood.win/en/posts/h3-vulkan-memory/</link>
+      <pubDate>Sun, 06 Dec 2026 12:09:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/h3-vulkan-memory/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The community project h3-ncnn-vulkan brings MiniMax H3 video and audio generation to a Vulkan runtime, giving users outside the CUDA ecosystem another route to try. The original article pairs a low-VRAM example with a three-digit-gigabyte model download. One affects runtime memory; the other affects disk space and initial setup time.&lt;/p&gt;&#xA;&lt;p&gt;For occasional title clips, render one short example. Time it from launch to the saved file, then play it back and check the audio track. Generation time and audio sync will tell you more about everyday use than spare VRAM alone.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Start motion transfer with a five-second shot</title>
+      <link>https://www.tood.win/en/posts/video-motion-transfer-first-shot/</link>
+      <pubDate>Sun, 06 Dec 2026 12:07:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/video-motion-transfer-first-shot/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Start with one clear movement, such as a turn or a wave. Pick a steady reference clip with limbs in view and a character image with a similar pose and camera angle. Use footage you own or have permission to use.&lt;/p&gt;&#xA;&lt;p&gt;Inspect the first frame, the moment the movement changes direction, and the last frame. Look for a bad starting pose, sudden jumps, or changes in the face and clothing. Try a cleaner reference or a shorter movement before adding nodes or extending the clip. Changing one variable makes the result easier to interpret.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why a Sulphur-3 download is not a VRAM estimate</title>
+      <link>https://www.tood.win/en/posts/sulphur3-vram-budget/</link>
+      <pubDate>Sun, 06 Dec 2026 12:06:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/sulphur3-vram-budget/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The source describes a quantized Sulphur-3 file of about 11.43 GB. Generating video also needs room for intermediate tensors, decoding, and the other parts of the workflow. Subtracting the checkpoint size from a 16 GB card is not a useful compatibility test.&lt;/p&gt;&#xA;&lt;p&gt;Measure one short render at a fixed resolution and workflow, then increase a single setting. A load-time failure points toward weights or backend compatibility. A failure near the end is a reason to examine decoding and the extra memory required by additional frames.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A one-image lip-sync clip starts with clean audio</title>
+      <link>https://www.tood.win/en/posts/local-lip-sync-workflow/</link>
+      <pubDate>Sun, 06 Dec 2026 12:04:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/local-lip-sync-workflow/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;A local lip-sync tool can animate a portrait against an audio track. Use a short section with clear vocals and modest backing audio. Trim the long intro and silence. Choose a front-facing image with the mouth visible, and use a portrait and audio you have permission to use.&lt;/p&gt;&#xA;&lt;p&gt;Check a short sample around hard consonants, pauses, and the ending. If the mouth starts early, inspect the silence in the track. If the teeth or jaw flicker, try another portrait with similar lighting. Ten seconds of review can save a full render.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

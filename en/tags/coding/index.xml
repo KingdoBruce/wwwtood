@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Coding on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/coding/</link>
+    <description>Recent content in Coding on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:05:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/coding/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Can Inkling 2 Mini produce a patch worth merging?</title>
+      <link>https://www.tood.win/en/posts/inkling-mini-local-coding/</link>
+      <pubDate>Sun, 06 Dec 2026 12:05:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/inkling-mini-local-coding/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Inkling 2 Mini is pitched for coding and tool use. Give it a narrow bug in an existing project: a search box returns everything for a whitespace-only query, for example. Restrict the change to the search logic and ask how it will verify the result.&lt;/p&gt;&#xA;&lt;p&gt;Count the files changed, check that existing behavior survives, and note how many follow-ups you needed. Try an empty string, Chinese input, and repeated submissions. A small reproducible patch is often a better guide to everyday usefulness than an impressive page built from scratch.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A fairer comparison of Qwen4-Max and Claude Fable 5.2</title>
+      <link>https://www.tood.win/en/posts/qwen-max-fable-comparison/</link>
+      <pubDate>Sun, 06 Dec 2026 12:01:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/qwen-max-fable-comparison/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The original comparison used matching prompts for Qwen4-Max and Claude Fable 5.2, alongside examples of longer projects. Matching prompts is a start. Tool access, retries, and budget can change what gets delivered.&lt;/p&gt;&#xA;&lt;p&gt;Take code that actually needs changing. Give both models the same starting commit, tools, time limit, and acceptance tests. Record time to the first usable result, tests passed, and what a human had to fix. Keep the API-accessed Qwen4-Max separate from the local Qwen4-35B-A3B. Mixing model variants or execution setups undermines the comparison.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Testing MiniMax M4 beyond the demo reel</title>
+      <link>https://www.tood.win/en/posts/minimax-m4-benchmarks/</link>
+      <pubDate>Sun, 06 Dec 2026 09:09:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/minimax-m4-benchmarks/</guid>
+      <description>&lt;p&gt;MiniMax introduced M4 on December 4, reporting 2.74 trillion total parameters, 66 billion active per token, and a million-token context window. Its showcase included browser work, interactive scenes, and a 3D campus. The company said it planned to make weights available after evaluations. The showcase establishes that these selected outputs exist; an everyday completion rate requires a different test.&lt;/p&gt;&#xA;&lt;h2 id=&#34;a-demo-is-one-milestone&#34;&gt;A demo is one milestone&lt;/h2&gt;&#xA;&lt;p&gt;An interactive page demonstrates sustained multi-step work. Delivery also means handling mobile screens, unexpected inputs, subsequent edits, and reproducible builds. What interests me is the shift toward evaluating a finished artifact. The next step is to include acceptance and maintenance in that evaluation.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

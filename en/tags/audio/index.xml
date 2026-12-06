@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Audio on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/audio/</link>
+    <description>Recent content in Audio on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:04:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/audio/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A one-image lip-sync clip starts with clean audio</title>
+      <link>https://www.tood.win/en/posts/local-lip-sync-workflow/</link>
+      <pubDate>Sun, 06 Dec 2026 12:04:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/local-lip-sync-workflow/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;A local lip-sync tool can animate a portrait against an audio track. Use a short section with clear vocals and modest backing audio. Trim the long intro and silence. Choose a front-facing image with the mouth visible, and use a portrait and audio you have permission to use.&lt;/p&gt;&#xA;&lt;p&gt;Check a short sample around hard consonants, pauses, and the ending. If the mouth starts early, inspect the silence in the track. If the teeth or jaw flicker, try another portrait with similar lighting. Ten seconds of review can save a full render.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Voxtral Transcribe 3 and the hard parts of meeting transcripts</title>
+      <link>https://www.tood.win/en/posts/voxtral-transcribe-three/</link>
+      <pubDate>Sun, 06 Dec 2026 09:06:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/voxtral-transcribe-three/</guid>
+      <description>&lt;p&gt;Mistral’s December 1 technical article describes Voxtral Transcribe 3 and its real-time sibling, speaker attribution, and an expansion to 53 supported languages. It also discusses supplying vocabulary context. For meeting notes, the questions I would ask are who said what, and whether the details that drive decisions survived transcription.&lt;/p&gt;&#xA;&lt;h2 id=&#34;a-correct-sentence-can-still-create-the-wrong-action&#34;&gt;A correct sentence can still create the wrong action&lt;/h2&gt;&#xA;&lt;p&gt;If a transcript attributes “I’ll finish Friday” to the wrong colleague, the assignment is wrong even if every word is right. Accurate attribution does not make up for the wrong date, a missing negation, or a misheard product name. Score transcription quality, attribution, and extracted action items independently.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>DeepL Aure v2 and the real test of live interpretation</title>
+      <link>https://www.tood.win/en/posts/deepl-aure-live-translation/</link>
+      <pubDate>Sun, 06 Dec 2026 09:05:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/deepl-aure-live-translation/</guid>
+      <description>&lt;p&gt;DeepL launched Aure v2 on November 26. The company says its end-to-end speech translation model cut translation delays by around half compared with its predecessor in internal measurements. That comparison cannot tell you exactly how long the next meeting will pause between speakers.&lt;/p&gt;&#xA;&lt;h2 id=&#34;timing-changes-what-listeners-understand&#34;&gt;Timing changes what listeners understand&lt;/h2&gt;&#xA;&lt;p&gt;A live system has to start producing a translation before the speaker is necessarily done. Waiting for a complete sentence can improve accuracy at the cost of a slower conversation. Starting early can miss a final negation or qualification. I would watch how quickly the system corrects itself and whether listeners notice the correction.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Agents on 拾光集</title>
+    <link>https://www.tood.win/tags/ai-agents/</link>
+    <description>Recent content in AI Agents on 拾光集</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:08:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/tags/ai-agents/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>试用 Muse.ai，从一件不必联网账号的任务开始</title>
+      <link>https://www.tood.win/posts/muse-agent-first-task/</link>
+      <pubDate>Sun, 06 Dec 2026 12:08:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/muse-agent-first-task/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;原文把 Muse.ai 放在能够操作网页、持续执行任务的个人智能体里讨论。上手时可以先给它一件轻巧的事：找三份产品说明，列出差异，注明链接和查阅日期。这份结果几分钟就能核对，也不用把邮箱、日历或付款信息交给它。&lt;/p&gt;&#xA;&lt;p&gt;重点看它能否指出缺少的信息，能否停在提交表单之前，以及离开页面后还找不找得到任务记录。地区可用性和试用额度随账号与时间变化，以服务商当前帮助说明为准。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gemini 4 Neon 把照片做成表格：多 Agent 何时划算？</title>
+      <link>https://www.tood.win/posts/gemini-neon-agent-swarms/</link>
+      <pubDate>Sun, 06 Dec 2026 09:08:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/gemini-neon-agent-swarms/</guid>
+      <description>&lt;p&gt;Google 在 11 月 18 日介绍 Gemini 4 Neon 时展示了一张特别的表格。其 Antigravity 平台用一组代理把一张照片变成约 10 万格结果，由原生公式实现视觉效果。Google 披露其中有超过 50 万条活跃公式。这是一份厂商演示，报道它的价值在于任务形态，而非证明多代理对所有工作都更快。&lt;/p&gt;&#xA;&lt;h2 id=&#34;可拆分的任务更容易并行&#34;&gt;可拆分的任务更容易并行&lt;/h2&gt;&#xA;&lt;p&gt;如果一组工作能按区域或功能切开，而且每部分有明确的输入输出，就适合让多个代理同时推进。假如所有成员都要更改同一份核心数据，它们还需要等待、合并和复核，节省的生成时间可能被后续协调抵消。计算任务可以通过校验公式或对照样例快速检查，风格一致性则更难自动判断。&lt;/p&gt;&#xA;&lt;h2 id=&#34;试做一次关注合并之后的时间&#34;&gt;试做一次，关注合并之后的时间&lt;/h2&gt;&#xA;&lt;p&gt;例如，把四份独立周报的结构化提取并行化，再用统一字段合并，抽查金额和日期。对照组由一个代理完成同样工作。比较整批用时、人工修订时长，以及发生冲突时能否找到具体来源。如果减少了首轮等待，却需要更久收尾，我会优先改进任务边界，而不是继续加成员。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/&#34;&gt;Google Gemini 4 Neon 发布&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Agent Builder 退役后，怎样让自己的 AI 流程更好迁移？</title>
+      <link>https://www.tood.win/posts/agent-builder-retirement/</link>
+      <pubDate>Sun, 06 Dec 2026 09:03:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/agent-builder-retirement/</guid>
+      <description>&lt;p&gt;OpenAI 的 API 退役公告把 11 月 30 日列为 Agent Builder 的退役日，引导使用 Agents SDK 或 ChatGPT Workspace Agents。这是一个理解平台依赖的具体案例：可视化界面让流程更容易搭建，但图上箭头无法完整说明一项工作怎样才算完成。&lt;/p&gt;&#xA;&lt;h2 id=&#34;先记录行为再决定迁移工具&#34;&gt;先记录行为，再决定迁移工具&lt;/h2&gt;&#xA;&lt;p&gt;用定期整理资料这个任务举例，我会把输入格式、缺字段时的处理、站点来源的核对标准，以及发布所需授权写成短文档。迁移后最容易出错的往往是重试、异常提示和人工审批这些分支，它们在成功演示中很少出现。&lt;/p&gt;&#xA;&lt;h2 id=&#34;验证一次中断后的恢复&#34;&gt;验证一次中断后的恢复&lt;/h2&gt;&#xA;&lt;p&gt;准备一份正常输入、一份为空的输入和一次工具超时，让旧结果或历史记录成为对照。比较新系统是否会重复执行有副作用的步骤，人工驳回之后能否停下来，以及产物与来源能否查回。能带走的核心资产，是这些明确的规则、测试样例和交付约定。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://developers.openai.com/api/docs/deprecations&#34;&gt;OpenAI API 退役公告&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GPU on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/gpu/</link>
+    <description>Recent content in GPU on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:06:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/gpu/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why a Sulphur-3 download is not a VRAM estimate</title>
+      <link>https://www.tood.win/en/posts/sulphur3-vram-budget/</link>
+      <pubDate>Sun, 06 Dec 2026 12:06:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/sulphur3-vram-budget/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The source describes a quantized Sulphur-3 file of about 11.43 GB. Generating video also needs room for intermediate tensors, decoding, and the other parts of the workflow. Subtracting the checkpoint size from a 16 GB card is not a useful compatibility test.&lt;/p&gt;&#xA;&lt;p&gt;Measure one short render at a fixed resolution and workflow, then increase a single setting. A load-time failure points toward weights or backend compatibility. A failure near the end is a reason to examine decoding and the extra memory required by additional frames.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

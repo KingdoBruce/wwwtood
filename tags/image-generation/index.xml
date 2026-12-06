@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Image Generation on 拾光集</title>
+    <link>https://www.tood.win/tags/image-generation/</link>
+    <description>Recent content in Image Generation on 拾光集</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:02:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/tags/image-generation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MiniMax H3-Image，分辨率之外还该看什么？</title>
+      <link>https://www.tood.win/posts/h3-image-resolution-editing/</link>
+      <pubDate>Sun, 06 Dec 2026 12:02:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/h3-image-resolution-editing/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;MiniMax H3-Image 把文生图和参考图编辑放进一个模型，来源文章重点讨论了高分辨率输出。做博客配图时，可以先拿同一张图试三件事：生成新的构图、只改背景颜色、改字但保留版式。&lt;/p&gt;&#xA;&lt;p&gt;编辑测试比第一张样图更能暴露问题。背景换对了，主体比例可能变掉；图变大了，字仍可能多一道笔画。用小图确认构图和文字，再等高分辨率渲染。最终导出时还要检查缩成网站实际尺寸后，关键信息是否仍然清楚。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>旧图像模型退役，生成工作流应该怎样迁移？</title>
+      <link>https://www.tood.win/posts/openai-image-api-migration/</link>
+      <pubDate>Sun, 06 Dec 2026 09:04:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/openai-image-api-migration/</guid>
+      <description>&lt;p&gt;OpenAI 的官方 API 文档显示，GPT Image 1.5 等旧图像接口模型于 12 月 1 日退役，并列出了 GPT Image 2.6 Sunburst 和 Flare 作为 Image API 的替代选项。这条公告针对 API 型号。依赖固定模型名的脚本，应排查配置和实际调用路径。&lt;/p&gt;&#xA;&lt;h2 id=&#34;更换模型之后审核重点也会变化&#34;&gt;更换模型之后，审核重点也会变化&lt;/h2&gt;&#xA;&lt;p&gt;提示词不变，新模型仍可能换构图、漏文字或重新理解留白。对品牌素材来说，一张看起来更好看的图，如果改变了标志拼写或出现底色，仍不符合需求。我会把不可改变的约束和审美偏好分开记录，先查品牌词、版式尺寸、文字安全区和背景透明度，最后才看画面风格。&lt;/p&gt;&#xA;&lt;h2 id=&#34;先验收常用小样再扩到全量&#34;&gt;先验收常用小样，再扩到全量&lt;/h2&gt;&#xA;&lt;p&gt;挑几种经常生成的任务：透明底头像、带标题封面、以及指定比例的配图。保留已验收样例，比较输出尺寸、关键字准确性、重试次数和成本。只要其中一项明显变化，就把新提示词或后处理策略写进版本记录。这样下一次模型退役时，可以快速看出变化发生在哪个环节。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://developers.openai.com/api/docs/deprecations&#34;&gt;OpenAI API 退役公告&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://developers.openai.com/api/docs/models/gpt-image-1.5&#34;&gt;GPT Image 1.5 模型状态&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

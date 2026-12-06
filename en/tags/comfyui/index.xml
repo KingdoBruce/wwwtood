@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ComfyUI on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/comfyui/</link>
+    <description>Recent content in ComfyUI on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:07:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/comfyui/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Start motion transfer with a five-second shot</title>
+      <link>https://www.tood.win/en/posts/video-motion-transfer-first-shot/</link>
+      <pubDate>Sun, 06 Dec 2026 12:07:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/video-motion-transfer-first-shot/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Start with one clear movement, such as a turn or a wave. Pick a steady reference clip with limbs in view and a character image with a similar pose and camera angle. Use footage you own or have permission to use.&lt;/p&gt;&#xA;&lt;p&gt;Inspect the first frame, the moment the movement changes direction, and the last frame. Look for a bad starting pose, sudden jumps, or changes in the face and clothing. Try a cleaner reference or a shorter movement before adding nodes or extending the clip. Changing one variable makes the result easier to interpret.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

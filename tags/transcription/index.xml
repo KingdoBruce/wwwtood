@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Transcription on 拾光集</title>
+    <link>https://www.tood.win/tags/transcription/</link>
+    <description>Recent content in Transcription on 拾光集</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 06 Dec 2026 09:06:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/tags/transcription/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Voxtral Transcribe 3：会议转写最难的是哪一步？</title>
+      <link>https://www.tood.win/posts/voxtral-transcribe-three/</link>
+      <pubDate>Sun, 06 Dec 2026 09:06:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/voxtral-transcribe-three/</guid>
+      <description>&lt;p&gt;Mistral 在 12 月 1 日发布 Voxtral Transcribe 3 的技术说明，介绍了批量和实时语音识别以及说话人归属，并将支持语言扩展到 53 种。该团队还讲解了如何向模型提供词汇上下文。对于要做会议纪要的人，最值得关注的是谁说了什么，以及关键细节会不会被改写。&lt;/p&gt;&#xA;&lt;h2 id=&#34;转对词和分对人都重要&#34;&gt;转对词和分对人都重要&lt;/h2&gt;&#xA;&lt;p&gt;一句「我周五完成」一旦被归给另一位同事，任务分配就错了，即使每个字都识别正确。反过来，发言归属全部正确，但日期、否定词和产品型号出错，也会让会议纪要失去价值。我会把逐字质量、说话人标签和行动项准确性分别核对。&lt;/p&gt;&#xA;&lt;h2 id=&#34;用自己的录音做三段小测试&#34;&gt;用自己的录音做三段小测试&lt;/h2&gt;&#xA;&lt;p&gt;挑一段安静单人讲话、一段多人抢话，以及一段含行话或中英混说的录音。事先写下最重要的词和行动项，测试谁能保住这些信息，再计时人工复核。批量转写与实时字幕可以各测一次，因为前者允许回看，后者更在意延迟和漏掉开头几个词。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/&#34;&gt;Mistral 技术说明&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

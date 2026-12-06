@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Translation on 拾光集</title>
+    <link>https://www.tood.win/tags/translation/</link>
+    <description>Recent content in Translation on 拾光集</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 06 Dec 2026 09:05:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/tags/translation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DeepL Aure v2：实时译音快了一截，开会就能放心交给 AI 吗？</title>
+      <link>https://www.tood.win/posts/deepl-aure-live-translation/</link>
+      <pubDate>Sun, 06 Dec 2026 09:05:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/deepl-aure-live-translation/</guid>
+      <description>&lt;p&gt;DeepL 11 月 26 日发布 Aure v2。公司称，这套端到端语音翻译模型在自家的测试中把翻译延迟降低了约一半。这个结果以其前一代模型和公司的测量条件为参照，不能直接换算成你下一场会议会等待多少秒。&lt;/p&gt;&#xA;&lt;h2 id=&#34;对话顺畅取决于什么时候开口&#34;&gt;对话顺畅取决于什么时候开口&lt;/h2&gt;&#xA;&lt;p&gt;实时系统需要在说话人表达完整前尽早输出。等整句结束可以减少误译，但对话会更慢；过早开口，又可能漏掉句尾的否定或限定条件。我会优先观察模型能不能及时纠正前面的解释，以及听众能不能意识到这个纠正已经发生。&lt;/p&gt;&#xA;&lt;h2 id=&#34;用一次短会找出使用边界&#34;&gt;用一次短会找出使用边界&lt;/h2&gt;&#xA;&lt;p&gt;找两位双语同事，安排一段轻松讨论和一段包含数字、日期与临时改口的工作对话。对照人工笔记，看开话与播报间隔、两人插话时的表现，以及最终确认内容是否一致。轻松讨论可以先让工具承担更多工作；遇到重要承诺，我会把日期、金额和负责人留到结束前再用双方确认的书面内容核对。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.deepl.com/en/press-release/aure-v2&#34;&gt;DeepL Aure v2 发布说明&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

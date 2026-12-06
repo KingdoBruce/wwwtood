@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DeepSeek on 拾光集</title>
+    <link>https://www.tood.win/tags/deepseek/</link>
+    <description>Recent content in DeepSeek on 拾光集</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:03:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/tags/deepseek/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>4B 和 9B 蒸馏模型，别光看它答得多不多</title>
+      <link>https://www.tood.win/posts/small-distilled-model-test/</link>
+      <pubDate>Sun, 06 Dec 2026 12:03:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/small-distilled-model-test/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;来源文章讨论了两款社区蒸馏的小模型。蒸馏可以让小模型接触更大模型给出的答案或推理样例，实际效果仍要看任务。答得多只说明更常给出回应，无法告诉你账算没算对、引用有没有编出来。&lt;/p&gt;&#xA;&lt;p&gt;挑自己常用的三种任务，各备几道能核对的题。同一个问题换个说法再问一遍。快速提取字段时，4B 可能已够用；多条件推理和长材料能不能稳住，需要单独测。把正确率和人工复核时间一起记下来，比比较单一数字更有用。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

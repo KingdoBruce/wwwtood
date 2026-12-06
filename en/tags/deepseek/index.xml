@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DeepSeek on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/deepseek/</link>
+    <description>Recent content in DeepSeek on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:03:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/deepseek/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How to judge a small distilled model beyond answer rate</title>
+      <link>https://www.tood.win/en/posts/small-distilled-model-test/</link>
+      <pubDate>Sun, 06 Dec 2026 12:03:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/small-distilled-model-test/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The source discusses two small community-distilled models. Distillation exposes a smaller model to outputs from a larger one, but what survives depends on the task. Answer frequency says little about arithmetic errors or invented citations.&lt;/p&gt;&#xA;&lt;p&gt;Pick three recurring tasks and prepare a few questions with known answers. Rephrase each prompt once to see whether the result holds up. A 4B model may handle simple extraction; reasoning over several conditions or a long document deserves its own test. Record correctness and review time together.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

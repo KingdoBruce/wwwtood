@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Gemini on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/gemini/</link>
+    <description>Recent content in Gemini on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 09:08:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/gemini/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>When a Gemini 4 Neon agent swarm earns its overhead</title>
+      <link>https://www.tood.win/en/posts/gemini-neon-agent-swarms/</link>
+      <pubDate>Sun, 06 Dec 2026 09:08:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/gemini-neon-agent-swarms/</guid>
+      <description>&lt;p&gt;In its November 18 introduction to Gemini 4 Neon, Google showed a striking spreadsheet. A group of Antigravity agents turned one image into a grid of around 100,000 cells, using more than half a million live formulas. It is a vendor demo, useful for understanding the shape of a task that can benefit from coordination.&lt;/p&gt;&#xA;&lt;h2 id=&#34;parallel-work-needs-seams&#34;&gt;Parallel work needs seams&lt;/h2&gt;&#xA;&lt;p&gt;Agents can make progress independently when regions or functions have clear inputs and outputs. If all agents have to edit the same core data, waiting, merging, and verification can eat the savings. A spreadsheet formula can be checked against a known example. Consistency across several visual interpretations is harder to check automatically.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

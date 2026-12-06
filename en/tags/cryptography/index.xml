@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Cryptography on TOOD Journal</title>
+    <link>https://www.tood.win/en/tags/cryptography/</link>
+    <description>Recent content in Cryptography on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 09:01:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/tags/cryptography/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI and cryptography: what the December joint statement actually says</title>
+      <link>https://www.tood.win/en/posts/ai-cryptography-post-quantum/</link>
+      <pubDate>Sun, 06 Dec 2026 09:01:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/ai-cryptography-post-quantum/</guid>
+      <description>&lt;p&gt;In a December 5 joint statement, OpenAI and Anthropic said tests of unreleased models had separately identified weaknesses in the mathematics underlying some cryptographic protections. The companies said the findings did not affect NIST post-quantum standards or pose an immediate threat to the public. The public statement does not establish the exposure of any specific service.&lt;/p&gt;&#xA;&lt;h2 id=&#34;separate-three-claims&#34;&gt;Separate three claims&lt;/h2&gt;&#xA;&lt;p&gt;A mathematical weakness, the use of an affected technique in a deployed system, and observed harm to a particular service are distinct claims with different evidence requirements. The news gives operators of long-lived systems a reason to review migration plans. It does not justify concluding from a headline that internet encryption has failed.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

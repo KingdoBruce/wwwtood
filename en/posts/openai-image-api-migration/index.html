@@ -21,6 +21,8 @@
 
 <a href="/en/topics/">Topics</a>
 
+<a href="/en/tags/">Tags</a>
+
 <a href="/en/posts/">Archive</a>
 
 <a href="/en/about/">About</a>
@@ -47,7 +49,7 @@
 <div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/en/topics/ai/">AI in Focus</a></div>
 
 </header>
-
+<div class="reading-grid">
 <div class="prose"><p>OpenAI’s API documentation records the December 1 shutdown of GPT Image 1.5 and related model IDs. It lists GPT Image 2.6 Sunburst and Flare as Image API replacements. Teams with pinned model IDs should inspect configuration and the actual API path their scripts call.</p>
 <h2 id="the-same-prompt-can-produce-different-production-problems">The same prompt can produce different production problems</h2>
 <p>A replacement model may change framing, omit lettering, or leave a different margin. An image can look better and still fail if the logo is misspelled or the background is unexpectedly opaque. I would separate brand constraints from visual preferences. Verify spelling, output size, safe margins, and transparency before judging style.</p>
@@ -59,6 +61,15 @@
 <li><a href="https://developers.openai.com/api/docs/models/gpt-image-1.5">GPT Image 1.5 model status</a></li>
 </ul>
 </div>
+<aside class="toc"><h2>Contents</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#the-same-prompt-can-produce-different-production-problems">The same prompt can produce different production problems</a></li>
+    <li><a href="#keep-a-small-set-of-accepted-examples">Keep a small set of accepted examples</a></li>
+    <li><a href="#sources">Sources</a></li>
+  </ul>
+</nav></aside>
+</div>
+<nav class="tag-cloud article-tags" aria-label="Tags"><a href="/en/tags/image-generation/">Image Generation</a><a href="/en/tags/openai/">OpenAI</a></nav>
 <p class="next-post"><a href="/en/posts/agent-builder-retirement/">Continue reading · What Agent Builder’s retirement teaches about portable workflows ↗</a></p>
 </article>
 </main>
