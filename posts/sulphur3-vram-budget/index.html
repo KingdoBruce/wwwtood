@@ -51,7 +51,6 @@
 <div class="prose"><p><em>拾光集编辑部</em></p>
 <p>原文用 Sulphur-3 的量化模型举了个常见例子：下载包约 11.43 GB，可视频生成还要容纳中间张量、解码和工作流里的其他组件。显卡有 16 GB，简单相减也得不出工作流一定能跑的结论。</p>
 <p>判断余量时，可以把短片长度、分辨率和工作流固定，记录一次实测峰值。然后只提高一个参数。加载阶段就失败，先查权重和后端兼容性；生成到后半段才出错，则优先看看解码或帧数带来的额外占用。</p>
-<p><a href="https://www.freedidi.com/26167.html">原文参考</a></p>
 </div>
 <p class="next-post"><a href="/posts/inkling-mini-local-coding/">继续阅读 · Inkling 2 Mini 写代码，怎么判断改动能不能合并？ ↗</a></p>
 </article>

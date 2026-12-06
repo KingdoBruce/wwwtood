@@ -13,14 +13,14 @@
       <link>https://www.tood.win/posts/sulphur3-vram-budget/</link>
       <pubDate>Sun, 06 Dec 2026 12:06:00 +0800</pubDate>
       <guid>https://www.tood.win/posts/sulphur3-vram-budget/</guid>
-      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;原文用 Sulphur-3 的量化模型举了个常见例子：下载包约 11.43 GB，可视频生成还要容纳中间张量、解码和工作流里的其他组件。显卡有 16 GB，简单相减也得不出工作流一定能跑的结论。&lt;/p&gt;&#xA;&lt;p&gt;判断余量时，可以把短片长度、分辨率和工作流固定，记录一次实测峰值。然后只提高一个参数。加载阶段就失败，先查权重和后端兼容性；生成到后半段才出错，则优先看看解码或帧数带来的额外占用。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26167.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;原文用 Sulphur-3 的量化模型举了个常见例子：下载包约 11.43 GB，可视频生成还要容纳中间张量、解码和工作流里的其他组件。显卡有 16 GB，简单相减也得不出工作流一定能跑的结论。&lt;/p&gt;&#xA;&lt;p&gt;判断余量时，可以把短片长度、分辨率和工作流固定，记录一次实测峰值。然后只提高一个参数。加载阶段就失败，先查权重和后端兼容性；生成到后半段才出错，则优先看看解码或帧数带来的额外占用。&lt;/p&gt;</description>
     </item>
     <item>
       <title>4B 和 9B 蒸馏模型，别光看它答得多不多</title>
       <link>https://www.tood.win/posts/small-distilled-model-test/</link>
       <pubDate>Sun, 06 Dec 2026 12:03:00 +0800</pubDate>
       <guid>https://www.tood.win/posts/small-distilled-model-test/</guid>
-      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;来源文章讨论了两款社区蒸馏的小模型。蒸馏可以让小模型接触更大模型给出的答案或推理样例，实际效果仍要看任务。答得多只说明更常给出回应，无法告诉你账算没算对、引用有没有编出来。&lt;/p&gt;&#xA;&lt;p&gt;挑自己常用的三种任务，各备几道能核对的题。同一个问题换个说法再问一遍。快速提取字段时，4B 可能已够用；多条件推理和长材料能不能稳住，需要单独测。把正确率和人工复核时间一起记下来，比比较单一数字更有用。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26084.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;来源文章讨论了两款社区蒸馏的小模型。蒸馏可以让小模型接触更大模型给出的答案或推理样例，实际效果仍要看任务。答得多只说明更常给出回应，无法告诉你账算没算对、引用有没有编出来。&lt;/p&gt;&#xA;&lt;p&gt;挑自己常用的三种任务，各备几道能核对的题。同一个问题换个说法再问一遍。快速提取字段时，4B 可能已够用；多条件推理和长材料能不能稳住，需要单独测。把正确率和人工复核时间一起记下来，比比较单一数字更有用。&lt;/p&gt;</description>
     </item>
     <item>
       <title>你好，欢迎来到拾光集</title>
