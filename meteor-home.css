@@ -13,15 +13,21 @@
 }
 .meteor-home a { text-decoration: none; }
 .meteor-home .wrap { width: min(1296px, calc(100% - 48px)); }
-.meteor-home .masthead { min-height: 120px; padding: 30px 0; border: 0; background: var(--paper); }
+.meteor-home .masthead { position: relative; z-index: 5; min-height: 96px; padding: 25px 0; border: 0; background: var(--paper); }
 .meteor-home .masthead .brand { width: 120px; }
 .meteor-home .brand-copy { display: none; }
-.meteor-home .masthead nav { border: 0; margin: 0; justify-content: flex-end; gap: 25px; }
-.meteor-home .masthead nav a { font-size: 16px; font-weight: 400; background: none; border: 0; padding: 8px 0; }
-.meteor-home .masthead nav a[aria-current] { color: var(--accent); }
-.meteor-home .masthead-actions { gap: 12px; }
-.meteor-home .masthead-actions button { border: 0; background: transparent; color: var(--ink); font-size: 13px; }
-.meteor-home .masthead-actions [data-quick-search] { background: var(--coral); color: #fff; font-weight: 400; padding: 7px 13px; }
+.meteor-home .masthead nav { border: 0; margin: 0; justify-content: flex-end; gap: 20px; }
+.meteor-home .masthead nav a { font-size: 13px; font-weight: 400; background: none; border: 0; padding: 8px 0; transition: color .2s ease; }
+.meteor-home .masthead nav a[aria-current] { color: #fff; background: linear-gradient(120deg, #fe4f70, #ffa387); border-radius: 999px; padding: 8px 16px; }
+.meteor-home .masthead-actions { gap: 10px; }
+.meteor-home .masthead-actions button { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; border: 0; background: transparent; color: var(--ink); cursor: pointer; }
+.meteor-home .masthead-actions button svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.meteor-home .masthead-actions [data-quick-search], .meteor-home .masthead.has-menu [data-mobile-menu] { display: inline-flex; border-radius: 50%; background: linear-gradient(120deg, #fe4f70, #ffa387); color: #fff; box-shadow: 0 3px 5px #fe4f7026; }
+.meteor-home .masthead-actions [data-color-mode] { order: -2; margin-right: 8px; }
+.meteor-home .masthead-actions [data-quick-search] { order: -1; }
+.meteor-home .masthead-actions [data-color-mode] svg { width: 18px; height: 18px; }
+.meteor-home .masthead-actions [data-color-mode] svg circle { fill: currentColor; }
+.meteor-home .masthead-actions button:hover { filter: brightness(1.05); }
 .meteor-home .language-control { border: 0; }
 .meteor-home .language-control span { background: var(--mint); color: var(--accent); }
 .meteor-home .news-lead { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 24px; margin: 0 0 35px; }
@@ -134,6 +140,8 @@
   .meteor-home .masthead { grid-template-columns: 120px minmax(0, 1fr) auto; gap: 30px; }
   .meteor-home .masthead nav { grid-column: 2; grid-row: 1; }
   .meteor-home .masthead-actions { grid-column: 3; }
+  .meteor-home .masthead.menu-open nav { position: absolute; right: 0; top: calc(100% - 10px); display: grid; min-width: 190px; gap: 5px; padding: 15px; background: var(--paper); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 30px #20365620; }
+  .meteor-home .masthead.menu-open nav a { padding: 8px 16px; }
 }
 @media (max-width: 1059px) {
   .meteor-home .masthead { min-height: 100px; padding: 20px 0; }
@@ -154,9 +162,10 @@
   .meteor-home .wrap { width: calc(100% - 28px); }
   .meteor-home .masthead { min-height: 80px; padding: 15px 0; }
   .meteor-home .masthead .brand { width: 90px; }
-  .meteor-home .masthead-actions { gap: 3px; }
-  .meteor-home .masthead-actions button { font-size: 11px; padding: 5px; }
-  .meteor-home .masthead-actions [data-quick-search] { padding: 5px 7px; }
+  .meteor-home .masthead-actions { gap: 6px; }
+  .meteor-home .masthead-actions button { width: 30px; height: 30px; padding: 0; }
+  .meteor-home .masthead-actions button svg { width: 17px; height: 17px; }
+  .meteor-home .masthead-actions [data-color-mode] { margin-right: 0; }
   .meteor-home .news-slides { min-height: 300px; }
   .meteor-home .news-slide-copy { padding: 20px 20px 35px; }
   .meteor-home .news-slide-copy h1, .meteor-home .news-slide-copy h2 { font-size: 19.2px; margin-bottom: 10px; white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }

@@ -13,6 +13,9 @@ function setMenu(open) {
 header.classList.add('has-menu');
 menu.hidden = false;
 menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
+document.addEventListener('click', event => {
+  if (!header.contains(event.target)) setMenu(false);
+});
 header.addEventListener('keydown', event => {
   if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
     setMenu(false);
@@ -22,7 +25,9 @@ header.addEventListener('keydown', event => {
 
 function setTheme(dark) {
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-  theme.textContent = dark ? theme.dataset.lightLabel : theme.dataset.darkLabel;
+  const label = dark ? theme.dataset.lightLabel : theme.dataset.darkLabel;
+  (theme.querySelector('[data-theme-label]') ?? theme).textContent = label;
+  theme.setAttribute('aria-label', label);
   theme.setAttribute('aria-pressed', String(dark));
 }
 try { setTheme(localStorage.getItem('tood-color') === 'dark'); } catch { setTheme(false); }
