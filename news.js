@@ -5,6 +5,18 @@ const theme = document.querySelector('[data-color-mode]');
 const search = document.querySelector('[data-quick-search]');
 const dialog = document.querySelector('#quick-search');
 
+const randomPosts = document.querySelector('[data-random-posts]');
+if (randomPosts) {
+  const posts = [...randomPosts.children];
+  for (let i = posts.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [posts[i], posts[j]] = [posts[j], posts[i]];
+  }
+  const selected = posts.slice(0, 6);
+  for (const post of selected) post.hidden = false;
+  randomPosts.replaceChildren(...selected);
+}
+
 const sidebar = document.querySelector('.meteor-home .news-columns > .news-sidebar');
 if (sidebar) {
   const updateSidebarHeight = () => {
