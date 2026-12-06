@@ -9,7 +9,7 @@
 <link rel="alternate" type="application/rss+xml" title="拾光集" href="/index.xml">
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/">
 <link rel="stylesheet" href="/site.css?v=meteor-20261206">
-<link rel="stylesheet" href="/meteor-home.css?v=20261206">
+<link rel="stylesheet" href="/meteor-home.css?v=20261206-pagination-tags">
 <script src="/language.js" defer></script>
 <script src="/news.js?v=meteor-20261206" defer></script>
 </head>
@@ -58,6 +58,7 @@
 <label for="quick-query">关键词</label><input id="quick-query" name="q" type="search" required><button>搜索</button></form>
 </dialog>
 <main class="wrap" id="main">
+
 
 
 
@@ -179,7 +180,7 @@
 </article></div>
 </section>
 
-<section><div class="section-head"><h2><span>最新</span>文章</h2><a href="/posts/">全部文章 →</a></div>
+<section id="latest-posts"><div class="section-head"><h2><span>最新</span>文章</h2><a href="/posts/">全部文章 →</a></div>
 <div class="news-filter" hidden aria-label="分类"><button type="button" data-topic-filter="" aria-pressed="true">全部</button>
 <button type="button" data-topic-filter="/topics/ai/" aria-pressed="false">AI 热点</button><button type="button" data-topic-filter="/topics/%E7%AC%94%E8%AE%B0/" aria-pressed="false">笔记</button><button type="button" data-topic-filter="/topics/%E5%B7%A5%E5%85%B7/" aria-pressed="false">工具</button><button type="button" data-topic-filter="/topics/%E6%95%99%E7%A8%8B/" aria-pressed="false">教程</button></div>
 <div class="news-feed">
@@ -253,87 +254,19 @@
 <h3><a href="/posts/qwen-max-fable-comparison/">Qwen4-Max 和 Claude Fable 5.2 怎样公平对比？</a></h3><p>用同一份源码、验收条件和费用上限比较实际交付。</p>
 <div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
 </article>
-</div><div data-feed-item data-topics="/topics/ai/ ">
-<article class="post-row">
-<img class="post-cover" src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" width="600" height="390" alt="" loading="lazy">
-<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
-<h3><a href="/posts/qwen4-local/">Qwen4 发布：激活参数少，为什么本地运行仍吃内存？</a></h3><p>从模型权重、上下文缓存和量化三个角度理解新一代开放权重模型。</p>
-<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
-</article>
-</div><div data-feed-item data-topics="/topics/ai/ ">
-<article class="post-row">
-<img class="post-cover" src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" width="600" height="390" alt="" loading="lazy">
-<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
-<h3><a href="/posts/minimax-m4-benchmarks/">MiniMax M4 的大招，应该怎样用自己的任务验证？</a></h3><p>用交付物、返工成本和复现性检验擅长长任务的旗舰模型。</p>
-<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
-</article>
-</div><div data-feed-item data-topics="/topics/ai/ ">
-<article class="post-row">
-<img class="post-cover" src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" width="600" height="390" alt="" loading="lazy">
-<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
-<h3><a href="/posts/gemini-neon-agent-swarms/">Gemini 4 Neon 把照片做成表格：多 Agent 何时划算？</a></h3><p>从 Google 的表格演示拆解并行协作、校验和收尾成本。</p>
-<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
-</article>
-</div><div data-feed-item data-topics="/topics/ai/ ">
-<article class="post-row">
-<img class="post-cover" src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" width="600" height="390" alt="" loading="lazy">
-<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
-<h3><a href="/posts/aws-ai-factories-on-prem/">AWS AI Factories 进客户机房，企业应该算哪几笔账？</a></h3><p>把部署位置、服务边界和完整运营成本分开考察。</p>
-<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
-</article>
-</div><div data-feed-item data-topics="/topics/ai/ ">
-<article class="post-row">
-<img class="post-cover" src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" width="600" height="390" alt="" loading="lazy">
-<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
-<h3><a href="/posts/voxtral-transcribe-three/">Voxtral Transcribe 3：会议转写最难的是哪一步？</a></h3><p>用真实会议里的口音、重叠说话和专有名词评估转写。</p>
-<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
-</article>
-</div><div data-feed-item data-topics="/topics/ai/ ">
-<article class="post-row">
-<img class="post-cover" src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" width="600" height="390" alt="" loading="lazy">
-<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
-<h3><a href="/posts/deepl-aure-live-translation/">DeepL Aure v2：实时译音快了一截，开会就能放心交给 AI 吗？</a></h3><p>从延迟、语义修正和双向对话判断实时翻译是否可靠。</p>
-<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
-</article>
-</div><div data-feed-item data-topics="/topics/ai/ ">
-<article class="post-row">
-<img class="post-cover" src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" width="600" height="390" alt="" loading="lazy">
-<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
-<h3><a href="/posts/openai-image-api-migration/">旧图像模型退役，生成工作流应该怎样迁移？</a></h3><p>模型更换会影响构图、品牌颜色、文字和透明边缘，适合建立小样回归集。</p>
-<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
-</article>
-</div><div data-feed-item data-topics="/topics/ai/ ">
-<article class="post-row">
-<img class="post-cover" src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" width="600" height="390" alt="" loading="lazy">
-<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
-<h3><a href="/posts/agent-builder-retirement/">Agent Builder 退役后，怎样让自己的 AI 流程更好迁移？</a></h3><p>把流程、权限和验收样例写清楚，降低平台切换成本。</p>
-<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
-</article>
-</div><div data-feed-item data-topics="/topics/ai/ ">
-<article class="post-row">
-<img class="post-cover" src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" width="600" height="390" alt="" loading="lazy">
-<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
-<h3><a href="/posts/dumfries-ai-governance/">AI 治理的新倡议，如何变成组织里可以验收的动作？</a></h3><p>从目标、可追溯证据和停止权限，判断治理倡议能否进入日常。</p>
-<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
-</article>
-</div><div data-feed-item data-topics="/topics/ai/ ">
-<article class="post-row">
-<img class="post-cover" src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" width="600" height="390" alt="" loading="lazy">
-<div><div class="post-topics"><a href="/topics/ai/">AI 热点</a></div>
-<h3><a href="/posts/ai-cryptography-post-quantum/">AI 发现密码学弱点：先分清数学研究和公众实际影响</a></h3><p>解读联合声明的范围，以及团队能做的常规密码资产盘点。</p>
-<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
-</article>
-</div><div data-feed-item data-topics="/topics/%E7%AC%94%E8%AE%B0/ ">
-<article class="post-row">
-<img class="post-cover" src="/meteor/61834f698a767_hu_9cb1dd3732b808fb.jpeg" width="600" height="390" alt="" loading="lazy">
-<div><div class="post-topics"><a href="/topics/%E7%AC%94%E8%AE%B0/">笔记</a></div>
-<h3><a href="/posts/hello-tood/">你好，欢迎来到拾光集</a></h3><p>从一页空白重新开始，记录值得留下的工具、实践和发现。</p>
-<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>约 1 分钟</span></div></div>
-</article>
 </div>
 <p data-empty-feed hidden>这个页面暂时没有文章。</p></div>
+
+<nav class="home-pagination" aria-label="文章分页">
+
+<span aria-current="page">1</span><a href="/page/2/#latest-posts" aria-label="第 2 页">2</a><a href="/page/3/#latest-posts" aria-label="第 3 页">3</a>
+<a href="/page/2/#latest-posts" rel="next">下一页</a>
+</nav>
+
 </section>
 </div>
+
+
 
 
 <aside class="news-sidebar">
@@ -365,7 +298,7 @@
 </section>
 
 
-<section class="news-panel"><h2><a href="/tags/">标签</a></h2><div class="tag-cloud"><a href="/tags/ai-agents/">AI Agents</a><a href="/tags/ai-safety/">AI Safety</a><a href="/tags/audio/">Audio</a><a href="/tags/claude/">Claude</a><a href="/tags/coding/">Coding</a><a href="/tags/comfyui/">ComfyUI</a><a href="/tags/cryptography/">Cryptography</a><a href="/tags/deepseek/">DeepSeek</a><a href="/tags/gemini/">Gemini</a><a href="/tags/governance/">Governance</a></div></section>
+<section class="news-panel sidebar-tags"><h2><a href="/tags/">标签云 <span aria-hidden="true">⇀</span></a></h2><div class="tag-cloud"><a href="/tags/ai-agents/">AI Agents</a><a href="/tags/ai-safety/">AI Safety</a><a href="/tags/audio/">Audio</a><a href="/tags/claude/">Claude</a><a href="/tags/coding/">Coding</a><a href="/tags/comfyui/">ComfyUI</a><a href="/tags/cryptography/">Cryptography</a><a href="/tags/deepseek/">DeepSeek</a><a href="/tags/gemini/">Gemini</a><a href="/tags/governance/">Governance</a></div></section>
 
 </aside>
 
