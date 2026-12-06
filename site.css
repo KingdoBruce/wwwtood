@@ -306,7 +306,7 @@ span.result-mark { display: grid; place-items: center; text-align: center; font-
 .footer-grid section > a:not(.brand) { display: block; width: fit-content; font-size: 14px; margin-top: 4px; color: var(--muted); }
 .footer-grid h2 { margin: 0 0 6px; font-size: 15px; }
 .footer-grid p { font-size: 14px; color: var(--muted); margin: 9px 0 0; }
-.footer-grid .brand { width: 105px; }
+.footer-grid .brand { width: 140px; }
 @media (max-width: 680px) {
   .hot-grid { grid-template-columns: minmax(0, 1fr); }
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
