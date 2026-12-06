@@ -250,7 +250,7 @@
 
 .meteor-home .site-footer { background: var(--paper); border-top: 5px solid transparent; border-image: linear-gradient(90deg, #ff9eaf, #ffd1b7, #ff9eaf) 1; padding: 0; }
 .meteor-home .site-footer > .wrap { background: var(--paper); padding-inline: max(24px, calc((100% - 1216px) / 2)); }
-.meteor-home .footer-grid { display: grid; grid-template-columns: minmax(0, 2.7fr) minmax(0, .9fr) minmax(0, .8fr) minmax(0, 1.55fr) minmax(0, 1.5fr); gap: 38px; padding: 48px 0 82px; }
+.meteor-home .footer-grid { display: grid; grid-template-columns: minmax(0, 2.7fr) minmax(0, .9fr) minmax(0, .8fr) minmax(0, 1.55fr) minmax(0, 1.5fr); gap: 38px; padding: 48px 0 41px; }
 .meteor-home .footer-grid .brand { width: 105px; }
 .meteor-home .footer-grid p { margin: 22px 0 0; font-size: 13px; line-height: 1.7; color: #657998; }
 .meteor-home .footer-grid h2 { margin: 2px 0 18px; font-size: 18px; line-height: 1.5; color: var(--ink); position: relative; padding-bottom: 6px; }
@@ -268,7 +268,7 @@
 .meteor-home .footer-copyright { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; color: #657998; }
 .meteor-home .site-footer a:hover { color: var(--accent); }
 @media (max-width: 1059px) {
-  .meteor-home .footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; padding-bottom: 48px; }
+  .meteor-home .footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; padding-bottom: 24px; }
   .meteor-home .footer-intro { grid-column: span 2; }
   .meteor-home .footer-follow { grid-column: span 2; max-width: 260px; }
 }
