@@ -273,13 +273,16 @@ span.result-mark { display: grid; place-items: center; text-align: center; font-
 .category-feed { max-width: none; }
 .category-feed .post-row, .related-posts .post-row { grid-template-columns: clamp(96px, 19vw, 225px) minmax(0, 1fr); padding-block: 17px; }
 .detail-columns { margin-block: 14px 52px; }
-.article-head { padding-top: 5px; margin-bottom: 18px; }
-.article-head h1 { font-size: clamp(27px, 3.5vw, 46px); font-weight: 650; line-height: 1.38; }
+.article-head { padding-top: 18px; margin-bottom: 25px; text-align: center; }
+.article-body .article-head h1 { font-size: 24px; font-weight: 300; line-height: 1.85; letter-spacing: .5em; text-wrap: balance; }
+.article-head .metadata { justify-content: center; }
 .article-byline { font-weight: 700; }
 .article-cover { width: 100%; height: auto; aspect-ratio: 1140 / 480; object-fit: cover; border-radius: 9px; display: block; margin-bottom: 18px; }
-.article-body .prose { line-height: 2; }
-.article-body .prose p { margin-block: 0 1.2em; }
-.article-body .prose blockquote { margin-inline: 0; padding: 6px 15px; border-inline-start: 4px solid var(--violet); background: var(--surface); border-radius: 5px; }
+.article-body .prose { line-height: 2.5; letter-spacing: .035em; }
+.article-body .prose p { margin-block: 0 40px; }
+.article-body .prose blockquote { margin: 0 0 40px; font-size: 14px; color: #717b8b; text-align: center; }
+.article-body .prose blockquote > :last-child { margin-bottom: 0; }
+:root[data-theme="dark"] .article-body .prose blockquote { color: #aeb5c6; }
 .article-about { background: var(--panel); border-radius: 9px; padding: 14px 18px; margin-block: 21px; }
 .article-about h2 { font-size: 17px; margin: 0 0 4px; }
 .article-about p { margin: 0; color: var(--muted); font-size: 14px; }
