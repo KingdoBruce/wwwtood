@@ -5,6 +5,15 @@ const theme = document.querySelector('[data-color-mode]');
 const search = document.querySelector('[data-quick-search]');
 const dialog = document.querySelector('#quick-search');
 
+const updateHeaderHeight = () => {
+  document.documentElement.style.setProperty('--header-height', header.offsetHeight + 'px');
+};
+updateHeaderHeight();
+new ResizeObserver(updateHeaderHeight).observe(header);
+const updateHeaderScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 20);
+window.addEventListener('scroll', updateHeaderScroll, { passive: true });
+updateHeaderScroll();
+
 const randomPosts = document.querySelector('[data-random-posts]');
 if (randomPosts) {
   const posts = [...randomPosts.children];

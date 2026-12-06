@@ -13,7 +13,7 @@
 }
 .meteor-home a { text-decoration: none; }
 .meteor-home .wrap { width: min(1296px, calc(100% - 48px)); }
-.meteor-home .masthead { position: relative; z-index: 5; min-height: 96px; padding: 25px 0; border: 0; background: var(--paper); }
+.meteor-home .masthead { position: sticky; top: 0; z-index: 30; min-height: 96px; padding: 25px 0; border: 0; background: var(--paper); }
 .meteor-home .masthead .brand { width: 150px; }
 .meteor-home .brand-copy { display: none; }
 .meteor-home .masthead nav { border: 0; margin: 0; justify-content: flex-end; gap: 20px; }
