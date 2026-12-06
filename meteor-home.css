@@ -222,3 +222,26 @@
 .meteor-home .article-disclaimer strong { color: var(--ink); font-weight: 600; }
 .meteor-home .article-disclaimer a { color: var(--accent); }
 .meteor-home .article-disclaimer code { font: inherit; color: var(--ink); }
+
+.meteor-home .news-feed { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+.meteor-home .news-feed > [data-feed-item], .meteor-home .news-feed > [data-empty-feed] { grid-column: 1 / -1; }
+.meteor-home .news-feed > .latest-card-item { grid-column: auto; margin-bottom: 24px; }
+.meteor-home .latest-card { border: 1px solid var(--line); border-radius: 16px; overflow: hidden; height: 100%; background: var(--paper); }
+.meteor-home .latest-card-photo { position: relative; }
+.meteor-home .latest-card-photo > a { display: block; overflow: hidden; }
+.meteor-home .latest-card-photo img { display: block; width: 100%; aspect-ratio: 1.86; object-fit: cover; transition: transform .7s ease; }
+.meteor-home .latest-card-photo:hover img { transform: scale(1.07); }
+.meteor-home .latest-card-photo .post-topics { position: absolute; top: 26px; left: 0; }
+.meteor-home .latest-card-copy { padding: 18px 16px 20px; }
+.meteor-home .latest-card-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; color: var(--muted); font-size: 12px; }
+.meteor-home .latest-card-meta a { color: var(--muted); }
+.meteor-home .latest-card-meta a span { color: var(--ink); margin-right: 4px; }
+.meteor-home .latest-card h3 { margin: 20px 0 16px; font-size: 18px; line-height: 1.5; font-weight: 600; }
+.meteor-home .latest-card-copy > p { color: var(--muted); font-size: 14px; line-height: 1.75; margin: 0 0 20px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 3.5em; }
+.meteor-home .latest-card-bottom { display: flex; align-items: center; justify-content: space-between; color: var(--muted); }
+.meteor-home .latest-card-bottom a { color: var(--ink); font-size: 11px; font-weight: 600; letter-spacing: 2px; }
+.meteor-home .latest-card-bottom a span { margin-left: 8px; }
+@media (max-width: 600px) {
+  .meteor-home .news-feed { grid-template-columns: minmax(0, 1fr); }
+  .meteor-home .latest-card h3 { font-size: 17px; }
+}
