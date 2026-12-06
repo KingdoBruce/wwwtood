@@ -10,13 +10,14 @@
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/agent-builder-retirement/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/agent-builder-retirement/">
 <link rel="stylesheet" href="/site.css">
 <script src="/language.js" defer></script>
+<script src="/news.js" defer></script>
 </head>
 <body>
 <header class="wrap masthead">
 
 <a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
 <div class="brand-copy"><strong>拾光集</strong><span>独立科技博客</span></div>
-<nav aria-label="主导航">
+<nav id="site-navigation" aria-label="主导航">
 
 
 <a href="/">首页</a>
@@ -38,6 +39,9 @@
 
 </nav>
 <div class="masthead-actions">
+<button type="button" data-mobile-menu aria-controls="site-navigation" aria-expanded="false" hidden>菜单</button>
+<button type="button" data-quick-search hidden>快捷搜索</button>
+<button type="button" data-color-mode data-dark-label="深色" data-light-label="浅色" aria-pressed="false" hidden>深色</button>
 
 
 
@@ -47,6 +51,11 @@
 
 </div>
 </header>
+<dialog id="quick-search" aria-labelledby="quick-search-heading">
+<button type="button" data-close-search aria-label="关闭搜索">×</button><h2 id="quick-search-heading">搜索</h2>
+<form class="search-form" action="/search/" role="search">
+<label for="quick-query">关键词</label><input id="quick-query" name="q" type="search" required><button>搜索</button></form>
+</dialog>
 <main class="wrap" id="main">
 <article class="reading">
 <header class="page-head">
@@ -58,14 +67,7 @@
 
 </header>
 
-<div class="reading-grid has-toc">
-<aside class="toc"><h2>本文目录</h2><nav id="TableOfContents">
-  <ul>
-    <li><a href="#先记录行为再决定迁移工具">先记录行为，再决定迁移工具</a></li>
-    <li><a href="#验证一次中断后的恢复">验证一次中断后的恢复</a></li>
-    <li><a href="#来源">来源</a></li>
-  </ul>
-</nav></aside>
+<div class="news-columns inner-columns">
 <div class="prose"><p>OpenAI 的 API 退役公告把 11 月 30 日列为 Agent Builder 的退役日，引导使用 Agents SDK 或 ChatGPT Workspace Agents。这是一个理解平台依赖的具体案例：可视化界面让流程更容易搭建，但图上箭头无法完整说明一项工作怎样才算完成。</p>
 <h2 id="先记录行为再决定迁移工具">先记录行为，再决定迁移工具</h2>
 <p>用定期整理资料这个任务举例，我会把输入格式、缺字段时的处理、站点来源的核对标准，以及发布所需授权写成短文档。迁移后最容易出错的往往是重试、异常提示和人工审批这些分支，它们在成功演示中很少出现。</p>
@@ -76,6 +78,14 @@
 <li><a href="https://developers.openai.com/api/docs/deprecations">OpenAI API 退役公告</a></li>
 </ul>
 </div>
+<aside class="toc news-panel"><h2>本文目录</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#先记录行为再决定迁移工具">先记录行为，再决定迁移工具</a></li>
+    <li><a href="#验证一次中断后的恢复">验证一次中断后的恢复</a></li>
+    <li><a href="#来源">来源</a></li>
+  </ul>
+</nav></aside>
+
 </div>
 <nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/ai-agents/">AI Agents</a><a href="/tags/openai/">OpenAI</a></nav>
 <p class="next-post"><a href="/posts/dumfries-ai-governance/">继续阅读 · AI 治理的新倡议，如何变成组织里可以验收的动作？ ↗</a></p>

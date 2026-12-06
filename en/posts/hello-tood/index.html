@@ -10,13 +10,14 @@
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/hello-tood/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/hello-tood/">
 <link rel="stylesheet" href="/site.css">
 <script src="/language.js" defer></script>
+<script src="/news.js" defer></script>
 </head>
 <body>
 <header class="wrap masthead">
 
 <a class="brand" href="/en/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
 <div class="brand-copy"><strong>TOOD Journal</strong><span>Independent tech blog</span></div>
-<nav aria-label="Main navigation">
+<nav id="site-navigation" aria-label="Main navigation">
 
 
 <a href="/en/">Home</a>
@@ -38,6 +39,9 @@
 
 </nav>
 <div class="masthead-actions">
+<button type="button" data-mobile-menu aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
+<button type="button" data-quick-search hidden>Quick search</button>
+<button type="button" data-color-mode data-dark-label="Dark" data-light-label="Light" aria-pressed="false" hidden>Dark</button>
 
 
 
@@ -47,6 +51,11 @@
 
 </div>
 </header>
+<dialog id="quick-search" aria-labelledby="quick-search-heading">
+<button type="button" data-close-search aria-label="Close search">×</button><h2 id="quick-search-heading">Search</h2>
+<form class="search-form" action="/en/search/" role="search">
+<label for="quick-query">Keyword</label><input id="quick-query" name="q" type="search" required><button>Search</button></form>
+</dialog>
 <main class="wrap" id="main">
 <article class="reading">
 <header class="page-head">
@@ -58,13 +67,7 @@
 
 </header>
 
-<div class="reading-grid has-toc">
-<aside class="toc"><h2>Contents</h2><nav id="TableOfContents">
-  <ul>
-    <li><a href="#what-youll-find-here">What you&rsquo;ll find here</a></li>
-    <li><a href="#how-to-follow-along">How to follow along</a></li>
-  </ul>
-</nav></aside>
+<div class="news-columns inner-columns">
 <div class="prose"><p>TOOD Journal is an independent blog about the tools I&rsquo;ve used, the problems I&rsquo;ve solved, and the things I&rsquo;d like to remember.</p>
 <h2 id="what-youll-find-here">What you&rsquo;ll find here</h2>
 <ul>
@@ -75,6 +78,13 @@
 <h2 id="how-to-follow-along">How to follow along</h2>
 <p>Browse by <a href="/en/topics/">topic</a> or see every post in the <a href="/en/posts/">archive</a>. You can also subscribe via <a href="/en/index.xml">RSS</a>.</p>
 </div>
+<aside class="toc news-panel"><h2>Contents</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#what-youll-find-here">What you&rsquo;ll find here</a></li>
+    <li><a href="#how-to-follow-along">How to follow along</a></li>
+  </ul>
+</nav></aside>
+
 </div>
 <nav class="tag-cloud article-tags" aria-label="Tags"><a href="/en/tags/tood/">TOOD</a></nav>
 

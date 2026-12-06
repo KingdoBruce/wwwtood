@@ -10,13 +10,14 @@
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/qwen4-local/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/qwen4-local/">
 <link rel="stylesheet" href="/site.css">
 <script src="/language.js" defer></script>
+<script src="/news.js" defer></script>
 </head>
 <body>
 <header class="wrap masthead">
 
 <a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
 <div class="brand-copy"><strong>拾光集</strong><span>独立科技博客</span></div>
-<nav aria-label="主导航">
+<nav id="site-navigation" aria-label="主导航">
 
 
 <a href="/">首页</a>
@@ -38,6 +39,9 @@
 
 </nav>
 <div class="masthead-actions">
+<button type="button" data-mobile-menu aria-controls="site-navigation" aria-expanded="false" hidden>菜单</button>
+<button type="button" data-quick-search hidden>快捷搜索</button>
+<button type="button" data-color-mode data-dark-label="深色" data-light-label="浅色" aria-pressed="false" hidden>深色</button>
 
 
 
@@ -47,6 +51,11 @@
 
 </div>
 </header>
+<dialog id="quick-search" aria-labelledby="quick-search-heading">
+<button type="button" data-close-search aria-label="关闭搜索">×</button><h2 id="quick-search-heading">搜索</h2>
+<form class="search-form" action="/search/" role="search">
+<label for="quick-query">关键词</label><input id="quick-query" name="q" type="search" required><button>搜索</button></form>
+</dialog>
 <main class="wrap" id="main">
 <article class="reading">
 <header class="page-head">
@@ -58,14 +67,7 @@
 
 </header>
 
-<div class="reading-grid has-toc">
-<aside class="toc"><h2>本文目录</h2><nav id="TableOfContents">
-  <ul>
-    <li><a href="#激活开销和加载开销是两笔账">激活开销和加载开销是两笔账</a></li>
-    <li><a href="#怎么判断它适不适合自己的机器">怎么判断它适不适合自己的机器</a></li>
-    <li><a href="#来源">来源</a></li>
-  </ul>
-</nav></aside>
+<div class="news-columns inner-columns">
 <div class="prose"><p>12 月 4 日，Qwen 团队发布 Qwen4-35B-A3B。官方模型卡给出了约 350 亿总参数、每个 token 约 30 亿激活参数，以及约百万 token 的原生上下文。vLLM 同日公布了首批适配硬件。对本地用户来说，这份新闻最容易被误读的是型号末尾的 A3B。</p>
 <h2 id="激活开销和加载开销是两笔账">激活开销和加载开销是两笔账</h2>
 <p>混合专家模型会按输入挑选一部分专家参与计算，所以每个 token 不必跑遍整个网络。但下一枚 token 可能选到不同的专家，推理引擎仍需要能访问相应权重。显存预算还要考虑缓存、临时缓冲区，以及图像输入等额外开销。只看激活参数容易把计算量误当成最低显存。</p>
@@ -77,6 +79,14 @@
 <li><a href="https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b">vLLM 发布说明</a></li>
 </ul>
 </div>
+<aside class="toc news-panel"><h2>本文目录</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#激活开销和加载开销是两笔账">激活开销和加载开销是两笔账</a></li>
+    <li><a href="#怎么判断它适不适合自己的机器">怎么判断它适不适合自己的机器</a></li>
+    <li><a href="#来源">来源</a></li>
+  </ul>
+</nav></aside>
+
 </div>
 <nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/qwen/">Qwen</a><a href="/tags/local-ai/">Local AI</a></nav>
 <p class="next-post"><a href="/posts/minimax-m4-benchmarks/">继续阅读 · MiniMax M4 的大招，应该怎样用自己的任务验证？ ↗</a></p>

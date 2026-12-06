@@ -10,13 +10,14 @@
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/tags/gpu/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/tags/gpu/">
 <link rel="stylesheet" href="/site.css">
 <script src="/language.js" defer></script>
+<script src="/news.js" defer></script>
 </head>
 <body>
 <header class="wrap masthead">
 
 <a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
 <div class="brand-copy"><strong>拾光集</strong><span>独立科技博客</span></div>
-<nav aria-label="主导航">
+<nav id="site-navigation" aria-label="主导航">
 
 
 <a href="/">首页</a>
@@ -38,6 +39,9 @@
 
 </nav>
 <div class="masthead-actions">
+<button type="button" data-mobile-menu aria-controls="site-navigation" aria-expanded="false" hidden>菜单</button>
+<button type="button" data-quick-search hidden>快捷搜索</button>
+<button type="button" data-color-mode data-dark-label="深色" data-light-label="浅色" aria-pressed="false" hidden>深色</button>
 
 
 
@@ -47,7 +51,13 @@
 
 </div>
 </header>
+<dialog id="quick-search" aria-labelledby="quick-search-heading">
+<button type="button" data-close-search aria-label="关闭搜索">×</button><h2 id="quick-search-heading">搜索</h2>
+<form class="search-form" action="/search/" role="search">
+<label for="quick-query">关键词</label><input id="quick-query" name="q" type="search" required><button>搜索</button></form>
+</dialog>
 <main class="wrap" id="main">
+<div class="news-columns inner-columns"><section class="news-primary">
 <header class="page-head"><h1>GPU</h1><p></p></header>
 
 
@@ -118,6 +128,34 @@
 
 </div>
 
+</section><aside class="news-sidebar">
+
+<section class="news-panel"><h2>分类</h2><ul class="topic-list">
+
+
+
+<li><a href="/topics/ai/"><span class="topic-icon topic-icon-chip" aria-hidden="true">✧</span><span><strong>AI 热点</strong><small>13 篇</small></span></a></li>
+
+
+
+<li><a href="/topics/%E7%AC%94%E8%AE%B0/"><span class="topic-icon topic-icon-notes" aria-hidden="true">≡</span><span><strong>笔记</strong><small>3 篇</small></span></a></li>
+
+
+
+<li><a href="/topics/%E5%B7%A5%E5%85%B7/"><span class="topic-icon topic-icon-tools" aria-hidden="true">⌘</span><span><strong>工具</strong><small>3 篇</small></span></a></li>
+
+
+
+<li><a href="/topics/%E6%95%99%E7%A8%8B/"><span class="topic-icon topic-icon-tutorials" aria-hidden="true">›_</span><span><strong>教程</strong><small>2 篇</small></span></a></li>
+
+</ul>
+</section>
+
+
+<section class="news-panel"><h2><a href="/tags/">标签</a></h2><div class="tag-cloud"><a href="/tags/ai-agents/">AI Agents</a><a href="/tags/ai-safety/">AI Safety</a><a href="/tags/audio/">Audio</a><a href="/tags/claude/">Claude</a><a href="/tags/coding/">Coding</a><a href="/tags/comfyui/">ComfyUI</a><a href="/tags/cryptography/">Cryptography</a><a href="/tags/deepseek/">DeepSeek</a><a href="/tags/gemini/">Gemini</a><a href="/tags/governance/">Governance</a></div></section>
+
+</aside>
+</div>
 </main>
 <footer class="wrap footer"><span>© 2026 拾光集</span><a href="/index.xml">RSS 订阅 ↗</a></footer>
 </body>

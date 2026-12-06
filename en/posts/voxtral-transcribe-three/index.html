@@ -10,13 +10,14 @@
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/voxtral-transcribe-three/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/voxtral-transcribe-three/">
 <link rel="stylesheet" href="/site.css">
 <script src="/language.js" defer></script>
+<script src="/news.js" defer></script>
 </head>
 <body>
 <header class="wrap masthead">
 
 <a class="brand" href="/en/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
 <div class="brand-copy"><strong>TOOD Journal</strong><span>Independent tech blog</span></div>
-<nav aria-label="Main navigation">
+<nav id="site-navigation" aria-label="Main navigation">
 
 
 <a href="/en/">Home</a>
@@ -38,6 +39,9 @@
 
 </nav>
 <div class="masthead-actions">
+<button type="button" data-mobile-menu aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
+<button type="button" data-quick-search hidden>Quick search</button>
+<button type="button" data-color-mode data-dark-label="Dark" data-light-label="Light" aria-pressed="false" hidden>Dark</button>
 
 
 
@@ -47,6 +51,11 @@
 
 </div>
 </header>
+<dialog id="quick-search" aria-labelledby="quick-search-heading">
+<button type="button" data-close-search aria-label="Close search">×</button><h2 id="quick-search-heading">Search</h2>
+<form class="search-form" action="/en/search/" role="search">
+<label for="quick-query">Keyword</label><input id="quick-query" name="q" type="search" required><button>Search</button></form>
+</dialog>
 <main class="wrap" id="main">
 <article class="reading">
 <header class="page-head">
@@ -58,14 +67,7 @@
 
 </header>
 
-<div class="reading-grid has-toc">
-<aside class="toc"><h2>Contents</h2><nav id="TableOfContents">
-  <ul>
-    <li><a href="#a-correct-sentence-can-still-create-the-wrong-action">A correct sentence can still create the wrong action</a></li>
-    <li><a href="#take-three-recordings-from-your-own-work">Take three recordings from your own work</a></li>
-    <li><a href="#sources">Sources</a></li>
-  </ul>
-</nav></aside>
+<div class="news-columns inner-columns">
 <div class="prose"><p>Mistral’s December 1 technical article describes Voxtral Transcribe 3 and its real-time sibling, speaker attribution, and an expansion to 53 supported languages. It also discusses supplying vocabulary context. For meeting notes, the questions I would ask are who said what, and whether the details that drive decisions survived transcription.</p>
 <h2 id="a-correct-sentence-can-still-create-the-wrong-action">A correct sentence can still create the wrong action</h2>
 <p>If a transcript attributes “I’ll finish Friday” to the wrong colleague, the assignment is wrong even if every word is right. Accurate attribution does not make up for the wrong date, a missing negation, or a misheard product name. Score transcription quality, attribution, and extracted action items independently.</p>
@@ -76,6 +78,14 @@
 <li><a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/">Mistral technical article</a></li>
 </ul>
 </div>
+<aside class="toc news-panel"><h2>Contents</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#a-correct-sentence-can-still-create-the-wrong-action">A correct sentence can still create the wrong action</a></li>
+    <li><a href="#take-three-recordings-from-your-own-work">Take three recordings from your own work</a></li>
+    <li><a href="#sources">Sources</a></li>
+  </ul>
+</nav></aside>
+
 </div>
 <nav class="tag-cloud article-tags" aria-label="Tags"><a href="/en/tags/audio/">Audio</a><a href="/en/tags/transcription/">Transcription</a></nav>
 <p class="next-post"><a href="/en/posts/deepl-aure-live-translation/">Continue reading · DeepL Aure v2 and the real test of live interpretation ↗</a></p>

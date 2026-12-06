@@ -10,13 +10,14 @@
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/">
 <link rel="stylesheet" href="/site.css">
 <script src="/language.js" defer></script>
+<script src="/news.js" defer></script>
 </head>
 <body>
 <header class="wrap masthead">
 
 <a class="brand" href="/en/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
 <div class="brand-copy"><strong>TOOD Journal</strong><span>Independent tech blog</span></div>
-<nav aria-label="Main navigation">
+<nav id="site-navigation" aria-label="Main navigation">
 
 
 <a href="/en/" aria-current="page">Home</a>
@@ -38,6 +39,9 @@
 
 </nav>
 <div class="masthead-actions">
+<button type="button" data-mobile-menu aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
+<button type="button" data-quick-search hidden>Quick search</button>
+<button type="button" data-color-mode data-dark-label="Dark" data-light-label="Light" aria-pressed="false" hidden>Dark</button>
 
 
 
@@ -47,18 +51,74 @@
 
 </div>
 </header>
+<dialog id="quick-search" aria-labelledby="quick-search-heading">
+<button type="button" data-close-search aria-label="Close search">×</button><h2 id="quick-search-heading">Search</h2>
+<form class="search-form" action="/en/search/" role="search">
+<label for="quick-query">Keyword</label><input id="quick-query" name="q" type="search" required><button>Search</button></form>
+</dialog>
 <main class="wrap" id="main">
 
 
 
-<section class="featured" aria-labelledby="featured-title">
-<img class="hero-cover" src="/brand/tech-chip_hu_bdede4d4d2cace18.jpg" width="1360" height="540" alt="" fetchpriority="high">
-<div class="hero-content"><p class="eyebrow">Featured</p><h1 id="featured-title">Three files to try with Qwen4 at home</h1><p>Test local multimodal inference with a screenshot, a scan, and a short clip.</p>
-<div class="hero-actions"><a href="/en/posts/qwen4-vision-local-notes/">Read article <span aria-hidden="true">→</span></a><a href="/en/posts/">All posts</a></div></div>
-</section>
+<div class="news-lead">
+<section class="news-carousel" aria-label="Featured" data-carousel data-play="Play" data-pause-label="Pause">
+<div class="news-slides">
 
-<section class="home-section"><div class="section-head"><h2>Categories</h2><a href="/en/topics/">Browse topics →</a></div>
-<div class="category-grid"><ul class="topic-list">
+
+
+<article class="news-slide is-current">
+<img src="/brand/coral-hero_hu_4de7a1023667bbe0.jpg" width="1220" height="680" alt="" fetchpriority="high">
+<div class="news-slide-copy"><a class="news-kicker" href="/en/topics/ai/">AI in Focus</a>
+<h1><a href="/en/posts/qwen4-vision-local-notes/">Three files to try with Qwen4 at home</a></h1>
+<p>Test local multimodal inference with a screenshot, a scan, and a short clip.</p></div></article>
+
+
+
+<article class="news-slide" inert>
+<img src="/brand/tech-tools_hu_40f13b9b5f405f14.jpg" width="1220" height="680" alt="">
+<div class="news-slide-copy"><a class="news-kicker" href="/en/topics/tools/">Tools</a>
+<h2><a href="/en/posts/h3-vulkan-memory/">What a low-VRAM MiniMax H3 run actually saves</a></h2>
+<p>Consider disk, system memory, and render time alongside Vulkan GPU memory.</p></div></article>
+
+
+
+<article class="news-slide" inert>
+<img src="/brand/tech-tools_hu_40f13b9b5f405f14.jpg" width="1220" height="680" alt="">
+<div class="news-slide-copy"><a class="news-kicker" href="/en/topics/tools/">Tools</a>
+<h2><a href="/en/posts/muse-agent-first-task/">A first Muse.ai task without connecting personal accounts</a></h2>
+<p>Try a public-source task and check whether the agent leaves a usable trail.</p></div></article>
+
+</div>
+
+<div class="news-controls" hidden><div class="news-progress" aria-hidden="true"><span></span></div>
+<button type="button" data-step="-1" aria-label="Previous featured article">←</button>
+<div class="slide-select"><button type="button" data-slide="0" aria-label="Featured article 1" aria-current="true">1</button><button type="button" data-slide="1" aria-label="Featured article 2">2</button><button type="button" data-slide="2" aria-label="Featured article 3">3</button></div>
+<div class="slide-select"><button type="button" data-pause>Pause</button><button type="button" data-step="1" aria-label="Next featured article">→</button></div>
+</div>
+</section>
+<aside class="news-panel news-picks"><div class="news-panel-heading"><h2>Editor’s picks</h2><button type="button" data-pick-next hidden>More picks</button></div>
+
+<ul data-pick-group>
+<li><a href="/en/posts/qwen4-vision-local-notes/"><img src="/brand/tech-chip_hu_300e25e00beecba2.jpg" alt="" width="74" height="52"><span>Three files to try with Qwen4 at home<small><time datetime="2026-12-06">2026.12.06</time></small></span></a></li>
+
+<li><a href="/en/posts/h3-vulkan-memory/"><img src="/brand/tech-tools_hu_1c8d54c78554082.jpg" alt="" width="74" height="52"><span>What a low-VRAM MiniMax H3 run actually saves<small><time datetime="2026-12-06">2026.12.06</time></small></span></a></li>
+
+<li><a href="/en/posts/muse-agent-first-task/"><img src="/brand/tech-tools_hu_1c8d54c78554082.jpg" alt="" width="74" height="52"><span>A first Muse.ai task without connecting personal accounts<small><time datetime="2026-12-06">2026.12.06</time></small></span></a></li>
+
+<li><a href="/en/posts/video-motion-transfer-first-shot/"><img src="/brand/tech-tutorials_hu_e810c1cb7c20dd60.jpg" alt="" width="74" height="52"><span>Start motion transfer with a five-second shot<small><time datetime="2026-12-06">2026.12.06</time></small></span></a></li>
+</ul>
+<ul data-pick-group hidden>
+<li><a href="/en/posts/sulphur3-vram-budget/"><img src="/brand/tech-notes_hu_deb99be008eac263.jpg" alt="" width="74" height="52"><span>Why a Sulphur-3 download is not a VRAM estimate<small><time datetime="2026-12-06">2026.12.06</time></small></span></a></li>
+
+<li><a href="/en/posts/inkling-mini-local-coding/"><img src="/brand/tech-chip_hu_300e25e00beecba2.jpg" alt="" width="74" height="52"><span>Can Inkling 2 Mini produce a patch worth merging?<small><time datetime="2026-12-06">2026.12.06</time></small></span></a></li>
+
+<li><a href="/en/posts/local-lip-sync-workflow/"><img src="/brand/tech-tutorials_hu_e810c1cb7c20dd60.jpg" alt="" width="74" height="52"><span>A one-image lip-sync clip starts with clean audio<small><time datetime="2026-12-06">2026.12.06</time></small></span></a></li>
+
+<li><a href="/en/posts/small-distilled-model-test/"><img src="/brand/tech-notes_hu_deb99be008eac263.jpg" alt="" width="74" height="52"><span>How to judge a small distilled model beyond answer rate<small><time datetime="2026-12-06">2026.12.06</time></small></span></a></li>
+</ul>
+</aside>
+</div>
+<section class="news-topics" aria-label="Categories"><ul class="topic-list">
 
 
 
@@ -77,66 +137,191 @@
 <li><a href="/en/topics/tutorials/"><span class="topic-icon topic-icon-tutorials" aria-hidden="true">›_</span><span><strong>Tutorials</strong><small>2 posts</small></span></a></li>
 
 </ul>
-</div></section>
-<section class="home-section"><div class="section-head"><h2>Latest posts</h2><a href="/en/posts/">All posts →</a></div>
-
+</section>
+<div class="news-columns">
+<section><div class="section-head"><h2>Latest posts</h2><a href="/en/posts/">All posts →</a></div>
+<div class="news-filter" hidden aria-label="Categories"><button type="button" data-topic-filter="" aria-pressed="true">All</button>
+<button type="button" data-topic-filter="/en/topics/ai/" aria-pressed="false">AI in Focus</button><button type="button" data-topic-filter="/en/topics/notes/" aria-pressed="false">Notes</button><button type="button" data-topic-filter="/en/topics/tools/" aria-pressed="false">Tools</button><button type="button" data-topic-filter="/en/topics/tutorials/" aria-pressed="false">Tutorials</button></div>
+<div class="news-feed">
+<div data-feed-item data-topics="/en/topics/ai/ ">
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/en/topics/ai/">AI in Focus</a></div>
+<h3><a href="/en/posts/qwen4-vision-local-notes/">Three files to try with Qwen4 at home</a></h3><p>Test local multimodal inference with a screenshot, a scan, and a short clip.</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
+</article>
+</div><div data-feed-item data-topics="/en/topics/tools/ ">
 <article class="post-row">
 <img class="post-cover" src="/brand/tech-tools_hu_1c8d54c78554082.jpg" width="328" height="208" alt="" loading="lazy">
 <div><div class="post-topics"><a href="/en/topics/tools/">Tools</a></div>
 <h3><a href="/en/posts/h3-vulkan-memory/">What a low-VRAM MiniMax H3 run actually saves</a></h3><p>Consider disk, system memory, and render time alongside Vulkan GPU memory.</p>
 <div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
 </article>
-
+</div><div data-feed-item data-topics="/en/topics/tools/ ">
 <article class="post-row">
 <img class="post-cover" src="/brand/tech-tools_hu_1c8d54c78554082.jpg" width="328" height="208" alt="" loading="lazy">
 <div><div class="post-topics"><a href="/en/topics/tools/">Tools</a></div>
 <h3><a href="/en/posts/muse-agent-first-task/">A first Muse.ai task without connecting personal accounts</a></h3><p>Try a public-source task and check whether the agent leaves a usable trail.</p>
 <div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
 </article>
-
+</div><div data-feed-item data-topics="/en/topics/tutorials/ ">
 <article class="post-row">
 <img class="post-cover" src="/brand/tech-tutorials_hu_e810c1cb7c20dd60.jpg" width="328" height="208" alt="" loading="lazy">
 <div><div class="post-topics"><a href="/en/topics/tutorials/">Tutorials</a></div>
 <h3><a href="/en/posts/video-motion-transfer-first-shot/">Start motion transfer with a five-second shot</a></h3><p>A short shot and a clean reference make motion drift easier to diagnose.</p>
 <div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
 </article>
-
+</div><div data-feed-item data-topics="/en/topics/notes/ ">
 <article class="post-row">
 <img class="post-cover" src="/brand/tech-notes_hu_deb99be008eac263.jpg" width="328" height="208" alt="" loading="lazy">
 <div><div class="post-topics"><a href="/en/topics/notes/">Notes</a></div>
 <h3><a href="/en/posts/sulphur3-vram-budget/">Why a Sulphur-3 download is not a VRAM estimate</a></h3><p>Separate checkpoint size from peak VRAM during video generation.</p>
 <div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
 </article>
-
+</div><div data-feed-item data-topics="/en/topics/ai/ ">
 <article class="post-row">
 <img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
 <div><div class="post-topics"><a href="/en/topics/ai/">AI in Focus</a></div>
 <h3><a href="/en/posts/inkling-mini-local-coding/">Can Inkling 2 Mini produce a patch worth merging?</a></h3><p>Use a small bug fix and a clear file boundary to evaluate a local coding model.</p>
 <div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
 </article>
-
+</div><div data-feed-item data-topics="/en/topics/tutorials/ ">
 <article class="post-row">
 <img class="post-cover" src="/brand/tech-tutorials_hu_e810c1cb7c20dd60.jpg" width="328" height="208" alt="" loading="lazy">
 <div><div class="post-topics"><a href="/en/topics/tutorials/">Tutorials</a></div>
 <h3><a href="/en/posts/local-lip-sync-workflow/">A one-image lip-sync clip starts with clean audio</a></h3><p>Prepare the audio and portrait, then inspect a short lip-sync test.</p>
 <div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
 </article>
-
+</div><div data-feed-item data-topics="/en/topics/notes/ ">
 <article class="post-row">
 <img class="post-cover" src="/brand/tech-notes_hu_deb99be008eac263.jpg" width="328" height="208" alt="" loading="lazy">
 <div><div class="post-topics"><a href="/en/topics/notes/">Notes</a></div>
 <h3><a href="/en/posts/small-distilled-model-test/">How to judge a small distilled model beyond answer rate</a></h3><p>Judge a distilled model by correctness, consistency, and review time.</p>
 <div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
 </article>
-
+</div><div data-feed-item data-topics="/en/topics/tools/ ">
 <article class="post-row">
 <img class="post-cover" src="/brand/tech-tools_hu_1c8d54c78554082.jpg" width="328" height="208" alt="" loading="lazy">
 <div><div class="post-topics"><a href="/en/topics/tools/">Tools</a></div>
 <h3><a href="/en/posts/h3-image-resolution-editing/">What to check in MiniMax H3-Image besides resolution</a></h3><p>Evaluate generation, targeted edits, and text fidelity in the same workflow.</p>
 <div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
 </article>
-
+</div><div data-feed-item data-topics="/en/topics/ai/ ">
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/en/topics/ai/">AI in Focus</a></div>
+<h3><a href="/en/posts/qwen-max-fable-comparison/">A fairer comparison of Qwen4-Max and Claude Fable 5.2</a></h3><p>Use a shared repository, acceptance criteria, and cost limit to compare results.</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
+</article>
+</div><div data-feed-item data-topics="/en/topics/ai/ ">
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/en/topics/ai/">AI in Focus</a></div>
+<h3><a href="/en/posts/qwen4-local/">Qwen4 and the memory cost of running AI locally</a></h3><p>Active parameters tell only part of the story when choosing a local model.</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
+</article>
+</div><div data-feed-item data-topics="/en/topics/ai/ ">
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/en/topics/ai/">AI in Focus</a></div>
+<h3><a href="/en/posts/minimax-m4-benchmarks/">Testing MiniMax M4 beyond the demo reel</a></h3><p>Measure accepted work, rework, and reproducibility when evaluating a long-task model.</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
+</article>
+</div><div data-feed-item data-topics="/en/topics/ai/ ">
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/en/topics/ai/">AI in Focus</a></div>
+<h3><a href="/en/posts/gemini-neon-agent-swarms/">When a Gemini 4 Neon agent swarm earns its overhead</a></h3><p>A spreadsheet demo illustrates where parallel agents help and where coordination gets expensive.</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
+</article>
+</div><div data-feed-item data-topics="/en/topics/ai/ ">
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/en/topics/ai/">AI in Focus</a></div>
+<h3><a href="/en/posts/aws-ai-factories-on-prem/">What AWS AI Factories change for on-premises AI</a></h3><p>Distinguish where the model runs from who operates the service and what it costs.</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
+</article>
+</div><div data-feed-item data-topics="/en/topics/ai/ ">
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/en/topics/ai/">AI in Focus</a></div>
+<h3><a href="/en/posts/voxtral-transcribe-three/">Voxtral Transcribe 3 and the hard parts of meeting transcripts</a></h3><p>Evaluate transcription with overlapping voices, accents, and domain vocabulary.</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
+</article>
+</div><div data-feed-item data-topics="/en/topics/ai/ ">
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/en/topics/ai/">AI in Focus</a></div>
+<h3><a href="/en/posts/deepl-aure-live-translation/">DeepL Aure v2 and the real test of live interpretation</a></h3><p>Test live translation for timing, corrections, and turn-taking.</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
+</article>
+</div><div data-feed-item data-topics="/en/topics/ai/ ">
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/en/topics/ai/">AI in Focus</a></div>
+<h3><a href="/en/posts/openai-image-api-migration/">What to retest after an image model retires</a></h3><p>Model migrations deserve a small regression set for layout, brand colors, text, and transparency.</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
+</article>
+</div><div data-feed-item data-topics="/en/topics/ai/ ">
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/en/topics/ai/">AI in Focus</a></div>
+<h3><a href="/en/posts/agent-builder-retirement/">What Agent Builder’s retirement teaches about portable workflows</a></h3><p>Document the workflow, permissions, and acceptance examples before moving it.</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
+</article>
+</div><div data-feed-item data-topics="/en/topics/ai/ ">
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/en/topics/ai/">AI in Focus</a></div>
+<h3><a href="/en/posts/dumfries-ai-governance/">Turning the Dumfries House AI principles into reviewable actions</a></h3><p>Ask who owns the outcome, what evidence survives, and who can stop a deployment.</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
+</article>
+</div><div data-feed-item data-topics="/en/topics/ai/ ">
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-chip_hu_300e25e00beecba2.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/en/topics/ai/">AI in Focus</a></div>
+<h3><a href="/en/posts/ai-cryptography-post-quantum/">AI and cryptography: what the December joint statement actually says</a></h3><p>Read the scope of the joint statement and build a practical inventory for migration.</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
+</article>
+</div><div data-feed-item data-topics="/en/topics/notes/ ">
+<article class="post-row">
+<img class="post-cover" src="/brand/tech-notes_hu_deb99be008eac263.jpg" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/en/topics/notes/">Notes</a></div>
+<h3><a href="/en/posts/hello-tood/">Hello, and welcome to TOOD Journal</a></h3><p>A fresh start for useful tools, practical lessons, and everyday discoveries.</p>
+<div class="post-meta"><time datetime="2026-12-06">2026.12.06</time><span>1 min read</span></div></div>
+</article>
+</div>
+<p data-empty-feed hidden>No posts here yet.</p></div>
 </section>
+<aside class="news-sidebar">
+
+<section class="news-panel"><h2>Categories</h2><ul class="topic-list">
+
+
+
+<li><a href="/en/topics/ai/"><span class="topic-icon topic-icon-chip" aria-hidden="true">✧</span><span><strong>AI in Focus</strong><small>13 posts</small></span></a></li>
+
+
+
+<li><a href="/en/topics/notes/"><span class="topic-icon topic-icon-notes" aria-hidden="true">≡</span><span><strong>Notes</strong><small>3 posts</small></span></a></li>
+
+
+
+<li><a href="/en/topics/tools/"><span class="topic-icon topic-icon-tools" aria-hidden="true">⌘</span><span><strong>Tools</strong><small>3 posts</small></span></a></li>
+
+
+
+<li><a href="/en/topics/tutorials/"><span class="topic-icon topic-icon-tutorials" aria-hidden="true">›_</span><span><strong>Tutorials</strong><small>2 posts</small></span></a></li>
+
+</ul>
+</section>
+
+
+<section class="news-panel"><h2><a href="/en/tags/">Tags</a></h2><div class="tag-cloud"><a href="/en/tags/ai-agents/">AI Agents</a><a href="/en/tags/ai-safety/">AI Safety</a><a href="/en/tags/audio/">Audio</a><a href="/en/tags/claude/">Claude</a><a href="/en/tags/coding/">Coding</a><a href="/en/tags/comfyui/">ComfyUI</a><a href="/en/tags/cryptography/">Cryptography</a><a href="/en/tags/deepseek/">DeepSeek</a><a href="/en/tags/gemini/">Gemini</a><a href="/en/tags/governance/">Governance</a></div></section>
+
+</aside>
+
+</div>
 </main>
 <footer class="wrap footer"><span>© 2026 TOOD Journal</span><a href="/en/index.xml">RSS ↗</a></footer>
 </body>

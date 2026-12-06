@@ -10,13 +10,14 @@
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/minimax-m4-benchmarks/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/minimax-m4-benchmarks/">
 <link rel="stylesheet" href="/site.css">
 <script src="/language.js" defer></script>
+<script src="/news.js" defer></script>
 </head>
 <body>
 <header class="wrap masthead">
 
 <a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
 <div class="brand-copy"><strong>拾光集</strong><span>独立科技博客</span></div>
-<nav aria-label="主导航">
+<nav id="site-navigation" aria-label="主导航">
 
 
 <a href="/">首页</a>
@@ -38,6 +39,9 @@
 
 </nav>
 <div class="masthead-actions">
+<button type="button" data-mobile-menu aria-controls="site-navigation" aria-expanded="false" hidden>菜单</button>
+<button type="button" data-quick-search hidden>快捷搜索</button>
+<button type="button" data-color-mode data-dark-label="深色" data-light-label="浅色" aria-pressed="false" hidden>深色</button>
 
 
 
@@ -47,6 +51,11 @@
 
 </div>
 </header>
+<dialog id="quick-search" aria-labelledby="quick-search-heading">
+<button type="button" data-close-search aria-label="关闭搜索">×</button><h2 id="quick-search-heading">搜索</h2>
+<form class="search-form" action="/search/" role="search">
+<label for="quick-query">关键词</label><input id="quick-query" name="q" type="search" required><button>搜索</button></form>
+</dialog>
 <main class="wrap" id="main">
 <article class="reading">
 <header class="page-head">
@@ -58,14 +67,7 @@
 
 </header>
 
-<div class="reading-grid has-toc">
-<aside class="toc"><h2>本文目录</h2><nav id="TableOfContents">
-  <ul>
-    <li><a href="#有成果的演示离可交付还有多远">有成果的演示，离可交付还有多远</a></li>
-    <li><a href="#用两个任务做一次对照">用两个任务做一次对照</a></li>
-    <li><a href="#来源">来源</a></li>
-  </ul>
-</nav></aside>
+<div class="news-columns inner-columns">
 <div class="prose"><p>MiniMax 在 12 月 4 日的介绍中公布了 M4 的 2.74 万亿总参数、660 亿激活参数和百万 token 上下文。官方展示了浏览器、互动场景和三维校园等长任务样例，并表示计划在完成相关评估后继续开放权重。这些数字和演示展示了厂商选择公开的结果，尚不能推断普通项目的完成率。</p>
 <h2 id="有成果的演示离可交付还有多远">有成果的演示，离可交付还有多远</h2>
 <p>一个可以打开的网页已经能说明模型持续组织了多步工作。真实交付还需要处理移动端、异常输入、编辑后的行为，以及别人能否从同样的源码重新构建。我认为最有价值的变化，是有人开始用完整产物衡量模型，而我们可以再往前一步，把验收和维护成本放进同一张记录里。</p>
@@ -76,6 +78,14 @@
 <li><a href="https://www.minimax.io/blog/m4">MiniMax M4 官方发布</a></li>
 </ul>
 </div>
+<aside class="toc news-panel"><h2>本文目录</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#有成果的演示离可交付还有多远">有成果的演示，离可交付还有多远</a></li>
+    <li><a href="#用两个任务做一次对照">用两个任务做一次对照</a></li>
+    <li><a href="#来源">来源</a></li>
+  </ul>
+</nav></aside>
+
 </div>
 <nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/minimax/">MiniMax</a><a href="/tags/coding/">Coding</a></nav>
 <p class="next-post"><a href="/posts/gemini-neon-agent-swarms/">继续阅读 · Gemini 4 Neon 把照片做成表格：多 Agent 何时划算？ ↗</a></p>

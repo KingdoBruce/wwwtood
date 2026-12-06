@@ -10,13 +10,14 @@
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/deepl-aure-live-translation/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/deepl-aure-live-translation/">
 <link rel="stylesheet" href="/site.css">
 <script src="/language.js" defer></script>
+<script src="/news.js" defer></script>
 </head>
 <body>
 <header class="wrap masthead">
 
 <a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
 <div class="brand-copy"><strong>拾光集</strong><span>独立科技博客</span></div>
-<nav aria-label="主导航">
+<nav id="site-navigation" aria-label="主导航">
 
 
 <a href="/">首页</a>
@@ -38,6 +39,9 @@
 
 </nav>
 <div class="masthead-actions">
+<button type="button" data-mobile-menu aria-controls="site-navigation" aria-expanded="false" hidden>菜单</button>
+<button type="button" data-quick-search hidden>快捷搜索</button>
+<button type="button" data-color-mode data-dark-label="深色" data-light-label="浅色" aria-pressed="false" hidden>深色</button>
 
 
 
@@ -47,6 +51,11 @@
 
 </div>
 </header>
+<dialog id="quick-search" aria-labelledby="quick-search-heading">
+<button type="button" data-close-search aria-label="关闭搜索">×</button><h2 id="quick-search-heading">搜索</h2>
+<form class="search-form" action="/search/" role="search">
+<label for="quick-query">关键词</label><input id="quick-query" name="q" type="search" required><button>搜索</button></form>
+</dialog>
 <main class="wrap" id="main">
 <article class="reading">
 <header class="page-head">
@@ -58,14 +67,7 @@
 
 </header>
 
-<div class="reading-grid has-toc">
-<aside class="toc"><h2>本文目录</h2><nav id="TableOfContents">
-  <ul>
-    <li><a href="#对话顺畅取决于什么时候开口">对话顺畅取决于什么时候开口</a></li>
-    <li><a href="#用一次短会找出使用边界">用一次短会找出使用边界</a></li>
-    <li><a href="#来源">来源</a></li>
-  </ul>
-</nav></aside>
+<div class="news-columns inner-columns">
 <div class="prose"><p>DeepL 11 月 26 日发布 Aure v2。公司称，这套端到端语音翻译模型在自家的测试中把翻译延迟降低了约一半。这个结果以其前一代模型和公司的测量条件为参照，不能直接换算成你下一场会议会等待多少秒。</p>
 <h2 id="对话顺畅取决于什么时候开口">对话顺畅取决于什么时候开口</h2>
 <p>实时系统需要在说话人表达完整前尽早输出。等整句结束可以减少误译，但对话会更慢；过早开口，又可能漏掉句尾的否定或限定条件。我会优先观察模型能不能及时纠正前面的解释，以及听众能不能意识到这个纠正已经发生。</p>
@@ -76,6 +78,14 @@
 <li><a href="https://www.deepl.com/en/press-release/aure-v2">DeepL Aure v2 发布说明</a></li>
 </ul>
 </div>
+<aside class="toc news-panel"><h2>本文目录</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#对话顺畅取决于什么时候开口">对话顺畅取决于什么时候开口</a></li>
+    <li><a href="#用一次短会找出使用边界">用一次短会找出使用边界</a></li>
+    <li><a href="#来源">来源</a></li>
+  </ul>
+</nav></aside>
+
 </div>
 <nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/audio/">Audio</a><a href="/tags/translation/">Translation</a></nav>
 <p class="next-post"><a href="/posts/openai-image-api-migration/">继续阅读 · 旧图像模型退役，生成工作流应该怎样迁移？ ↗</a></p>

@@ -10,13 +10,14 @@
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/agent-builder-retirement/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/agent-builder-retirement/">
 <link rel="stylesheet" href="/site.css">
 <script src="/language.js" defer></script>
+<script src="/news.js" defer></script>
 </head>
 <body>
 <header class="wrap masthead">
 
 <a class="brand" href="/en/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
 <div class="brand-copy"><strong>TOOD Journal</strong><span>Independent tech blog</span></div>
-<nav aria-label="Main navigation">
+<nav id="site-navigation" aria-label="Main navigation">
 
 
 <a href="/en/">Home</a>
@@ -38,6 +39,9 @@
 
 </nav>
 <div class="masthead-actions">
+<button type="button" data-mobile-menu aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
+<button type="button" data-quick-search hidden>Quick search</button>
+<button type="button" data-color-mode data-dark-label="Dark" data-light-label="Light" aria-pressed="false" hidden>Dark</button>
 
 
 
@@ -47,6 +51,11 @@
 
 </div>
 </header>
+<dialog id="quick-search" aria-labelledby="quick-search-heading">
+<button type="button" data-close-search aria-label="Close search">×</button><h2 id="quick-search-heading">Search</h2>
+<form class="search-form" action="/en/search/" role="search">
+<label for="quick-query">Keyword</label><input id="quick-query" name="q" type="search" required><button>Search</button></form>
+</dialog>
 <main class="wrap" id="main">
 <article class="reading">
 <header class="page-head">
@@ -58,14 +67,7 @@
 
 </header>
 
-<div class="reading-grid has-toc">
-<aside class="toc"><h2>Contents</h2><nav id="TableOfContents">
-  <ul>
-    <li><a href="#record-what-the-workflow-does-before-choosing-a-platform">Record what the workflow does before choosing a platform</a></li>
-    <li><a href="#test-interrupted-work">Test interrupted work</a></li>
-    <li><a href="#sources">Sources</a></li>
-  </ul>
-</nav></aside>
+<div class="news-columns inner-columns">
 <div class="prose"><p>OpenAI’s API deprecation list sets November 30 as the retirement date for Agent Builder and points users to Agents SDK or ChatGPT Workspace Agents. The change illustrates how a visual builder makes a workflow easy to draw while leaving some of its behavior implicit.</p>
 <h2 id="record-what-the-workflow-does-before-choosing-a-platform">Record what the workflow does before choosing a platform</h2>
 <p>For a regular research roundup, document input formats, missing-information handling, standards for checking sources, and approval before publication. Pay special attention to retries, error messages, and manual review. These paths rarely show up in a successful demonstration and are easy to lose in a migration.</p>
@@ -76,6 +78,14 @@
 <li><a href="https://developers.openai.com/api/docs/deprecations">OpenAI API deprecations</a></li>
 </ul>
 </div>
+<aside class="toc news-panel"><h2>Contents</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#record-what-the-workflow-does-before-choosing-a-platform">Record what the workflow does before choosing a platform</a></li>
+    <li><a href="#test-interrupted-work">Test interrupted work</a></li>
+    <li><a href="#sources">Sources</a></li>
+  </ul>
+</nav></aside>
+
 </div>
 <nav class="tag-cloud article-tags" aria-label="Tags"><a href="/en/tags/ai-agents/">AI Agents</a><a href="/en/tags/openai/">OpenAI</a></nav>
 <p class="next-post"><a href="/en/posts/dumfries-ai-governance/">Continue reading · Turning the Dumfries House AI principles into reviewable actions ↗</a></p>
