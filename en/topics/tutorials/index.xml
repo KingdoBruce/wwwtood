@@ -6,6 +6,21 @@
     <description>Recent content in Tutorials on TOOD Journal</description>
     <generator>Hugo</generator>
     <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:07:00 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/en/topics/tutorials/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Start motion transfer with a five-second shot</title>
+      <link>https://www.tood.win/en/posts/video-motion-transfer-first-shot/</link>
+      <pubDate>Sun, 06 Dec 2026 12:07:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/video-motion-transfer-first-shot/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Start with one clear movement, such as a turn or a wave. Pick a steady reference clip with limbs in view and a character image with a similar pose and camera angle. Use footage you own or have permission to use.&lt;/p&gt;&#xA;&lt;p&gt;Inspect the first frame, the moment the movement changes direction, and the last frame. Look for a bad starting pose, sudden jumps, or changes in the face and clothing. Try a cleaner reference or a shorter movement before adding nodes or extending the clip. Changing one variable makes the result easier to interpret.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A one-image lip-sync clip starts with clean audio</title>
+      <link>https://www.tood.win/en/posts/local-lip-sync-workflow/</link>
+      <pubDate>Sun, 06 Dec 2026 12:04:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/local-lip-sync-workflow/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;A local lip-sync tool can animate a portrait against an audio track. Use a short section with clear vocals and modest backing audio. Trim the long intro and silence. Choose a front-facing image with the mouth visible, and use a portrait and audio you have permission to use.&lt;/p&gt;&#xA;&lt;p&gt;Check a short sample around hard consonants, pauses, and the ending. If the mouth starts early, inspect the silence in the track. If the teeth or jaw flicker, try another portrait with similar lighting. Ten seconds of review can save a full render.&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>

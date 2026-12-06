@@ -6,6 +6,28 @@
     <description>Recent content in 工具 on 拾光集</description>
     <generator>Hugo</generator>
     <language>zh-CN</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:09:00 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/topics/%E5%B7%A5%E5%85%B7/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>低显存跑 MiniMax H3，省下的是哪部分？</title>
+      <link>https://www.tood.win/posts/h3-vulkan-memory/</link>
+      <pubDate>Sun, 06 Dec 2026 12:09:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/h3-vulkan-memory/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;社区项目 h3-ncnn-vulkan 把 MiniMax H3 的视频与音频生成带到 Vulkan 推理环境，让非 CUDA 显卡也有可尝试的路径。原文提到过低显存配置，同时也列出百 GB 级权重下载。前者描述运行过程中的一项占用，后者关系到磁盘空间和首次部署时间。&lt;/p&gt;&#xA;&lt;p&gt;如果目标只是偶尔做几个片头，先渲染一段短片，记下从启动到拿到文件的时间，再在播放器里检查音轨。有空余显存固然好，生成速度和音画是否同步对日常使用更直接。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26223.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>试用 Muse.ai，从一件不必联网账号的任务开始</title>
+      <link>https://www.tood.win/posts/muse-agent-first-task/</link>
+      <pubDate>Sun, 06 Dec 2026 12:08:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/muse-agent-first-task/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;原文把 Muse.ai 放在能够操作网页、持续执行任务的个人智能体里讨论。上手时可以先给它一件轻巧的事：找三份产品说明，列出差异，注明链接和查阅日期。这份结果几分钟就能核对，也不用把邮箱、日历或付款信息交给它。&lt;/p&gt;&#xA;&lt;p&gt;重点看它能否指出缺少的信息，能否停在提交表单之前，以及离开页面后还找不找得到任务记录。地区可用性和试用额度随账号与时间变化，以服务商当前帮助说明为准。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26208.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MiniMax H3-Image，分辨率之外还该看什么？</title>
+      <link>https://www.tood.win/posts/h3-image-resolution-editing/</link>
+      <pubDate>Sun, 06 Dec 2026 12:02:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/h3-image-resolution-editing/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;MiniMax H3-Image 把文生图和参考图编辑放进一个模型，来源文章重点讨论了高分辨率输出。做博客配图时，可以先拿同一张图试三件事：生成新的构图、只改背景颜色、改字但保留版式。&lt;/p&gt;&#xA;&lt;p&gt;编辑测试比第一张样图更能暴露问题。背景换对了，主体比例可能变掉；图变大了，字仍可能多一道笔画。用小图确认构图和文字，再等高分辨率渲染。最终导出时还要检查缩成网站实际尺寸后，关键信息是否仍然清楚。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26042.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>

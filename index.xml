@@ -6,8 +6,78 @@
     <description>Recent content on 拾光集</description>
     <generator>Hugo</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:10:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:10:00 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Qwen4 在家读图，先拿三份材料试试</title>
+      <link>https://www.tood.win/posts/qwen4-vision-local-notes/</link>
+      <pubDate>Sun, 06 Dec 2026 12:10:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/qwen4-vision-local-notes/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;装好 Qwen4-35B-A3B 后，先别急着把上下文拉到最大。用一张带小字的设置截图、一页扫描件和一段短视频，问三个可以对照原件的问题。例如某个开关是否打开、表格中金额用的什么单位、视频里哪件事先发生。视频这项要先确认所用客户端确实支持。只跑文字，很难发现视觉组件没加载或抽帧太稀的问题。&lt;/p&gt;&#xA;&lt;p&gt;来源文章给出了消费级显卡上的运行示例，但速度会随量化、推理引擎、内存分配和输入长度变化。更实用的记录是：三份材料各花多久，答错在哪儿。硬件预算可参考站内的 &lt;a href=&#34;https://www.tood.win/posts/qwen4-local/&#34;&gt;Qwen4 本地运行分析&lt;/a&gt;。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26243.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>低显存跑 MiniMax H3，省下的是哪部分？</title>
+      <link>https://www.tood.win/posts/h3-vulkan-memory/</link>
+      <pubDate>Sun, 06 Dec 2026 12:09:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/h3-vulkan-memory/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;社区项目 h3-ncnn-vulkan 把 MiniMax H3 的视频与音频生成带到 Vulkan 推理环境，让非 CUDA 显卡也有可尝试的路径。原文提到过低显存配置，同时也列出百 GB 级权重下载。前者描述运行过程中的一项占用，后者关系到磁盘空间和首次部署时间。&lt;/p&gt;&#xA;&lt;p&gt;如果目标只是偶尔做几个片头，先渲染一段短片，记下从启动到拿到文件的时间，再在播放器里检查音轨。有空余显存固然好，生成速度和音画是否同步对日常使用更直接。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26223.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>试用 Muse.ai，从一件不必联网账号的任务开始</title>
+      <link>https://www.tood.win/posts/muse-agent-first-task/</link>
+      <pubDate>Sun, 06 Dec 2026 12:08:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/muse-agent-first-task/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;原文把 Muse.ai 放在能够操作网页、持续执行任务的个人智能体里讨论。上手时可以先给它一件轻巧的事：找三份产品说明，列出差异，注明链接和查阅日期。这份结果几分钟就能核对，也不用把邮箱、日历或付款信息交给它。&lt;/p&gt;&#xA;&lt;p&gt;重点看它能否指出缺少的信息，能否停在提交表单之前，以及离开页面后还找不找得到任务记录。地区可用性和试用额度随账号与时间变化，以服务商当前帮助说明为准。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26208.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>视频动作迁移，先做一个五秒镜头</title>
+      <link>https://www.tood.win/posts/video-motion-transfer-first-shot/</link>
+      <pubDate>Sun, 06 Dec 2026 12:07:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/video-motion-transfer-first-shot/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;把动作从一段视频移到另一张角色图上，最好从一个清楚的动作开始，比如转身或挥手。选一段镜头稳定、手脚没有长时间离开画面的参考视频，搭配一张姿态和拍摄角度接近的角色图。素材用自己拍摄或有权使用的版本。&lt;/p&gt;&#xA;&lt;p&gt;第一次出片先看三处：第一帧人物是否对得上，动作转折有没有跳帧，结束时衣服和脸是否变样。先换参考视频或缩短动作，再考虑加节点、拉长时长。两个变量一起改，很难看出哪一步解决了问题。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26184.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sulphur-3 模型文件的大小，能当显存预算吗？</title>
+      <link>https://www.tood.win/posts/sulphur3-vram-budget/</link>
+      <pubDate>Sun, 06 Dec 2026 12:06:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/sulphur3-vram-budget/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;原文用 Sulphur-3 的量化模型举了个常见例子：下载包约 11.43 GB，可视频生成还要容纳中间张量、解码和工作流里的其他组件。显卡有 16 GB，简单相减也得不出工作流一定能跑的结论。&lt;/p&gt;&#xA;&lt;p&gt;判断余量时，可以把短片长度、分辨率和工作流固定，记录一次实测峰值。然后只提高一个参数。加载阶段就失败，先查权重和后端兼容性；生成到后半段才出错，则优先看看解码或帧数带来的额外占用。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26167.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Inkling 2 Mini 写代码，怎么判断改动能不能合并？</title>
+      <link>https://www.tood.win/posts/inkling-mini-local-coding/</link>
+      <pubDate>Sun, 06 Dec 2026 12:05:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/inkling-mini-local-coding/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Inkling 2 Mini 的介绍强调了编码和工具调用。测试这类模型，我更愿意给它一个现有项目的小问题。比如搜索框遇到空格会返回全部结果，让它只改搜索逻辑，并写明怎样验证。&lt;/p&gt;&#xA;&lt;p&gt;验收时数三样东西：改了几个文件，原来的功能有没有坏，需要人补几轮。能跑通一个样例还不够，最好再看空字符串、中文输入和连续提交。对日常开发来说，一次清楚、可复现的修复，比让它从零生成漂亮页面更有参考价值。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26146.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>一张图做对口型，音频先处理好</title>
+      <link>https://www.tood.win/posts/local-lip-sync-workflow/</link>
+      <pubDate>Sun, 06 Dec 2026 12:04:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/local-lip-sync-workflow/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;本地对口型工具可以把一张肖像和一段音频合成短视频。想少返工，先拿一段人声清楚、伴奏较轻的音频，去掉长前奏和空白。画面尽量选正脸，嘴部有清楚的轮廓，避免遮挡。使用自有或已获许可的肖像和音频。&lt;/p&gt;&#xA;&lt;p&gt;先出一小段，盯着爆破音、停顿和结尾。嘴巴提前动，先检查音频前后的静音；牙齿或下巴来回跳，可以试光线相近的另一张图。做完整首歌之前，用十秒钟看一次结果，往往比事后修整条视频省时。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26110.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>4B 和 9B 蒸馏模型，别光看它答得多不多</title>
+      <link>https://www.tood.win/posts/small-distilled-model-test/</link>
+      <pubDate>Sun, 06 Dec 2026 12:03:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/small-distilled-model-test/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;来源文章讨论了两款社区蒸馏的小模型。蒸馏可以让小模型接触更大模型给出的答案或推理样例，实际效果仍要看任务。答得多只说明更常给出回应，无法告诉你账算没算对、引用有没有编出来。&lt;/p&gt;&#xA;&lt;p&gt;挑自己常用的三种任务，各备几道能核对的题。同一个问题换个说法再问一遍。快速提取字段时，4B 可能已够用；多条件推理和长材料能不能稳住，需要单独测。把正确率和人工复核时间一起记下来，比比较单一数字更有用。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26084.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MiniMax H3-Image，分辨率之外还该看什么？</title>
+      <link>https://www.tood.win/posts/h3-image-resolution-editing/</link>
+      <pubDate>Sun, 06 Dec 2026 12:02:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/h3-image-resolution-editing/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;MiniMax H3-Image 把文生图和参考图编辑放进一个模型，来源文章重点讨论了高分辨率输出。做博客配图时，可以先拿同一张图试三件事：生成新的构图、只改背景颜色、改字但保留版式。&lt;/p&gt;&#xA;&lt;p&gt;编辑测试比第一张样图更能暴露问题。背景换对了，主体比例可能变掉；图变大了，字仍可能多一道笔画。用小图确认构图和文字，再等高分辨率渲染。最终导出时还要检查缩成网站实际尺寸后，关键信息是否仍然清楚。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26042.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Qwen4-Max 和 Claude Fable 5.2 怎样公平对比？</title>
+      <link>https://www.tood.win/posts/qwen-max-fable-comparison/</link>
+      <pubDate>Sun, 06 Dec 2026 12:01:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/qwen-max-fable-comparison/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;原文用相同提示词比较 Qwen4-Max 和 Claude Fable 5.2，还提到一些耗时较长的项目展示。给出同样的提示词是起点，工具权限、重试机会和预算也会改变结果。&lt;/p&gt;&#xA;&lt;p&gt;更容易复现的做法是挑一份真需要修改的代码，给两边相同的起始提交、可用工具、运行时限和验收用例。记录首次可用时间、测试通过率和人工改了什么。注意区分通过 API 使用的 Qwen4-Max 与可本地运行的 Qwen4-35B-A3B。把不同版本和运行方式混在一张表里，比较结果会失去意义。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26010.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Qwen4 发布：激活参数少，为什么本地运行仍吃内存？</title>
       <link>https://www.tood.win/posts/qwen4-local/</link>

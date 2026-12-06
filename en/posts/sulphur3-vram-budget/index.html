@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why a Sulphur-3 download is not a VRAM estimate · TOOD Journal</title>
+<meta name="description" content="Separate checkpoint size from peak VRAM during video generation.">
+<link rel="canonical" href="https://www.tood.win/en/posts/sulphur3-vram-budget/">
+<link rel="alternate" type="application/rss+xml" title="TOOD Journal" href="/en/index.xml">
+<link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/sulphur3-vram-budget/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/sulphur3-vram-budget/">
+<link rel="stylesheet" href="/site.css">
+<script src="/language.js" defer></script>
+</head>
+<body>
+<header class="wrap masthead">
+
+<a class="brand" href="/en/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<nav aria-label="Main navigation">
+
+<a href="/en/">Home</a>
+
+<a href="/en/topics/">Topics</a>
+
+<a href="/en/posts/">Archive</a>
+
+<a href="/en/about/">About</a>
+
+</nav>
+<div class="masthead-actions">
+<a class="search-link" href="/en/search/">Search <span aria-hidden="true">↗</span></a>
+
+
+
+
+
+<a class="language-link" lang="zh" data-language="zh" href="/posts/sulphur3-vram-budget/?lang=zh">中文</a>
+
+</div>
+</header>
+<main class="wrap" id="main">
+<article class="reading">
+<header class="page-head">
+<a class="eyebrow" href="/en/posts/">← Archive</a>
+<h1>Why a Sulphur-3 download is not a VRAM estimate</h1>
+<p>Separate checkpoint size from peak VRAM during video generation.</p>
+
+<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/en/topics/notes/">Notes</a></div>
+
+</header>
+
+<div class="prose"><p><em>TOOD Journal</em></p>
+<p>The source describes a quantized Sulphur-3 file of about 11.43 GB. Generating video also needs room for intermediate tensors, decoding, and the other parts of the workflow. Subtracting the checkpoint size from a 16 GB card is not a useful compatibility test.</p>
+<p>Measure one short render at a fixed resolution and workflow, then increase a single setting. A load-time failure points toward weights or backend compatibility. A failure near the end is a reason to examine decoding and the extra memory required by additional frames.</p>
+<p><a href="https://www.freedidi.com/26167.html">Source article</a></p>
+</div>
+<p class="next-post"><a href="/en/posts/inkling-mini-local-coding/">Continue reading · Can Inkling 2 Mini produce a patch worth merging? ↗</a></p>
+</article>
+</main>
+<footer class="wrap footer"><span>© 2026 TOOD Journal</span><a href="/en/index.xml">RSS ↗</a></footer>
+</body>
+</html>

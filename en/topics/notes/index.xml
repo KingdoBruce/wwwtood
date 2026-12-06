@@ -6,8 +6,22 @@
     <description>Recent content in Notes on TOOD Journal</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:06:00 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/en/topics/notes/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why a Sulphur-3 download is not a VRAM estimate</title>
+      <link>https://www.tood.win/en/posts/sulphur3-vram-budget/</link>
+      <pubDate>Sun, 06 Dec 2026 12:06:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/sulphur3-vram-budget/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The source describes a quantized Sulphur-3 file of about 11.43 GB. Generating video also needs room for intermediate tensors, decoding, and the other parts of the workflow. Subtracting the checkpoint size from a 16 GB card is not a useful compatibility test.&lt;/p&gt;&#xA;&lt;p&gt;Measure one short render at a fixed resolution and workflow, then increase a single setting. A load-time failure points toward weights or backend compatibility. A failure near the end is a reason to examine decoding and the extra memory required by additional frames.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How to judge a small distilled model beyond answer rate</title>
+      <link>https://www.tood.win/en/posts/small-distilled-model-test/</link>
+      <pubDate>Sun, 06 Dec 2026 12:03:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/small-distilled-model-test/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The source discusses two small community-distilled models. Distillation exposes a smaller model to outputs from a larger one, but what survives depends on the task. Answer frequency says little about arithmetic errors or invented citations.&lt;/p&gt;&#xA;&lt;p&gt;Pick three recurring tasks and prepare a few questions with known answers. Rephrase each prompt once to see whether the result holds up. A 4B model may handle simple extraction; reasoning over several conditions or a long document deserves its own test. Record correctness and review time together.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Hello, and welcome to TOOD Journal</title>
       <link>https://www.tood.win/en/posts/hello-tood/</link>

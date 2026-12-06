@@ -6,8 +6,78 @@
     <description>Recent content in Archive on TOOD Journal</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:10:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:10:00 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/en/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Three files to try with Qwen4 at home</title>
+      <link>https://www.tood.win/en/posts/qwen4-vision-local-notes/</link>
+      <pubDate>Sun, 06 Dec 2026 12:10:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/qwen4-vision-local-notes/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Start with a settings screenshot containing fine print, one scanned page, and a short clip. Ask questions you can check: whether a toggle is on, what unit a table uses, or which event happens first. Confirm that your client supports video before testing it. Text prompts alone will miss a missing vision component or sparse frame sampling.&lt;/p&gt;&#xA;&lt;p&gt;The source describes a run on consumer hardware. Quantization, the engine, memory allocation, and input length all affect speed. Note how long each file takes and where the answers go wrong. Our &lt;a href=&#34;https://www.tood.win/en/posts/qwen4-local/&#34;&gt;Qwen4 memory article&lt;/a&gt; covers the hardware budget.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What a low-VRAM MiniMax H3 run actually saves</title>
+      <link>https://www.tood.win/en/posts/h3-vulkan-memory/</link>
+      <pubDate>Sun, 06 Dec 2026 12:09:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/h3-vulkan-memory/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The community project h3-ncnn-vulkan brings MiniMax H3 video and audio generation to a Vulkan runtime, giving users outside the CUDA ecosystem another route to try. The original article pairs a low-VRAM example with a three-digit-gigabyte model download. One affects runtime memory; the other affects disk space and initial setup time.&lt;/p&gt;&#xA;&lt;p&gt;For occasional title clips, render one short example. Time it from launch to the saved file, then play it back and check the audio track. Generation time and audio sync will tell you more about everyday use than spare VRAM alone.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A first Muse.ai task without connecting personal accounts</title>
+      <link>https://www.tood.win/en/posts/muse-agent-first-task/</link>
+      <pubDate>Sun, 06 Dec 2026 12:08:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/muse-agent-first-task/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The source describes Muse.ai as a personal agent that can work through web tasks. Start by giving it three public product manuals and asking for a comparison with links and access dates. That is easy to check and does not require sharing email, calendars, or payment details.&lt;/p&gt;&#xA;&lt;p&gt;See whether the agent flags missing information, stops before submitting a form, and leaves a task history you can find later. Check the service’s current help pages for availability and trial allowances.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Start motion transfer with a five-second shot</title>
+      <link>https://www.tood.win/en/posts/video-motion-transfer-first-shot/</link>
+      <pubDate>Sun, 06 Dec 2026 12:07:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/video-motion-transfer-first-shot/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Start with one clear movement, such as a turn or a wave. Pick a steady reference clip with limbs in view and a character image with a similar pose and camera angle. Use footage you own or have permission to use.&lt;/p&gt;&#xA;&lt;p&gt;Inspect the first frame, the moment the movement changes direction, and the last frame. Look for a bad starting pose, sudden jumps, or changes in the face and clothing. Try a cleaner reference or a shorter movement before adding nodes or extending the clip. Changing one variable makes the result easier to interpret.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why a Sulphur-3 download is not a VRAM estimate</title>
+      <link>https://www.tood.win/en/posts/sulphur3-vram-budget/</link>
+      <pubDate>Sun, 06 Dec 2026 12:06:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/sulphur3-vram-budget/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The source describes a quantized Sulphur-3 file of about 11.43 GB. Generating video also needs room for intermediate tensors, decoding, and the other parts of the workflow. Subtracting the checkpoint size from a 16 GB card is not a useful compatibility test.&lt;/p&gt;&#xA;&lt;p&gt;Measure one short render at a fixed resolution and workflow, then increase a single setting. A load-time failure points toward weights or backend compatibility. A failure near the end is a reason to examine decoding and the extra memory required by additional frames.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Can Inkling 2 Mini produce a patch worth merging?</title>
+      <link>https://www.tood.win/en/posts/inkling-mini-local-coding/</link>
+      <pubDate>Sun, 06 Dec 2026 12:05:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/inkling-mini-local-coding/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Inkling 2 Mini is pitched for coding and tool use. Give it a narrow bug in an existing project: a search box returns everything for a whitespace-only query, for example. Restrict the change to the search logic and ask how it will verify the result.&lt;/p&gt;&#xA;&lt;p&gt;Count the files changed, check that existing behavior survives, and note how many follow-ups you needed. Try an empty string, Chinese input, and repeated submissions. A small reproducible patch is often a better guide to everyday usefulness than an impressive page built from scratch.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A one-image lip-sync clip starts with clean audio</title>
+      <link>https://www.tood.win/en/posts/local-lip-sync-workflow/</link>
+      <pubDate>Sun, 06 Dec 2026 12:04:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/local-lip-sync-workflow/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;A local lip-sync tool can animate a portrait against an audio track. Use a short section with clear vocals and modest backing audio. Trim the long intro and silence. Choose a front-facing image with the mouth visible, and use a portrait and audio you have permission to use.&lt;/p&gt;&#xA;&lt;p&gt;Check a short sample around hard consonants, pauses, and the ending. If the mouth starts early, inspect the silence in the track. If the teeth or jaw flicker, try another portrait with similar lighting. Ten seconds of review can save a full render.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How to judge a small distilled model beyond answer rate</title>
+      <link>https://www.tood.win/en/posts/small-distilled-model-test/</link>
+      <pubDate>Sun, 06 Dec 2026 12:03:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/small-distilled-model-test/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The source discusses two small community-distilled models. Distillation exposes a smaller model to outputs from a larger one, but what survives depends on the task. Answer frequency says little about arithmetic errors or invented citations.&lt;/p&gt;&#xA;&lt;p&gt;Pick three recurring tasks and prepare a few questions with known answers. Rephrase each prompt once to see whether the result holds up. A 4B model may handle simple extraction; reasoning over several conditions or a long document deserves its own test. Record correctness and review time together.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What to check in MiniMax H3-Image besides resolution</title>
+      <link>https://www.tood.win/en/posts/h3-image-resolution-editing/</link>
+      <pubDate>Sun, 06 Dec 2026 12:02:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/h3-image-resolution-editing/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;MiniMax H3-Image combines prompt-based generation and reference-image editing. The source highlights high-resolution output. For a blog illustration, try three jobs with the same brief: build a new composition, change only the background color, and replace text while retaining the layout.&lt;/p&gt;&#xA;&lt;p&gt;An edit can reveal problems a first render conceals. Background color may be correct while proportions drift, or a larger image may still have a misspelled heading. Check composition and text with a small preview before committing to a high-resolution render. Review the final image at the actual size your site displays.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A fairer comparison of Qwen4-Max and Claude Fable 5.2</title>
+      <link>https://www.tood.win/en/posts/qwen-max-fable-comparison/</link>
+      <pubDate>Sun, 06 Dec 2026 12:01:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/qwen-max-fable-comparison/</guid>
+      <description>&lt;p&gt;&lt;em&gt;TOOD Journal&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;The original comparison used matching prompts for Qwen4-Max and Claude Fable 5.2, alongside examples of longer projects. Matching prompts is a start. Tool access, retries, and budget can change what gets delivered.&lt;/p&gt;&#xA;&lt;p&gt;Take code that actually needs changing. Give both models the same starting commit, tools, time limit, and acceptance tests. Record time to the first usable result, tests passed, and what a human had to fix. Keep the API-accessed Qwen4-Max separate from the local Qwen4-35B-A3B. Mixing model variants or execution setups undermines the comparison.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Qwen4 and the memory cost of running AI locally</title>
       <link>https://www.tood.win/en/posts/qwen4-local/</link>

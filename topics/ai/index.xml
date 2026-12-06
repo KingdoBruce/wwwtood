@@ -6,8 +6,29 @@
     <description>Recent content in AI 热点 on 拾光集</description>
     <generator>Hugo</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:10:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:10:00 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/topics/ai/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Qwen4 在家读图，先拿三份材料试试</title>
+      <link>https://www.tood.win/posts/qwen4-vision-local-notes/</link>
+      <pubDate>Sun, 06 Dec 2026 12:10:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/qwen4-vision-local-notes/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;装好 Qwen4-35B-A3B 后，先别急着把上下文拉到最大。用一张带小字的设置截图、一页扫描件和一段短视频，问三个可以对照原件的问题。例如某个开关是否打开、表格中金额用的什么单位、视频里哪件事先发生。视频这项要先确认所用客户端确实支持。只跑文字，很难发现视觉组件没加载或抽帧太稀的问题。&lt;/p&gt;&#xA;&lt;p&gt;来源文章给出了消费级显卡上的运行示例，但速度会随量化、推理引擎、内存分配和输入长度变化。更实用的记录是：三份材料各花多久，答错在哪儿。硬件预算可参考站内的 &lt;a href=&#34;https://www.tood.win/posts/qwen4-local/&#34;&gt;Qwen4 本地运行分析&lt;/a&gt;。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26243.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Inkling 2 Mini 写代码，怎么判断改动能不能合并？</title>
+      <link>https://www.tood.win/posts/inkling-mini-local-coding/</link>
+      <pubDate>Sun, 06 Dec 2026 12:05:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/inkling-mini-local-coding/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Inkling 2 Mini 的介绍强调了编码和工具调用。测试这类模型，我更愿意给它一个现有项目的小问题。比如搜索框遇到空格会返回全部结果，让它只改搜索逻辑，并写明怎样验证。&lt;/p&gt;&#xA;&lt;p&gt;验收时数三样东西：改了几个文件，原来的功能有没有坏，需要人补几轮。能跑通一个样例还不够，最好再看空字符串、中文输入和连续提交。对日常开发来说，一次清楚、可复现的修复，比让它从零生成漂亮页面更有参考价值。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26146.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Qwen4-Max 和 Claude Fable 5.2 怎样公平对比？</title>
+      <link>https://www.tood.win/posts/qwen-max-fable-comparison/</link>
+      <pubDate>Sun, 06 Dec 2026 12:01:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/qwen-max-fable-comparison/</guid>
+      <description>&lt;p&gt;&lt;em&gt;拾光集编辑部&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;原文用相同提示词比较 Qwen4-Max 和 Claude Fable 5.2，还提到一些耗时较长的项目展示。给出同样的提示词是起点，工具权限、重试机会和预算也会改变结果。&lt;/p&gt;&#xA;&lt;p&gt;更容易复现的做法是挑一份真需要修改的代码，给两边相同的起始提交、可用工具、运行时限和验收用例。记录首次可用时间、测试通过率和人工改了什么。注意区分通过 API 使用的 Qwen4-Max 与可本地运行的 Qwen4-35B-A3B。把不同版本和运行方式混在一张表里，比较结果会失去意义。&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.freedidi.com/26010.html&#34;&gt;原文参考&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Qwen4 发布：激活参数少，为什么本地运行仍吃内存？</title>
       <link>https://www.tood.win/posts/qwen4-local/</link>

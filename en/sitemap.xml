@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.tood.win/en/topics/ai/</loc>
-    <lastmod>2026-12-06T09:10:00+08:00</lastmod>
+    <lastmod>2026-12-06T12:10:00+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-CN"
@@ -16,7 +16,7 @@
                 />
   </url><url>
     <loc>https://www.tood.win/en/posts/</loc>
-    <lastmod>2026-12-06T09:10:00+08:00</lastmod>
+    <lastmod>2026-12-06T12:10:00+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-CN"
@@ -26,6 +26,201 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://www.tood.win/en/posts/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/posts/qwen4-vision-local-notes/</loc>
+    <lastmod>2026-12-06T12:10:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/qwen4-vision-local-notes/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/qwen4-vision-local-notes/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/</loc>
+    <lastmod>2026-12-06T12:10:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/topics/</loc>
+    <lastmod>2026-12-06T12:10:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/topics/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/topics/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/topics/tools/</loc>
+    <lastmod>2026-12-06T12:09:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/topics/%E5%B7%A5%E5%85%B7/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/topics/tools/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/posts/h3-vulkan-memory/</loc>
+    <lastmod>2026-12-06T12:09:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/h3-vulkan-memory/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/h3-vulkan-memory/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/posts/muse-agent-first-task/</loc>
+    <lastmod>2026-12-06T12:08:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/muse-agent-first-task/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/muse-agent-first-task/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/posts/video-motion-transfer-first-shot/</loc>
+    <lastmod>2026-12-06T12:07:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/video-motion-transfer-first-shot/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/video-motion-transfer-first-shot/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/topics/tutorials/</loc>
+    <lastmod>2026-12-06T12:07:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/topics/%E6%95%99%E7%A8%8B/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/topics/tutorials/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/topics/notes/</loc>
+    <lastmod>2026-12-06T12:06:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/topics/%E7%AC%94%E8%AE%B0/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/topics/notes/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/posts/sulphur3-vram-budget/</loc>
+    <lastmod>2026-12-06T12:06:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/sulphur3-vram-budget/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/sulphur3-vram-budget/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/posts/inkling-mini-local-coding/</loc>
+    <lastmod>2026-12-06T12:05:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/inkling-mini-local-coding/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/inkling-mini-local-coding/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/posts/local-lip-sync-workflow/</loc>
+    <lastmod>2026-12-06T12:04:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/local-lip-sync-workflow/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/local-lip-sync-workflow/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/posts/small-distilled-model-test/</loc>
+    <lastmod>2026-12-06T12:03:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/small-distilled-model-test/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/small-distilled-model-test/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/posts/h3-image-resolution-editing/</loc>
+    <lastmod>2026-12-06T12:02:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/h3-image-resolution-editing/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/h3-image-resolution-editing/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/posts/qwen-max-fable-comparison/</loc>
+    <lastmod>2026-12-06T12:01:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/qwen-max-fable-comparison/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/qwen-max-fable-comparison/"
                 />
   </url><url>
     <loc>https://www.tood.win/en/posts/qwen4-local/</loc>
@@ -39,32 +234,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://www.tood.win/en/posts/qwen4-local/"
-                />
-  </url><url>
-    <loc>https://www.tood.win/en/</loc>
-    <lastmod>2026-12-06T09:10:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/"
-                />
-  </url><url>
-    <loc>https://www.tood.win/en/topics/</loc>
-    <lastmod>2026-12-06T09:10:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/topics/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/topics/"
                 />
   </url><url>
     <loc>https://www.tood.win/en/posts/minimax-m4-benchmarks/</loc>
@@ -197,19 +366,6 @@
                 href="https://www.tood.win/en/posts/hello-tood/"
                 />
   </url><url>
-    <loc>https://www.tood.win/en/topics/notes/</loc>
-    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/topics/%E7%AC%94%E8%AE%B0/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/topics/notes/"
-                />
-  </url><url>
     <loc>https://www.tood.win/en/about/</loc>
     <xhtml:link
                 rel="alternate"
@@ -232,30 +388,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://www.tood.win/en/search/"
-                />
-  </url><url>
-    <loc>https://www.tood.win/en/topics/tools/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/topics/%E5%B7%A5%E5%85%B7/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/topics/tools/"
-                />
-  </url><url>
-    <loc>https://www.tood.win/en/topics/tutorials/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/topics/%E6%95%99%E7%A8%8B/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/topics/tutorials/"
                 />
   </url>
 </urlset>
