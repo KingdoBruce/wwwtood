@@ -214,3 +214,11 @@
 }
 
 .meteor-home .sidebar-tags .tag-cloud a[hidden] { display: none; }
+
+.meteor-home .article-disclaimer { margin-top: 32px; padding: 24px; border-left: 3px solid var(--accent); border-radius: 8px; background: var(--panel); color: var(--muted); }
+.meteor-home .article-disclaimer h2 { margin: 0 0 16px; color: var(--ink); font-size: 18px; font-weight: 600; letter-spacing: 0; }
+.meteor-home .article-disclaimer p { margin: 0 0 10px; font-size: 14px; line-height: 1.9; overflow-wrap: anywhere; }
+.meteor-home .article-disclaimer p:last-child { margin-bottom: 0; }
+.meteor-home .article-disclaimer strong { color: var(--ink); font-weight: 600; }
+.meteor-home .article-disclaimer a { color: var(--accent); }
+.meteor-home .article-disclaimer code { font: inherit; color: var(--ink); }

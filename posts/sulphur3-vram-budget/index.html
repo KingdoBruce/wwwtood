@@ -9,7 +9,7 @@
 <link rel="alternate" type="application/rss+xml" title="拾光集" href="/index.xml">
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/sulphur3-vram-budget/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/sulphur3-vram-budget/">
 <link rel="stylesheet" href="/site.css?v=20261206-title-spacing">
-<link rel="stylesheet" href="/meteor-home.css?v=20261206-tag-rows">
+<link rel="stylesheet" href="/meteor-home.css?v=20261206-disclaimer">
 <script src="/language.js" defer></script>
 <script src="/news.js?v=20261206-tag-rows" defer></script>
 </head>
@@ -74,6 +74,16 @@
 <p>原文用 Sulphur-3 的量化模型举了个常见例子：下载包约 11.43 GB，可视频生成还要容纳中间张量、解码和工作流里的其他组件。显卡有 16 GB，简单相减也得不出工作流一定能跑的结论。</p>
 <p>判断余量时，可以把短片长度、分辨率和工作流固定，记录一次实测峰值。然后只提高一个参数。加载阶段就失败，先查权重和后端兼容性；生成到后半段才出错，则优先看看解码或帧数带来的额外占用。</p>
 </div>
+<section class="article-disclaimer" aria-labelledby="disclaimer-title">
+<h2 id="disclaimer-title">免责声明</h2>
+<p><strong>站点信息：</strong>本站网址：<a href="https://www.tood.wim">https://www.tood.wim</a> <span aria-hidden="true">|</span> 资源解压密码：<code>@tood.win</code></p>
+<p><strong>性质说明：</strong>资源源于网络收集，本站收取的费用仅为收集与整理的人工成本，并非资源本身之售价。</p>
+<p><strong>版权声明：</strong>内容仅供学习参考，如有侵权请联系邮箱 <a href="mailto:admin@tood.com">admin@tood.com</a>，我们将及时处理。</p>
+<p><strong>免责条款：</strong>资源不代表本站立场，本站不对其观点及真实性负责，请用户自行甄别。</p>
+<p><strong>合规声明：</strong>严禁以任何方式发布或转载违法违规信息，访客发现请向站长举报。</p>
+<p><strong>资源维护：</strong>资源多为云盘存储，如遇链接失效，请发邮件给到我们，我们会及时更新。</p>
+</section>
+
 <nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/video-generation/">Video Generation</a><a href="/tags/gpu/">GPU</a></nav>
 <aside class="article-about"><h2><a href="/about/">拾光集</a></h2><p>关于数字工具、动手实践与日常发现的独立博客。</p></aside>
 <nav class="article-neighbors" aria-label="文章">
