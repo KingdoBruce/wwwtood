@@ -61,14 +61,18 @@
 .meteor-home .news-panel h2, .meteor-home .section-head h2 { font-size: 21px; color: var(--ink); font-weight: 600; letter-spacing: 1px; }
 .meteor-home h2 > span { color: var(--accent); }
 .meteor-home .news-picks { border: 0; }
-.meteor-home .news-panel-heading { padding-bottom: 5px; }
-.meteor-home .news-panel-heading button { padding: 0; border: 0; background: none; color: var(--ink); font-size: 13px; }
+.meteor-home .news-panel-heading { padding-bottom: 5px; border-bottom: 1px solid var(--paper); }
+.meteor-home .news-panel-heading button { display: inline-flex; align-items: center; gap: 7px; padding: 0; border: 0; background: none; color: #4e607a; font-size: 13px; }
+.meteor-home .news-panel-heading button svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.meteor-home .news-panel-heading button:hover { color: var(--accent); }
 .meteor-home .news-picks ul { margin-top: 15px; }
 .meteor-home .news-picks li { border: 0; position: relative; }
-.meteor-home .news-picks li + li::before { content: ""; height: 1px; position: absolute; inset: 0 0 auto; background: linear-gradient(to left, #ebebeb, transparent); }
+.meteor-home .news-picks li + li::before { content: ""; height: 1px; position: absolute; inset: 0 0 auto; background: var(--line); }
 .meteor-home .news-picks li a { grid-template-columns: 80px minmax(0, 1fr); gap: 20px; padding: 15px 0; font-size: 13.6px; line-height: 1.4; letter-spacing: 1px; }
 .meteor-home .news-picks img { width: 80px; height: 60px; border-radius: 8px; }
-.meteor-home .news-picks small { color: #8f9bad; font-size: 12px; margin-top: 8px; letter-spacing: 0; }
+.meteor-home .news-picks small { color: #4e607a; font-size: 14px; margin-top: 6px; letter-spacing: 0; font-weight: 400; }
+.meteor-home .news-picks small::before { content: ""; width: 14px; height: 1px; background: #fe4f7080; margin-right: 0; }
+:root[data-theme="dark"] .meteor-home .news-picks small, :root[data-theme="dark"] .meteor-home .news-panel-heading button { color: var(--ink); }
 .meteor-home .pick-topic { display: none; }
 .meteor-home .news-topics { margin: 0 0 35px; }
 .meteor-home .news-topics .topic-list { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
