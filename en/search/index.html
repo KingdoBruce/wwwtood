@@ -8,11 +8,12 @@
 <link rel="canonical" href="https://www.tood.win/en/search/">
 <link rel="alternate" type="application/rss+xml" title="TOOD Journal" href="/en/index.xml">
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/search/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/search/">
-<link rel="stylesheet" href="/site.css?v=20261206-sticky-menu">
+<link rel="stylesheet" href="/site.css?v=20261206-shared-ui">
+<link rel="stylesheet" href="/meteor-home.css?v=20261206-shared-ui">
 <script src="/language.js" defer></script>
-<script src="/news.js?v=20261206-sticky-menu" defer></script>
+<script src="/news.js?v=20261206-shared-ui" defer></script>
 </head>
-<body>
+<body class="meteor-home">
 <header class="wrap masthead">
 
 <a class="brand" href="/en/"><img src="/brand/tood_hu_f24d40be1281d197.png" width="320" height="81" alt="TOOD.win"></a>
@@ -39,9 +40,9 @@
 
 </nav>
 <div class="masthead-actions">
-<button type="button" data-mobile-menu aria-controls="site-navigation" aria-expanded="false" hidden>Menu</button>
-<button type="button" data-quick-search hidden>Quick search</button>
-<button type="button" data-color-mode data-dark-label="Dark" data-light-label="Light" aria-pressed="false" hidden>Dark</button>
+<button type="button" data-mobile-menu aria-controls="site-navigation" aria-expanded="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M8 12h12M4 18h16"/></svg><span class="visually-hidden">Menu</span></button>
+<button type="button" data-quick-search hidden><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="visually-hidden">Quick search</span></button>
+<button type="button" data-color-mode data-dark-label="Dark" data-light-label="Light" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span class="visually-hidden" data-theme-label>Dark</span></button>
 
 
 
@@ -72,15 +73,14 @@
 </section>
 
 
-
 <aside class="news-sidebar">
 <section class="news-panel sidebar-intro"><h2><a href="/en/about/">TOOD Journal</a></h2><p>An independent blog about digital tools, hands-on projects, and everyday discoveries.</p><a href="/en/index.xml">RSS ↗</a></section>
 <form class="search-form sidebar-search" action="/en/search/" role="search">
-<label class="visually-hidden" for="sidebar-query">Keyword</label><input id="sidebar-query" name="q" type="search" placeholder="Search" required><button>Search</button>
+<label class="visually-hidden" for="sidebar-query">Keyword</label><input id="sidebar-query" name="q" type="search" placeholder="Search by keyword..." required><button><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="visually-hidden">Search</span></button>
 </form>
 
 
-<section class="news-panel sidebar-categories"><h2>Categories</h2><ul class="topic-list">
+<section class="news-panel sidebar-categories"><h2>Popular categories</h2><ul class="topic-list">
 
 
 
@@ -102,8 +102,56 @@
 </section>
 
 
-<section class="news-panel sidebar-tags"><h2><a href="/en/tags/">Tags</a></h2><div class="tag-cloud"><a href="/en/tags/ai-agents/">AI Agents</a><a href="/en/tags/ai-safety/">AI Safety</a><a href="/en/tags/audio/">Audio</a><a href="/en/tags/claude/">Claude</a><a href="/en/tags/coding/">Coding</a><a href="/en/tags/comfyui/">ComfyUI</a><a href="/en/tags/cryptography/">Cryptography</a><a href="/en/tags/deepseek/">DeepSeek</a><a href="/en/tags/gemini/">Gemini</a><a href="/en/tags/governance/">Governance</a></div></section>
+<section class="news-panel sidebar-tags"><h2><a href="/en/tags/">Tag cloud <span aria-hidden="true">⇀</span></a></h2><div class="tag-cloud"><a href="/en/tags/ai-agents/">AI Agents</a><a href="/en/tags/ai-safety/">AI Safety</a><a href="/en/tags/audio/">Audio</a><a href="/en/tags/claude/">Claude</a><a href="/en/tags/coding/">Coding</a><a href="/en/tags/comfyui/">ComfyUI</a><a href="/en/tags/cryptography/">Cryptography</a><a href="/en/tags/deepseek/">DeepSeek</a><a href="/en/tags/gemini/">Gemini</a><a href="/en/tags/governance/">Governance</a></div></section>
 
+
+
+<section class="news-panel sidebar-random"><h2>Random picks</h2>
+<ul data-random-posts>
+
+<li><a href="/en/posts/qwen4-vision-local-notes/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Three files to try with Qwen4 at home</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li><a href="/en/posts/h3-vulkan-memory/"><img src="/meteor/WX20240529-024840-scaled_hu_359208c5dfac6d24.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">What a low-VRAM MiniMax H3 run actually saves</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li><a href="/en/posts/muse-agent-first-task/"><img src="/meteor/WX20240529-024840-scaled_hu_359208c5dfac6d24.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">A first Muse.ai task without connecting personal accounts</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li><a href="/en/posts/video-motion-transfer-first-shot/"><img src="/meteor/IMG_202405299970_hu_ea9675cf2e9152b1.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Start motion transfer with a five-second shot</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li><a href="/en/posts/sulphur3-vram-budget/"><img src="/meteor/61834f698a767_hu_9cb1dd3732b808fb.jpeg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Why a Sulphur-3 download is not a VRAM estimate</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li><a href="/en/posts/inkling-mini-local-coding/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Can Inkling 2 Mini produce a patch worth merging?</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li hidden><a href="/en/posts/local-lip-sync-workflow/"><img src="/meteor/IMG_202405299970_hu_ea9675cf2e9152b1.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">A one-image lip-sync clip starts with clean audio</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li hidden><a href="/en/posts/small-distilled-model-test/"><img src="/meteor/61834f698a767_hu_9cb1dd3732b808fb.jpeg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">How to judge a small distilled model beyond answer rate</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li hidden><a href="/en/posts/h3-image-resolution-editing/"><img src="/meteor/WX20240529-024840-scaled_hu_359208c5dfac6d24.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">What to check in MiniMax H3-Image besides resolution</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li hidden><a href="/en/posts/qwen-max-fable-comparison/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">A fairer comparison of Qwen4-Max and Claude Fable 5.2</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li hidden><a href="/en/posts/qwen4-local/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Qwen4 and the memory cost of running AI locally</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li hidden><a href="/en/posts/minimax-m4-benchmarks/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Testing MiniMax M4 beyond the demo reel</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li hidden><a href="/en/posts/gemini-neon-agent-swarms/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">When a Gemini 4 Neon agent swarm earns its overhead</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li hidden><a href="/en/posts/aws-ai-factories-on-prem/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">What AWS AI Factories change for on-premises AI</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li hidden><a href="/en/posts/voxtral-transcribe-three/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Voxtral Transcribe 3 and the hard parts of meeting transcripts</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li hidden><a href="/en/posts/deepl-aure-live-translation/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">DeepL Aure v2 and the real test of live interpretation</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li hidden><a href="/en/posts/openai-image-api-migration/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">What to retest after an image model retires</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li hidden><a href="/en/posts/agent-builder-retirement/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">What Agent Builder’s retirement teaches about portable workflows</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li hidden><a href="/en/posts/dumfries-ai-governance/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Turning the Dumfries House AI principles into reviewable actions</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li hidden><a href="/en/posts/ai-cryptography-post-quantum/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">AI and cryptography: what the December joint statement actually says</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+<li hidden><a href="/en/posts/hello-tood/"><img src="/meteor/61834f698a767_hu_9cb1dd3732b808fb.jpeg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Hello, and welcome to TOOD Journal</span><time datetime="2026-12-06">2026-12-06</time></span></a></li>
+
+</ul></section>
 
 </aside>
 </div>
