@@ -690,6 +690,18 @@
                 href="https://www.tood.win/about/"
                 />
   </url><url>
+    <loc>https://www.tood.win/advertising/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/advertising/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/advertising/"
+                />
+  </url><url>
     <loc>https://www.tood.win/search/</loc>
     <xhtml:link
                 rel="alternate"
@@ -700,6 +712,18 @@
                 rel="alternate"
                 hreflang="zh-CN"
                 href="https://www.tood.win/search/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/privacy/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/privacy/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/privacy/"
                 />
   </url>
 </urlset>
