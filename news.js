@@ -1,4 +1,7 @@
 (() => {
+const scrollBehavior = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
+document.querySelector('[data-scroll-top]')?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: scrollBehavior() }));
+document.querySelector('[data-scroll-bottom]')?.addEventListener('click', () => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: scrollBehavior() }));
 const menu = document.querySelector('[data-mobile-menu]');
 const header = document.querySelector('.masthead');
 const theme = document.querySelector('[data-color-mode]');

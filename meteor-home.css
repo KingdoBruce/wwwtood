@@ -281,3 +281,10 @@
 }
 
 .meteor-home #latest-posts > .latest-heading { margin-bottom: 28px; }
+
+.meteor-home .page-scroll-controls { position: fixed; right: max(20px, env(safe-area-inset-right)); bottom: max(24px, env(safe-area-inset-bottom)); z-index: 90; display: grid; gap: 8px; }
+.meteor-home .page-scroll-controls button { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); box-shadow: 0 3px 12px #20365612; cursor: pointer; transition: color .2s ease, background .2s ease; }
+.meteor-home .page-scroll-controls svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.meteor-home .page-scroll-controls button:hover { color: #fff; background: linear-gradient(120deg, #fe4f70, #ffa387); }
+.meteor-home .page-scroll-controls button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 600px) { .meteor-home .page-scroll-controls { right: max(12px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); } .meteor-home .page-scroll-controls button { width: 36px; height: 36px; } }
