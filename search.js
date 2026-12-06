@@ -61,7 +61,7 @@ async function showResults() {
       if (post.date) {
         const date = document.createElement('time');
         date.dateTime = post.date;
-        date.textContent = post.date;
+        date.textContent = post.date.slice(5);
         meta.append(date);
       }
       if (post.readingTime) {
