@@ -122,7 +122,7 @@
 .meteor-home .post-row h3 { font-size: 19.2px; font-weight: 400; line-height: 1.4; margin: 8px 0 12px; }
 .meteor-home .post-row p { color: var(--muted); font-size: 13.9px; line-height: 1.7; letter-spacing: 1px; margin: 0 0 16px; }
 .meteor-home .post-cover { aspect-ratio: 31 / 21; border-radius: 10px; }
-.meteor-home .news-sidebar { gap: 35px; position: sticky; top: min(20px, calc(100dvh - var(--sidebar-height, 0px) - 20px)); align-self: start; }
+.meteor-home .news-sidebar { gap: 35px; padding-bottom: 40px; position: sticky; top: min(20px, calc(100dvh - var(--sidebar-height, 0px) - 20px)); align-self: start; }
 .meteor-home .news-sidebar .sidebar-random { background: var(--paper); padding: 0 10px; }
 .meteor-home .sidebar-random h2 { font-size: 16px; font-weight: 400; letter-spacing: 0; margin-bottom: 18px; }
 .meteor-home .sidebar-random ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; }
