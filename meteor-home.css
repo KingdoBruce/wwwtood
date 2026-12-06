@@ -122,7 +122,7 @@
 .meteor-home .post-row h3 { font-size: 19.2px; font-weight: 400; line-height: 1.4; margin: 8px 0 12px; }
 .meteor-home .post-row p { color: var(--muted); font-size: 13.9px; line-height: 1.7; letter-spacing: 1px; margin: 0 0 16px; }
 .meteor-home .post-cover { aspect-ratio: 31 / 21; border-radius: 10px; }
-.meteor-home .news-sidebar { gap: 35px; }
+.meteor-home .news-sidebar { gap: 35px; position: sticky; top: min(20px, calc(100dvh - var(--sidebar-height, 0px) - 20px)); align-self: start; }
 .meteor-home .news-sidebar .sidebar-intro { background: var(--panel); color: var(--ink); border: 0; padding: 25px; }
 .meteor-home .sidebar-intro p { color: var(--muted); font-size: 14px; }
 .meteor-home .sidebar-intro > a { display: block; text-align: center; background: var(--coral); color: #fff; border-radius: 6px; padding: 10px; font-weight: 400; margin-top: 20px; }
@@ -175,7 +175,7 @@
 @media (max-width: 780px) {
   .meteor-home .news-lead, .meteor-home .news-columns { grid-template-columns: minmax(0, 1fr); }
   .meteor-home .news-picks ul { grid-auto-rows: auto; }
-  .meteor-home .news-sidebar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .meteor-home .news-sidebar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; position: static; top: auto; }
   .meteor-home .sidebar-search { align-self: start; }
 }
 @media (max-width: 680px) {

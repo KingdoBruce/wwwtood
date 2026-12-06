@@ -5,6 +5,15 @@ const theme = document.querySelector('[data-color-mode]');
 const search = document.querySelector('[data-quick-search]');
 const dialog = document.querySelector('#quick-search');
 
+const sidebar = document.querySelector('.meteor-home .news-columns > .news-sidebar');
+if (sidebar) {
+  const updateSidebarHeight = () => {
+    sidebar.style.setProperty('--sidebar-height', sidebar.offsetHeight + 'px');
+  };
+  updateSidebarHeight();
+  new ResizeObserver(updateSidebarHeight).observe(sidebar);
+}
+
 function setMenu(open) {
   menu.setAttribute('aria-expanded', String(open));
   header.classList.toggle('menu-open', open);
