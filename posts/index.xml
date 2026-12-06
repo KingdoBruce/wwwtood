@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>文章归档 on 拾光集</title>
+    <link>https://www.tood.win/posts/</link>
+    <description>Recent content in 文章归档 on 拾光集</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 06 Dec 2026 09:10:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Qwen4 发布：激活参数少，为什么本地运行仍吃内存？</title>
+      <link>https://www.tood.win/posts/qwen4-local/</link>
+      <pubDate>Sun, 06 Dec 2026 09:10:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/qwen4-local/</guid>
+      <description>&lt;p&gt;12 月 4 日，Qwen 团队发布 Qwen4-35B-A3B。官方模型卡给出了约 350 亿总参数、每个 token 约 30 亿激活参数，以及约百万 token 的原生上下文。vLLM 同日公布了首批适配硬件。对本地用户来说，这份新闻最容易被误读的是型号末尾的 A3B。&lt;/p&gt;&#xA;&lt;h2 id=&#34;激活开销和加载开销是两笔账&#34;&gt;激活开销和加载开销是两笔账&lt;/h2&gt;&#xA;&lt;p&gt;混合专家模型会按输入挑选一部分专家参与计算，所以每个 token 不必跑遍整个网络。但下一枚 token 可能选到不同的专家，推理引擎仍需要能访问相应权重。显存预算还要考虑缓存、临时缓冲区，以及图像输入等额外开销。只看激活参数容易把计算量误当成最低显存。&lt;/p&gt;&#xA;&lt;h2 id=&#34;怎么判断它适不适合自己的机器&#34;&gt;怎么判断它适不适合自己的机器&lt;/h2&gt;&#xA;&lt;p&gt;我会先用短上下文跑三种真实任务，例如文档问答、图片识别、结构化输出，记录首字延迟、生成速度和实际内存峰值。再把最长一份工作文档放进去，看看长输入有没有拖慢到无法使用。量化版本之间也要用相同题目比较，重点看短小但难验的字段，例如表格里的单位或脚注。百万上下文适合当能力上限，日常配置应该由手头的材料决定。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://huggingface.co/Qwen/Qwen4-35B-A3B&#34;&gt;Qwen 模型卡&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b&#34;&gt;vLLM 发布说明&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>MiniMax M4 的大招，应该怎样用自己的任务验证？</title>
+      <link>https://www.tood.win/posts/minimax-m4-benchmarks/</link>
+      <pubDate>Sun, 06 Dec 2026 09:09:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/minimax-m4-benchmarks/</guid>
+      <description>&lt;p&gt;MiniMax 在 12 月 4 日的介绍中公布了 M4 的 2.74 万亿总参数、660 亿激活参数和百万 token 上下文。官方展示了浏览器、互动场景和三维校园等长任务样例，并表示计划在完成相关评估后继续开放权重。这些数字和演示展示了厂商选择公开的结果，尚不能推断普通项目的完成率。&lt;/p&gt;&#xA;&lt;h2 id=&#34;有成果的演示离可交付还有多远&#34;&gt;有成果的演示，离可交付还有多远&lt;/h2&gt;&#xA;&lt;p&gt;一个可以打开的网页已经能说明模型持续组织了多步工作。真实交付还需要处理移动端、异常输入、编辑后的行为，以及别人能否从同样的源码重新构建。我认为最有价值的变化，是有人开始用完整产物衡量模型，而我们可以再往前一步，把验收和维护成本放进同一张记录里。&lt;/p&gt;&#xA;&lt;h2 id=&#34;用两个任务做一次对照&#34;&gt;用两个任务做一次对照&lt;/h2&gt;&#xA;&lt;p&gt;给候选模型同样的初始文件和验收条件。一个任务从零做一份带交互的页面，另一个任务修复存量项目里边界明确的问题。记录初次输出可用比例、需要人工追问几次、总耗时，以及产物能不能被第三人接手。只要后者的返工被隐藏，即使前者的演示很漂亮，也很难判断值不值得迁入日常工作。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.minimax.io/blog/m4&#34;&gt;MiniMax M4 官方发布&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Gemini 4 Neon 把照片做成表格：多 Agent 何时划算？</title>
+      <link>https://www.tood.win/posts/gemini-neon-agent-swarms/</link>
+      <pubDate>Sun, 06 Dec 2026 09:08:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/gemini-neon-agent-swarms/</guid>
+      <description>&lt;p&gt;Google 在 11 月 18 日介绍 Gemini 4 Neon 时展示了一张特别的表格。其 Antigravity 平台用一组代理把一张照片变成约 10 万格结果，由原生公式实现视觉效果。Google 披露其中有超过 50 万条活跃公式。这是一份厂商演示，报道它的价值在于任务形态，而非证明多代理对所有工作都更快。&lt;/p&gt;&#xA;&lt;h2 id=&#34;可拆分的任务更容易并行&#34;&gt;可拆分的任务更容易并行&lt;/h2&gt;&#xA;&lt;p&gt;如果一组工作能按区域或功能切开，而且每部分有明确的输入输出，就适合让多个代理同时推进。假如所有成员都要更改同一份核心数据，它们还需要等待、合并和复核，节省的生成时间可能被后续协调抵消。计算任务可以通过校验公式或对照样例快速检查，风格一致性则更难自动判断。&lt;/p&gt;&#xA;&lt;h2 id=&#34;试做一次关注合并之后的时间&#34;&gt;试做一次，关注合并之后的时间&lt;/h2&gt;&#xA;&lt;p&gt;例如，把四份独立周报的结构化提取并行化，再用统一字段合并，抽查金额和日期。对照组由一个代理完成同样工作。比较整批用时、人工修订时长，以及发生冲突时能否找到具体来源。如果减少了首轮等待，却需要更久收尾，我会优先改进任务边界，而不是继续加成员。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/&#34;&gt;Google Gemini 4 Neon 发布&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>AWS AI Factories 进客户机房，企业应该算哪几笔账？</title>
+      <link>https://www.tood.win/posts/aws-ai-factories-on-prem/</link>
+      <pubDate>Sun, 06 Dec 2026 09:07:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/aws-ai-factories-on-prem/</guid>
+      <description>&lt;p&gt;AWS 12 月 2 日宣布，AI Factories 可以在客户自己的数据中心提供 Anthropic 和 OpenAI 的部分模型，为有数据驻留和基础设施要求的企业提供另一种部署选项。公告描述的是由 AWS 提供的一套系统与服务，具体开通条件和能力要以合同与项目配置为准。&lt;/p&gt;&#xA;&lt;h2 id=&#34;模型离数据近仍需画清数据流&#34;&gt;模型离数据近，仍需画清数据流&lt;/h2&gt;&#xA;&lt;p&gt;我会先画出请求从哪里产生、在哪里推理、日志写往哪里、谁能访问，以及远程支持有哪些权限。一个推理节点的位置只能回答其中一个问题。例如，运行日志和备份策略的边界不清楚，哪怕模型装在本地，也难以给出完整的治理结论。&lt;/p&gt;&#xA;&lt;h2 id=&#34;对照的是完整服务成本&#34;&gt;对照的是完整服务成本&lt;/h2&gt;&#xA;&lt;p&gt;把同一个业务量放进云服务和本地方案，比较高峰需求、闲置时段、升级窗口、能源和运维人员成本。还要问清楚断网及设备故障时具体能继续运行哪些功能。对于平时用量不稳定的团队，我会先量化真实请求分布；对于长期高负载且数据边界明确的场景，才更容易评估机房方案的价值。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/&#34;&gt;AWS 官方公告&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Voxtral Transcribe 3：会议转写最难的是哪一步？</title>
+      <link>https://www.tood.win/posts/voxtral-transcribe-three/</link>
+      <pubDate>Sun, 06 Dec 2026 09:06:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/voxtral-transcribe-three/</guid>
+      <description>&lt;p&gt;Mistral 在 12 月 1 日发布 Voxtral Transcribe 3 的技术说明，介绍了批量和实时语音识别以及说话人归属，并将支持语言扩展到 53 种。该团队还讲解了如何向模型提供词汇上下文。对于要做会议纪要的人，最值得关注的是谁说了什么，以及关键细节会不会被改写。&lt;/p&gt;&#xA;&lt;h2 id=&#34;转对词和分对人都重要&#34;&gt;转对词和分对人都重要&lt;/h2&gt;&#xA;&lt;p&gt;一句「我周五完成」一旦被归给另一位同事，任务分配就错了，即使每个字都识别正确。反过来，发言归属全部正确，但日期、否定词和产品型号出错，也会让会议纪要失去价值。我会把逐字质量、说话人标签和行动项准确性分别核对。&lt;/p&gt;&#xA;&lt;h2 id=&#34;用自己的录音做三段小测试&#34;&gt;用自己的录音做三段小测试&lt;/h2&gt;&#xA;&lt;p&gt;挑一段安静单人讲话、一段多人抢话，以及一段含行话或中英混说的录音。事先写下最重要的词和行动项，测试谁能保住这些信息，再计时人工复核。批量转写与实时字幕可以各测一次，因为前者允许回看，后者更在意延迟和漏掉开头几个词。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/&#34;&gt;Mistral 技术说明&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>DeepL Aure v2：实时译音快了一截，开会就能放心交给 AI 吗？</title>
+      <link>https://www.tood.win/posts/deepl-aure-live-translation/</link>
+      <pubDate>Sun, 06 Dec 2026 09:05:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/deepl-aure-live-translation/</guid>
+      <description>&lt;p&gt;DeepL 11 月 26 日发布 Aure v2。公司称，这套端到端语音翻译模型在自家的测试中把翻译延迟降低了约一半。这个结果以其前一代模型和公司的测量条件为参照，不能直接换算成你下一场会议会等待多少秒。&lt;/p&gt;&#xA;&lt;h2 id=&#34;对话顺畅取决于什么时候开口&#34;&gt;对话顺畅取决于什么时候开口&lt;/h2&gt;&#xA;&lt;p&gt;实时系统需要在说话人表达完整前尽早输出。等整句结束可以减少误译，但对话会更慢；过早开口，又可能漏掉句尾的否定或限定条件。我会优先观察模型能不能及时纠正前面的解释，以及听众能不能意识到这个纠正已经发生。&lt;/p&gt;&#xA;&lt;h2 id=&#34;用一次短会找出使用边界&#34;&gt;用一次短会找出使用边界&lt;/h2&gt;&#xA;&lt;p&gt;找两位双语同事，安排一段轻松讨论和一段包含数字、日期与临时改口的工作对话。对照人工笔记，看开话与播报间隔、两人插话时的表现，以及最终确认内容是否一致。轻松讨论可以先让工具承担更多工作；遇到重要承诺，我会把日期、金额和负责人留到结束前再用双方确认的书面内容核对。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.deepl.com/en/press-release/aure-v2&#34;&gt;DeepL Aure v2 发布说明&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>旧图像模型退役，生成工作流应该怎样迁移？</title>
+      <link>https://www.tood.win/posts/openai-image-api-migration/</link>
+      <pubDate>Sun, 06 Dec 2026 09:04:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/openai-image-api-migration/</guid>
+      <description>&lt;p&gt;OpenAI 的官方 API 文档显示，GPT Image 1.5 等旧图像接口模型于 12 月 1 日退役，并列出了 GPT Image 2.6 Sunburst 和 Flare 作为 Image API 的替代选项。这条公告针对 API 型号。依赖固定模型名的脚本，应排查配置和实际调用路径。&lt;/p&gt;&#xA;&lt;h2 id=&#34;更换模型之后审核重点也会变化&#34;&gt;更换模型之后，审核重点也会变化&lt;/h2&gt;&#xA;&lt;p&gt;提示词不变，新模型仍可能换构图、漏文字或重新理解留白。对品牌素材来说，一张看起来更好看的图，如果改变了标志拼写或出现底色，仍不符合需求。我会把不可改变的约束和审美偏好分开记录，先查品牌词、版式尺寸、文字安全区和背景透明度，最后才看画面风格。&lt;/p&gt;&#xA;&lt;h2 id=&#34;先验收常用小样再扩到全量&#34;&gt;先验收常用小样，再扩到全量&lt;/h2&gt;&#xA;&lt;p&gt;挑几种经常生成的任务：透明底头像、带标题封面、以及指定比例的配图。保留已验收样例，比较输出尺寸、关键字准确性、重试次数和成本。只要其中一项明显变化，就把新提示词或后处理策略写进版本记录。这样下一次模型退役时，可以快速看出变化发生在哪个环节。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://developers.openai.com/api/docs/deprecations&#34;&gt;OpenAI API 退役公告&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://developers.openai.com/api/docs/models/gpt-image-1.5&#34;&gt;GPT Image 1.5 模型状态&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Agent Builder 退役后，怎样让自己的 AI 流程更好迁移？</title>
+      <link>https://www.tood.win/posts/agent-builder-retirement/</link>
+      <pubDate>Sun, 06 Dec 2026 09:03:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/agent-builder-retirement/</guid>
+      <description>&lt;p&gt;OpenAI 的 API 退役公告把 11 月 30 日列为 Agent Builder 的退役日，引导使用 Agents SDK 或 ChatGPT Workspace Agents。这是一个理解平台依赖的具体案例：可视化界面让流程更容易搭建，但图上箭头无法完整说明一项工作怎样才算完成。&lt;/p&gt;&#xA;&lt;h2 id=&#34;先记录行为再决定迁移工具&#34;&gt;先记录行为，再决定迁移工具&lt;/h2&gt;&#xA;&lt;p&gt;用定期整理资料这个任务举例，我会把输入格式、缺字段时的处理、站点来源的核对标准，以及发布所需授权写成短文档。迁移后最容易出错的往往是重试、异常提示和人工审批这些分支，它们在成功演示中很少出现。&lt;/p&gt;&#xA;&lt;h2 id=&#34;验证一次中断后的恢复&#34;&gt;验证一次中断后的恢复&lt;/h2&gt;&#xA;&lt;p&gt;准备一份正常输入、一份为空的输入和一次工具超时，让旧结果或历史记录成为对照。比较新系统是否会重复执行有副作用的步骤，人工驳回之后能否停下来，以及产物与来源能否查回。能带走的核心资产，是这些明确的规则、测试样例和交付约定。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://developers.openai.com/api/docs/deprecations&#34;&gt;OpenAI API 退役公告&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>AI 治理的新倡议，如何变成组织里可以验收的动作？</title>
+      <link>https://www.tood.win/posts/dumfries-ai-governance/</link>
+      <pubDate>Sun, 06 Dec 2026 09:02:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/dumfries-ai-governance/</guid>
+      <description>&lt;p&gt;12 月 4 日，Ditchley 基金会发布《杜姆弗里斯宫人工智能原则》，提出以人为中心的 AI 开发和应用框架。美联社报道，多家大型 AI 企业代表参与相关活动。它是一项治理倡议；具体适用的法律义务仍需按行业和地区另行判断。&lt;/p&gt;&#xA;&lt;h2 id=&#34;用三个问题检查内部流程&#34;&gt;用三个问题检查内部流程&lt;/h2&gt;&#xA;&lt;p&gt;第一，谁对最终结果负责？第二，有哪些材料可以追溯决定？第三，谁有权暂停系统？拿内容网站举例，最简单的实践是由编辑决定是否发布，同时保存来源、版本和更正记录。问题出现时，可以先撤稿核实，避免等平台或供应商替自己做决定。&lt;/p&gt;&#xA;&lt;h2 id=&#34;让记录随着风险升级&#34;&gt;让记录随着风险升级&lt;/h2&gt;&#xA;&lt;p&gt;简单的摘要任务，只需要抽样核对原文。遇到会影响个人权益的分类或决定，就需要更明确的复核人、申诉路径和可追溯记录。我更看重组织能否拿出一条实际完成的复核记录，例如指出某次模型建议为何被驳回，以及后来修改了什么，而不是只看是否发布了一份原则文件。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai&#34;&gt;Ditchley 基金会发布&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://apnews.com/article/5f2f92509d12c167bd21d9f0964b2625&#34;&gt;美联社报道&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>AI 发现密码学弱点：先分清数学研究和公众实际影响</title>
+      <link>https://www.tood.win/posts/ai-cryptography-post-quantum/</link>
+      <pubDate>Sun, 06 Dec 2026 09:01:00 +0800</pubDate>
+      <guid>https://www.tood.win/posts/ai-cryptography-post-quantum/</guid>
+      <description>&lt;p&gt;12 月 5 日，OpenAI 和 Anthropic 发表联合声明，称两家公司在测试未发布的模型时分别发现部分现有密码学方法的底层数学弱点。声明称发现不影响 NIST 后量子密码标准，也不存在对公众的即时威胁。公开的信息到这个层面为止，无法据此判断任一具体服务受到影响。&lt;/p&gt;&#xA;&lt;h2 id=&#34;把三个层面的说法分开看&#34;&gt;把三个层面的说法分开看&lt;/h2&gt;&#xA;&lt;p&gt;研究人员发现理论弱点、工程系统使用涉及的算法、攻击已经对某个服务造成影响，是三个不同的判断。它们各自需要证据。我的理解是，这条消息足以让负责长期系统的人重新检查迁移计划，但不足以从标题推导出「互联网加密已被破解」。&lt;/p&gt;&#xA;&lt;h2 id=&#34;先弄清自己依赖什么&#34;&gt;先弄清自己依赖什么&lt;/h2&gt;&#xA;&lt;p&gt;负责网站或应用的团队可以整理证书、第三方服务、签名组件和长期敏感数据的位置，标明其中哪些组件由供应商维护。关注厂商的正式更新，以及能否在需要时替换算法或升级组件。这样做的收获很具体：即使没有紧急事件，也知道要联系谁、哪些系统更新最快、哪些旧设备需要更长准备时间。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://openai.com/index/joint-statement-recent-advances-cryptography/&#34;&gt;OpenAI 与 Anthropic 联合声明&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592&#34;&gt;美联社报道&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>你好，欢迎来到拾光集</title>
+      <link>https://www.tood.win/posts/hello-tood/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.tood.win/posts/hello-tood/</guid>
+      <description>&lt;p&gt;拾光集是一个独立的中文博客。这里记录实际用过的工具、解决过的问题，以及想留给以后的经验。&lt;/p&gt;&#xA;&lt;h2 id=&#34;这里会写什么&#34;&gt;这里会写什么&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;教程&lt;/strong&gt;记录可以复现的步骤，以及过程中遇到的问题。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;工具&lt;/strong&gt;介绍实用的软件和工作方法。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;笔记&lt;/strong&gt;留给不必写成教程的观察与发现。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;如何阅读&#34;&gt;如何阅读&lt;/h2&gt;&#xA;&lt;p&gt;可以从&lt;a href=&#34;https://www.tood.win/topics/&#34;&gt;主题索引&lt;/a&gt;找感兴趣的方向，也可以打开&lt;a href=&#34;https://www.tood.win/posts/&#34;&gt;归档&lt;/a&gt;按时间回看。站点提供 &lt;a href=&#34;https://www.tood.win/index.xml&#34;&gt;RSS 订阅&lt;/a&gt;，方便在阅读器里接收更新。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

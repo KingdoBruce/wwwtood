@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qwen4 and the memory cost of running AI locally · TOOD Journal</title>
+<meta name="description" content="Active parameters tell only part of the story when choosing a local model.">
+<link rel="canonical" href="https://www.tood.win/en/posts/qwen4-local/">
+<link rel="alternate" type="application/rss+xml" title="TOOD Journal" href="/en/index.xml">
+<link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/qwen4-local/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/qwen4-local/">
+<link rel="stylesheet" href="/site.css">
+<script src="/language.js" defer></script>
+</head>
+<body>
+<header class="wrap masthead">
+
+<a class="brand" href="/en/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<nav aria-label="Main navigation">
+
+<a href="/en/">Home</a>
+
+<a href="/en/topics/">Topics</a>
+
+<a href="/en/posts/">Archive</a>
+
+<a href="/en/about/">About</a>
+
+</nav>
+<div class="masthead-actions">
+<a class="search-link" href="/en/search/">Search <span aria-hidden="true">↗</span></a>
+
+
+
+
+
+<a class="language-link" lang="zh" data-language="zh" href="/posts/qwen4-local/?lang=zh">中文</a>
+
+</div>
+</header>
+<main class="wrap" id="main">
+<article class="reading">
+<header class="page-head">
+<a class="eyebrow" href="/en/posts/">← Archive</a>
+<h1>Qwen4 and the memory cost of running AI locally</h1>
+<p>Active parameters tell only part of the story when choosing a local model.</p>
+
+<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/en/topics/ai/">AI in Focus</a></div>
+
+</header>
+
+<div class="prose"><p>On December 4, Qwen released Qwen4-35B-A3B. Its model card describes roughly 35 billion total parameters, about 3 billion active per token, and a native context window of around one million tokens. vLLM announced day-one support for several accelerator families. The most easily misunderstood part of the news is the A3B label.</p>
+<h2 id="compute-and-memory-are-separate-budgets">Compute and memory are separate budgets</h2>
+<p>In a mixture-of-experts model, each token selects a subset of the network. The next token may select different experts, so the runtime still needs access to the relevant weights. Memory also goes to context caches, temporary buffers, and any additional processing for images. Active parameters help explain per-token compute. They are a poor shortcut for the minimum memory needed to load the model.</p>
+<h2 id="try-your-workload-before-changing-hardware">Try your workload before changing hardware</h2>
+<p>I would start with short examples from three real tasks: document questions, image interpretation, and structured extraction. Measure time to first token, generation speed, and peak memory, then repeat with your longest routine document. Compare quantizations with identical prompts and verify details such as units and footnotes. A million-token limit describes what the model can accept; your documents should determine what you routinely allocate.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen model card</a></li>
+<li><a href="https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b">vLLM release notes</a></li>
+</ul>
+</div>
+<p class="next-post"><a href="/en/posts/minimax-m4-benchmarks/">Continue reading · Testing MiniMax M4 beyond the demo reel ↗</a></p>
+</article>
+</main>
+<footer class="wrap footer"><span>© 2026 TOOD Journal</span><a href="/en/index.xml">RSS ↗</a></footer>
+</body>
+</html>

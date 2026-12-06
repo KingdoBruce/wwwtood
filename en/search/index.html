@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search · TOOD Journal</title>
+<meta name="description" content="Find posts by title, summary, or topic.">
+<link rel="canonical" href="https://www.tood.win/en/search/">
+<link rel="alternate" type="application/rss+xml" title="TOOD Journal" href="/en/index.xml">
+<link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/search/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/search/">
+<link rel="stylesheet" href="/site.css">
+<script src="/language.js" defer></script>
+</head>
+<body>
+<header class="wrap masthead">
+
+<a class="brand" href="/en/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<nav aria-label="Main navigation">
+
+<a href="/en/">Home</a>
+
+<a href="/en/topics/">Topics</a>
+
+<a href="/en/posts/">Archive</a>
+
+<a href="/en/about/">About</a>
+
+</nav>
+<div class="masthead-actions">
+<a class="search-link" href="/en/search/">Search <span aria-hidden="true">↗</span></a>
+
+
+
+
+
+<a class="language-link" lang="zh" data-language="zh" href="/search/?lang=zh">中文</a>
+
+</div>
+</header>
+<main class="wrap" id="main">
+<header class="page-head"><h1>Search</h1><p>Find posts by title, summary, or topic.</p></header>
+<div class="measure" id="search" data-index="/en/index.json" data-prompt="Enter a keyword." data-loading="Searching…" data-matches="Results: {count}" data-none="No matching posts." data-failure="Search is temporarily unavailable. Please try again.">
+<form class="search-form" role="search">
+<label for="query">Keyword</label>
+<input id="query" name="q" type="search" placeholder="Search titles, summaries, or topics">
+<button type="submit">Search</button>
+</form>
+<p id="search-status" role="status"></p>
+<ul id="search-results" class="topic-list"></ul>
+<noscript>Search requires JavaScript. <a href="/en/posts/">Archive</a></noscript>
+</div>
+<script src="/search.js" defer></script>
+</main>
+<footer class="wrap footer"><span>© 2026 TOOD Journal</span><a href="/en/index.xml">RSS ↗</a></footer>
+</body>
+</html>

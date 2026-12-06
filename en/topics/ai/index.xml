@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI in Focus on TOOD Journal</title>
+    <link>https://www.tood.win/en/topics/ai/</link>
+    <description>Recent content in AI in Focus on TOOD Journal</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 09:10:00 +0800</lastBuildDate>
+    <atom:link href="https://www.tood.win/en/topics/ai/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Qwen4 and the memory cost of running AI locally</title>
+      <link>https://www.tood.win/en/posts/qwen4-local/</link>
+      <pubDate>Sun, 06 Dec 2026 09:10:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/qwen4-local/</guid>
+      <description>&lt;p&gt;On December 4, Qwen released Qwen4-35B-A3B. Its model card describes roughly 35 billion total parameters, about 3 billion active per token, and a native context window of around one million tokens. vLLM announced day-one support for several accelerator families. The most easily misunderstood part of the news is the A3B label.&lt;/p&gt;&#xA;&lt;h2 id=&#34;compute-and-memory-are-separate-budgets&#34;&gt;Compute and memory are separate budgets&lt;/h2&gt;&#xA;&lt;p&gt;In a mixture-of-experts model, each token selects a subset of the network. The next token may select different experts, so the runtime still needs access to the relevant weights. Memory also goes to context caches, temporary buffers, and any additional processing for images. Active parameters help explain per-token compute. They are a poor shortcut for the minimum memory needed to load the model.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Testing MiniMax M4 beyond the demo reel</title>
+      <link>https://www.tood.win/en/posts/minimax-m4-benchmarks/</link>
+      <pubDate>Sun, 06 Dec 2026 09:09:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/minimax-m4-benchmarks/</guid>
+      <description>&lt;p&gt;MiniMax introduced M4 on December 4, reporting 2.74 trillion total parameters, 66 billion active per token, and a million-token context window. Its showcase included browser work, interactive scenes, and a 3D campus. The company said it planned to make weights available after evaluations. The showcase establishes that these selected outputs exist; an everyday completion rate requires a different test.&lt;/p&gt;&#xA;&lt;h2 id=&#34;a-demo-is-one-milestone&#34;&gt;A demo is one milestone&lt;/h2&gt;&#xA;&lt;p&gt;An interactive page demonstrates sustained multi-step work. Delivery also means handling mobile screens, unexpected inputs, subsequent edits, and reproducible builds. What interests me is the shift toward evaluating a finished artifact. The next step is to include acceptance and maintenance in that evaluation.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>When a Gemini 4 Neon agent swarm earns its overhead</title>
+      <link>https://www.tood.win/en/posts/gemini-neon-agent-swarms/</link>
+      <pubDate>Sun, 06 Dec 2026 09:08:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/gemini-neon-agent-swarms/</guid>
+      <description>&lt;p&gt;In its November 18 introduction to Gemini 4 Neon, Google showed a striking spreadsheet. A group of Antigravity agents turned one image into a grid of around 100,000 cells, using more than half a million live formulas. It is a vendor demo, useful for understanding the shape of a task that can benefit from coordination.&lt;/p&gt;&#xA;&lt;h2 id=&#34;parallel-work-needs-seams&#34;&gt;Parallel work needs seams&lt;/h2&gt;&#xA;&lt;p&gt;Agents can make progress independently when regions or functions have clear inputs and outputs. If all agents have to edit the same core data, waiting, merging, and verification can eat the savings. A spreadsheet formula can be checked against a known example. Consistency across several visual interpretations is harder to check automatically.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What AWS AI Factories change for on-premises AI</title>
+      <link>https://www.tood.win/en/posts/aws-ai-factories-on-prem/</link>
+      <pubDate>Sun, 06 Dec 2026 09:07:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/aws-ai-factories-on-prem/</guid>
+      <description>&lt;p&gt;On December 2, AWS announced that AI Factories can bring selected Anthropic and OpenAI models to customer data centers. The announcement describes an AWS-provided system and services. The capabilities and eligibility relevant to a particular deployment depend on its contract and configuration.&lt;/p&gt;&#xA;&lt;h2 id=&#34;draw-the-data-flows-first&#34;&gt;Draw the data flows first&lt;/h2&gt;&#xA;&lt;p&gt;Map where requests originate, where inference runs, where logs go, who can access them, and what remote support can do. The location of an inference node answers one part of this. Unclear logging and backup boundaries can prevent an organization from making an informed governance decision even if the model runs in its own building.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Voxtral Transcribe 3 and the hard parts of meeting transcripts</title>
+      <link>https://www.tood.win/en/posts/voxtral-transcribe-three/</link>
+      <pubDate>Sun, 06 Dec 2026 09:06:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/voxtral-transcribe-three/</guid>
+      <description>&lt;p&gt;Mistral’s December 1 technical article describes Voxtral Transcribe 3 and its real-time sibling, speaker attribution, and an expansion to 53 supported languages. It also discusses supplying vocabulary context. For meeting notes, the questions I would ask are who said what, and whether the details that drive decisions survived transcription.&lt;/p&gt;&#xA;&lt;h2 id=&#34;a-correct-sentence-can-still-create-the-wrong-action&#34;&gt;A correct sentence can still create the wrong action&lt;/h2&gt;&#xA;&lt;p&gt;If a transcript attributes “I’ll finish Friday” to the wrong colleague, the assignment is wrong even if every word is right. Accurate attribution does not make up for the wrong date, a missing negation, or a misheard product name. Score transcription quality, attribution, and extracted action items independently.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>DeepL Aure v2 and the real test of live interpretation</title>
+      <link>https://www.tood.win/en/posts/deepl-aure-live-translation/</link>
+      <pubDate>Sun, 06 Dec 2026 09:05:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/deepl-aure-live-translation/</guid>
+      <description>&lt;p&gt;DeepL launched Aure v2 on November 26. The company says its end-to-end speech translation model cut translation delays by around half compared with its predecessor in internal measurements. That comparison cannot tell you exactly how long the next meeting will pause between speakers.&lt;/p&gt;&#xA;&lt;h2 id=&#34;timing-changes-what-listeners-understand&#34;&gt;Timing changes what listeners understand&lt;/h2&gt;&#xA;&lt;p&gt;A live system has to start producing a translation before the speaker is necessarily done. Waiting for a complete sentence can improve accuracy at the cost of a slower conversation. Starting early can miss a final negation or qualification. I would watch how quickly the system corrects itself and whether listeners notice the correction.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What to retest after an image model retires</title>
+      <link>https://www.tood.win/en/posts/openai-image-api-migration/</link>
+      <pubDate>Sun, 06 Dec 2026 09:04:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/openai-image-api-migration/</guid>
+      <description>&lt;p&gt;OpenAI’s API documentation records the December 1 shutdown of GPT Image 1.5 and related model IDs. It lists GPT Image 2.6 Sunburst and Flare as Image API replacements. Teams with pinned model IDs should inspect configuration and the actual API path their scripts call.&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-same-prompt-can-produce-different-production-problems&#34;&gt;The same prompt can produce different production problems&lt;/h2&gt;&#xA;&lt;p&gt;A replacement model may change framing, omit lettering, or leave a different margin. An image can look better and still fail if the logo is misspelled or the background is unexpectedly opaque. I would separate brand constraints from visual preferences. Verify spelling, output size, safe margins, and transparency before judging style.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What Agent Builder’s retirement teaches about portable workflows</title>
+      <link>https://www.tood.win/en/posts/agent-builder-retirement/</link>
+      <pubDate>Sun, 06 Dec 2026 09:03:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/agent-builder-retirement/</guid>
+      <description>&lt;p&gt;OpenAI’s API deprecation list sets November 30 as the retirement date for Agent Builder and points users to Agents SDK or ChatGPT Workspace Agents. The change illustrates how a visual builder makes a workflow easy to draw while leaving some of its behavior implicit.&lt;/p&gt;&#xA;&lt;h2 id=&#34;record-what-the-workflow-does-before-choosing-a-platform&#34;&gt;Record what the workflow does before choosing a platform&lt;/h2&gt;&#xA;&lt;p&gt;For a regular research roundup, document input formats, missing-information handling, standards for checking sources, and approval before publication. Pay special attention to retries, error messages, and manual review. These paths rarely show up in a successful demonstration and are easy to lose in a migration.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Turning the Dumfries House AI principles into reviewable actions</title>
+      <link>https://www.tood.win/en/posts/dumfries-ai-governance/</link>
+      <pubDate>Sun, 06 Dec 2026 09:02:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/dumfries-ai-governance/</guid>
+      <description>&lt;p&gt;On December 4, the Ditchley Foundation published the Dumfries House Principles on AI, a framework for human-centered development and use. The Associated Press reported participation by representatives of major AI companies. The principles are a governance initiative; applicable legal duties still depend on the sector and jurisdiction.&lt;/p&gt;&#xA;&lt;h2 id=&#34;ask-three-questions-about-an-actual-workflow&#34;&gt;Ask three questions about an actual workflow&lt;/h2&gt;&#xA;&lt;p&gt;Who owns the final outcome? What evidence makes the decision traceable? Who can suspend the system? A small publication can start with an editor who can withhold a draft and a record of sources, versions, and corrections. When a problem surfaces, the editorial team has enough information and authority to investigate it.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI and cryptography: what the December joint statement actually says</title>
+      <link>https://www.tood.win/en/posts/ai-cryptography-post-quantum/</link>
+      <pubDate>Sun, 06 Dec 2026 09:01:00 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/ai-cryptography-post-quantum/</guid>
+      <description>&lt;p&gt;In a December 5 joint statement, OpenAI and Anthropic said tests of unreleased models had separately identified weaknesses in the mathematics underlying some cryptographic protections. The companies said the findings did not affect NIST post-quantum standards or pose an immediate threat to the public. The public statement does not establish the exposure of any specific service.&lt;/p&gt;&#xA;&lt;h2 id=&#34;separate-three-claims&#34;&gt;Separate three claims&lt;/h2&gt;&#xA;&lt;p&gt;A mathematical weakness, the use of an affected technique in a deployed system, and observed harm to a particular service are distinct claims with different evidence requirements. The news gives operators of long-lived systems a reason to review migration plans. It does not justify concluding from a headline that internet encryption has failed.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

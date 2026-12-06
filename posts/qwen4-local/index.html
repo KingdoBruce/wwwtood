@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qwen4 发布：激活参数少，为什么本地运行仍吃内存？ · 拾光集</title>
+<meta name="description" content="从模型权重、上下文缓存和量化三个角度理解新一代开放权重模型。">
+<link rel="canonical" href="https://www.tood.win/posts/qwen4-local/">
+<link rel="alternate" type="application/rss+xml" title="拾光集" href="/index.xml">
+<link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/qwen4-local/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/qwen4-local/">
+<link rel="stylesheet" href="/site.css">
+<script src="/language.js" defer></script>
+</head>
+<body>
+<header class="wrap masthead">
+
+<a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<nav aria-label="主导航">
+
+<a href="/">首页</a>
+
+<a href="/topics/">主题</a>
+
+<a href="/posts/">归档</a>
+
+<a href="/about/">关于</a>
+
+</nav>
+<div class="masthead-actions">
+<a class="search-link" href="/search/">搜索 <span aria-hidden="true">↗</span></a>
+
+
+
+
+
+<a class="language-link" lang="en" data-language="en" href="/en/posts/qwen4-local/?lang=en">English</a>
+
+</div>
+</header>
+<main class="wrap" id="main">
+<article class="reading">
+<header class="page-head">
+<a class="eyebrow" href="/posts/">← 文章归档</a>
+<h1>Qwen4 发布：激活参数少，为什么本地运行仍吃内存？</h1>
+<p>从模型权重、上下文缓存和量化三个角度理解新一代开放权重模型。</p>
+
+<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/topics/ai/">AI 热点</a></div>
+
+</header>
+
+<div class="prose"><p>12 月 4 日，Qwen 团队发布 Qwen4-35B-A3B。官方模型卡给出了约 350 亿总参数、每个 token 约 30 亿激活参数，以及约百万 token 的原生上下文。vLLM 同日公布了首批适配硬件。对本地用户来说，这份新闻最容易被误读的是型号末尾的 A3B。</p>
+<h2 id="激活开销和加载开销是两笔账">激活开销和加载开销是两笔账</h2>
+<p>混合专家模型会按输入挑选一部分专家参与计算，所以每个 token 不必跑遍整个网络。但下一枚 token 可能选到不同的专家，推理引擎仍需要能访问相应权重。显存预算还要考虑缓存、临时缓冲区，以及图像输入等额外开销。只看激活参数容易把计算量误当成最低显存。</p>
+<h2 id="怎么判断它适不适合自己的机器">怎么判断它适不适合自己的机器</h2>
+<p>我会先用短上下文跑三种真实任务，例如文档问答、图片识别、结构化输出，记录首字延迟、生成速度和实际内存峰值。再把最长一份工作文档放进去，看看长输入有没有拖慢到无法使用。量化版本之间也要用相同题目比较，重点看短小但难验的字段，例如表格里的单位或脚注。百万上下文适合当能力上限，日常配置应该由手头的材料决定。</p>
+<h2 id="来源">来源</h2>
+<ul>
+<li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen 模型卡</a></li>
+<li><a href="https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b">vLLM 发布说明</a></li>
+</ul>
+</div>
+<p class="next-post"><a href="/posts/minimax-m4-benchmarks/">继续阅读 · MiniMax M4 的大招，应该怎样用自己的任务验证？ ↗</a></p>
+</article>
+</main>
+<footer class="wrap footer"><span>© 2026 拾光集</span><a href="/index.xml">RSS 订阅 ↗</a></footer>
+</body>
+</html>

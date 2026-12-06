@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>旧图像模型退役，生成工作流应该怎样迁移？ · 拾光集</title>
+<meta name="description" content="模型更换会影响构图、品牌颜色、文字和透明边缘，适合建立小样回归集。">
+<link rel="canonical" href="https://www.tood.win/posts/openai-image-api-migration/">
+<link rel="alternate" type="application/rss+xml" title="拾光集" href="/index.xml">
+<link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/openai-image-api-migration/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/openai-image-api-migration/">
+<link rel="stylesheet" href="/site.css">
+<script src="/language.js" defer></script>
+</head>
+<body>
+<header class="wrap masthead">
+
+<a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<nav aria-label="主导航">
+
+<a href="/">首页</a>
+
+<a href="/topics/">主题</a>
+
+<a href="/posts/">归档</a>
+
+<a href="/about/">关于</a>
+
+</nav>
+<div class="masthead-actions">
+<a class="search-link" href="/search/">搜索 <span aria-hidden="true">↗</span></a>
+
+
+
+
+
+<a class="language-link" lang="en" data-language="en" href="/en/posts/openai-image-api-migration/?lang=en">English</a>
+
+</div>
+</header>
+<main class="wrap" id="main">
+<article class="reading">
+<header class="page-head">
+<a class="eyebrow" href="/posts/">← 文章归档</a>
+<h1>旧图像模型退役，生成工作流应该怎样迁移？</h1>
+<p>模型更换会影响构图、品牌颜色、文字和透明边缘，适合建立小样回归集。</p>
+
+<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/topics/ai/">AI 热点</a></div>
+
+</header>
+
+<div class="prose"><p>OpenAI 的官方 API 文档显示，GPT Image 1.5 等旧图像接口模型于 12 月 1 日退役，并列出了 GPT Image 2.6 Sunburst 和 Flare 作为 Image API 的替代选项。这条公告针对 API 型号。依赖固定模型名的脚本，应排查配置和实际调用路径。</p>
+<h2 id="更换模型之后审核重点也会变化">更换模型之后，审核重点也会变化</h2>
+<p>提示词不变，新模型仍可能换构图、漏文字或重新理解留白。对品牌素材来说，一张看起来更好看的图，如果改变了标志拼写或出现底色，仍不符合需求。我会把不可改变的约束和审美偏好分开记录，先查品牌词、版式尺寸、文字安全区和背景透明度，最后才看画面风格。</p>
+<h2 id="先验收常用小样再扩到全量">先验收常用小样，再扩到全量</h2>
+<p>挑几种经常生成的任务：透明底头像、带标题封面、以及指定比例的配图。保留已验收样例，比较输出尺寸、关键字准确性、重试次数和成本。只要其中一项明显变化，就把新提示词或后处理策略写进版本记录。这样下一次模型退役时，可以快速看出变化发生在哪个环节。</p>
+<h2 id="来源">来源</h2>
+<ul>
+<li><a href="https://developers.openai.com/api/docs/deprecations">OpenAI API 退役公告</a></li>
+<li><a href="https://developers.openai.com/api/docs/models/gpt-image-1.5">GPT Image 1.5 模型状态</a></li>
+</ul>
+</div>
+<p class="next-post"><a href="/posts/agent-builder-retirement/">继续阅读 · Agent Builder 退役后，怎样让自己的 AI 流程更好迁移？ ↗</a></p>
+</article>
+</main>
+<footer class="wrap footer"><span>© 2026 拾光集</span><a href="/index.xml">RSS 订阅 ↗</a></footer>
+</body>
+</html>

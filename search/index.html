@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>搜索 · 拾光集</title>
+<meta name="description" content="按标题、摘要或主题查找文章。">
+<link rel="canonical" href="https://www.tood.win/search/">
+<link rel="alternate" type="application/rss+xml" title="拾光集" href="/index.xml">
+<link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/search/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/search/">
+<link rel="stylesheet" href="/site.css">
+<script src="/language.js" defer></script>
+</head>
+<body>
+<header class="wrap masthead">
+
+<a class="brand" href="/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<nav aria-label="主导航">
+
+<a href="/">首页</a>
+
+<a href="/topics/">主题</a>
+
+<a href="/posts/">归档</a>
+
+<a href="/about/">关于</a>
+
+</nav>
+<div class="masthead-actions">
+<a class="search-link" href="/search/">搜索 <span aria-hidden="true">↗</span></a>
+
+
+
+
+
+<a class="language-link" lang="en" data-language="en" href="/en/search/?lang=en">English</a>
+
+</div>
+</header>
+<main class="wrap" id="main">
+<header class="page-head"><h1>搜索</h1><p>按标题、摘要或主题查找文章。</p></header>
+<div class="measure" id="search" data-index="/index.json" data-prompt="请输入关键词。" data-loading="正在搜索…" data-matches="找到 {count} 篇文章" data-none="没有找到匹配的文章。" data-failure="搜索索引暂时无法加载，请重试。">
+<form class="search-form" role="search">
+<label for="query">关键词</label>
+<input id="query" name="q" type="search" placeholder="输入标题、摘要或主题">
+<button type="submit">搜索</button>
+</form>
+<p id="search-status" role="status"></p>
+<ul id="search-results" class="topic-list"></ul>
+<noscript>搜索需要 JavaScript。 <a href="/posts/">文章归档</a></noscript>
+</div>
+<script src="/search.js" defer></script>
+</main>
+<footer class="wrap footer"><span>© 2026 拾光集</span><a href="/index.xml">RSS 订阅 ↗</a></footer>
+</body>
+</html>

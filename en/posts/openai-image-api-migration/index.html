@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What to retest after an image model retires · TOOD Journal</title>
+<meta name="description" content="Model migrations deserve a small regression set for layout, brand colors, text, and transparency.">
+<link rel="canonical" href="https://www.tood.win/en/posts/openai-image-api-migration/">
+<link rel="alternate" type="application/rss+xml" title="TOOD Journal" href="/en/index.xml">
+<link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/openai-image-api-migration/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/openai-image-api-migration/">
+<link rel="stylesheet" href="/site.css">
+<script src="/language.js" defer></script>
+</head>
+<body>
+<header class="wrap masthead">
+
+<a class="brand" href="/en/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<nav aria-label="Main navigation">
+
+<a href="/en/">Home</a>
+
+<a href="/en/topics/">Topics</a>
+
+<a href="/en/posts/">Archive</a>
+
+<a href="/en/about/">About</a>
+
+</nav>
+<div class="masthead-actions">
+<a class="search-link" href="/en/search/">Search <span aria-hidden="true">↗</span></a>
+
+
+
+
+
+<a class="language-link" lang="zh" data-language="zh" href="/posts/openai-image-api-migration/?lang=zh">中文</a>
+
+</div>
+</header>
+<main class="wrap" id="main">
+<article class="reading">
+<header class="page-head">
+<a class="eyebrow" href="/en/posts/">← Archive</a>
+<h1>What to retest after an image model retires</h1>
+<p>Model migrations deserve a small regression set for layout, brand colors, text, and transparency.</p>
+
+<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/en/topics/ai/">AI in Focus</a></div>
+
+</header>
+
+<div class="prose"><p>OpenAI’s API documentation records the December 1 shutdown of GPT Image 1.5 and related model IDs. It lists GPT Image 2.6 Sunburst and Flare as Image API replacements. Teams with pinned model IDs should inspect configuration and the actual API path their scripts call.</p>
+<h2 id="the-same-prompt-can-produce-different-production-problems">The same prompt can produce different production problems</h2>
+<p>A replacement model may change framing, omit lettering, or leave a different margin. An image can look better and still fail if the logo is misspelled or the background is unexpectedly opaque. I would separate brand constraints from visual preferences. Verify spelling, output size, safe margins, and transparency before judging style.</p>
+<h2 id="keep-a-small-set-of-accepted-examples">Keep a small set of accepted examples</h2>
+<p>Pick a transparent portrait, a cover with a title, and an illustration with a required aspect ratio. Compare dimensions, text fidelity, retries, and cost with previously accepted results. Record any prompt or post-processing change alongside the model version. That record turns the next retirement into a focused comparison instead of a search for what changed.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://developers.openai.com/api/docs/deprecations">OpenAI API deprecations</a></li>
+<li><a href="https://developers.openai.com/api/docs/models/gpt-image-1.5">GPT Image 1.5 model status</a></li>
+</ul>
+</div>
+<p class="next-post"><a href="/en/posts/agent-builder-retirement/">Continue reading · What Agent Builder’s retirement teaches about portable workflows ↗</a></p>
+</article>
+</main>
+<footer class="wrap footer"><span>© 2026 TOOD Journal</span><a href="/en/index.xml">RSS ↗</a></footer>
+</body>
+</html>

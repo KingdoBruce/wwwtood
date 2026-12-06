@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When a Gemini 4 Neon agent swarm earns its overhead · TOOD Journal</title>
+<meta name="description" content="A spreadsheet demo illustrates where parallel agents help and where coordination gets expensive.">
+<link rel="canonical" href="https://www.tood.win/en/posts/gemini-neon-agent-swarms/">
+<link rel="alternate" type="application/rss+xml" title="TOOD Journal" href="/en/index.xml">
+<link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/gemini-neon-agent-swarms/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/gemini-neon-agent-swarms/">
+<link rel="stylesheet" href="/site.css">
+<script src="/language.js" defer></script>
+</head>
+<body>
+<header class="wrap masthead">
+
+<a class="brand" href="/en/"><img src="/brand/tood_hu_aaf82c2cd55ff9cc.png" width="320" height="107" alt="TOOD"></a>
+<nav aria-label="Main navigation">
+
+<a href="/en/">Home</a>
+
+<a href="/en/topics/">Topics</a>
+
+<a href="/en/posts/">Archive</a>
+
+<a href="/en/about/">About</a>
+
+</nav>
+<div class="masthead-actions">
+<a class="search-link" href="/en/search/">Search <span aria-hidden="true">↗</span></a>
+
+
+
+
+
+<a class="language-link" lang="zh" data-language="zh" href="/posts/gemini-neon-agent-swarms/?lang=zh">中文</a>
+
+</div>
+</header>
+<main class="wrap" id="main">
+<article class="reading">
+<header class="page-head">
+<a class="eyebrow" href="/en/posts/">← Archive</a>
+<h1>When a Gemini 4 Neon agent swarm earns its overhead</h1>
+<p>A spreadsheet demo illustrates where parallel agents help and where coordination gets expensive.</p>
+
+<div class="metadata"><time datetime="2026-12-06">2026.12.06</time><a href="/en/topics/ai/">AI in Focus</a></div>
+
+</header>
+
+<div class="prose"><p>In its November 18 introduction to Gemini 4 Neon, Google showed a striking spreadsheet. A group of Antigravity agents turned one image into a grid of around 100,000 cells, using more than half a million live formulas. It is a vendor demo, useful for understanding the shape of a task that can benefit from coordination.</p>
+<h2 id="parallel-work-needs-seams">Parallel work needs seams</h2>
+<p>Agents can make progress independently when regions or functions have clear inputs and outputs. If all agents have to edit the same core data, waiting, merging, and verification can eat the savings. A spreadsheet formula can be checked against a known example. Consistency across several visual interpretations is harder to check automatically.</p>
+<h2 id="time-the-merge-too">Time the merge too</h2>
+<p>Try parallel extraction from four independent weekly reports. Merge the results into a shared schema and spot-check dates and amounts. Compare it with a single-agent run and count total elapsed time, human corrections, and how easily each error can be traced to a source. If the parallel run finishes drafting sooner and spends longer in cleanup, improve the division of work before adding another agent.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/">Google’s Gemini 4 Neon announcement</a></li>
+</ul>
+</div>
+<p class="next-post"><a href="/en/posts/aws-ai-factories-on-prem/">Continue reading · What AWS AI Factories change for on-premises AI ↗</a></p>
+</article>
+</main>
+<footer class="wrap footer"><span>© 2026 TOOD Journal</span><a href="/en/index.xml">RSS ↗</a></footer>
+</body>
+</html>
