@@ -21,7 +21,7 @@ if (randomPosts) {
     const j = Math.floor(Math.random() * (i + 1));
     [posts[i], posts[j]] = [posts[j], posts[i]];
   }
-  const selected = posts.slice(0, 6);
+  const selected = posts.slice(0, 5);
   for (const post of selected) post.hidden = false;
   randomPosts.replaceChildren(...selected);
 }
