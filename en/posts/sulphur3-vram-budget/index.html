@@ -67,9 +67,6 @@
 <article class="article-body">
 <header class="page-head article-head"><h1><span class="title-latin">Why a Sulphur-3 download is not a VRAM estimate</span></h1><p>Separate checkpoint size from peak VRAM during video generation.</p>
 <div class="metadata"><a class="article-byline" href="/en/about/">TOOD Journal</a><time datetime="2026-12-06">12.06</time><span>Estimated reading time: 1 min</span></div></header>
-
-
-<img class="article-cover" src="/brand/tech-notes_hu_bc60d32f1faff3de.jpg" width="1140" height="480" alt="" fetchpriority="high">
 <div class="prose"><p><em>TOOD Journal</em></p>
 <p>The source describes a quantized Sulphur-3 file of about 11.43 GB. Generating video also needs room for intermediate tensors, decoding, and the other parts of the workflow. Subtracting the checkpoint size from a 16 GB card is not a useful compatibility test.</p>
 <p>Measure one short render at a fixed resolution and workflow, then increase a single setting. A load-time failure points toward weights or backend compatibility. A failure near the end is a reason to examine decoding and the extra memory required by additional frames.</p>

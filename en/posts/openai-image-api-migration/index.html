@@ -67,9 +67,6 @@
 <article class="article-body">
 <header class="page-head article-head"><h1><span class="title-latin">What to retest after an image model retires</span></h1><p>Model migrations deserve a small regression set for layout, brand colors, text, and transparency.</p>
 <div class="metadata"><a class="article-byline" href="/en/about/">TOOD Journal</a><time datetime="2026-12-06">12.06</time><span>Estimated reading time: 1 min</span></div></header>
-
-
-<img class="article-cover" src="/brand/tech-chip_hu_cc0c0201c511d0f5.jpg" width="1140" height="480" alt="" fetchpriority="high">
 <div class="prose"><p>OpenAI’s API documentation records the December 1 shutdown of GPT Image 1.5 and related model IDs. It lists GPT Image 2.6 Sunburst and Flare as Image API replacements. Teams with pinned model IDs should inspect configuration and the actual API path their scripts call.</p>
 <h2 id="the-same-prompt-can-produce-different-production-problems">The same prompt can produce different production problems</h2>
 <p>A replacement model may change framing, omit lettering, or leave a different margin. An image can look better and still fail if the logo is misspelled or the background is unexpectedly opaque. I would separate brand constraints from visual preferences. Verify spelling, output size, safe margins, and transparency before judging style.</p>

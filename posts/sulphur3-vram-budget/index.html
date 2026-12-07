@@ -67,9 +67,6 @@
 <article class="article-body">
 <header class="page-head article-head"><h1><span class="title-latin">Sulphur-3 </span>模型文件的大小，能当显存预算吗？</h1><p>拆开量化文件体积和视频生成时的显存峰值。</p>
 <div class="metadata"><a class="article-byline" href="/about/">拾光集</a><time datetime="2026-12-06">12.06</time><span>预计阅读约 1 分钟</span></div></header>
-
-
-<img class="article-cover" src="/brand/tech-notes_hu_bc60d32f1faff3de.jpg" width="1140" height="480" alt="" fetchpriority="high">
 <div class="prose"><p><em>拾光集编辑部</em></p>
 <p>原文用 Sulphur-3 的量化模型举了个常见例子：下载包约 11.43 GB，可视频生成还要容纳中间张量、解码和工作流里的其他组件。显卡有 16 GB，简单相减也得不出工作流一定能跑的结论。</p>
 <p>判断余量时，可以把短片长度、分辨率和工作流固定，记录一次实测峰值。然后只提高一个参数。加载阶段就失败，先查权重和后端兼容性；生成到后半段才出错，则优先看看解码或帧数带来的额外占用。</p>

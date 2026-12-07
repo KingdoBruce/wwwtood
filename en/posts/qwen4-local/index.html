@@ -67,9 +67,6 @@
 <article class="article-body">
 <header class="page-head article-head"><h1><span class="title-latin">Qwen4 and the memory cost of running AI locally</span></h1><p>Active parameters tell only part of the story when choosing a local model.</p>
 <div class="metadata"><a class="article-byline" href="/en/about/">TOOD Journal</a><time datetime="2026-12-06">12.06</time><span>Estimated reading time: 1 min</span></div></header>
-
-
-<img class="article-cover" src="/brand/tech-chip_hu_cc0c0201c511d0f5.jpg" width="1140" height="480" alt="" fetchpriority="high">
 <div class="prose"><p>On December 4, Qwen released Qwen4-35B-A3B. Its model card describes roughly 35 billion total parameters, about 3 billion active per token, and a native context window of around one million tokens. vLLM announced day-one support for several accelerator families. The most easily misunderstood part of the news is the A3B label.</p>
 <h2 id="compute-and-memory-are-separate-budgets">Compute and memory are separate budgets</h2>
 <p>In a mixture-of-experts model, each token selects a subset of the network. The next token may select different experts, so the runtime still needs access to the relevant weights. Memory also goes to context caches, temporary buffers, and any additional processing for images. Active parameters help explain per-token compute. They are a poor shortcut for the minimum memory needed to load the model.</p>

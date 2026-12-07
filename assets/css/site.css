@@ -291,7 +291,6 @@ span.result-mark { display: grid; place-items: center; text-align: center; font-
 .article-body .article-head h1 .title-latin { letter-spacing: .04em; }
 .article-head .metadata { justify-content: center; }
 .article-byline { font-weight: 700; }
-.article-cover { width: 100%; height: auto; aspect-ratio: 1140 / 480; object-fit: cover; border-radius: 9px; display: block; margin-bottom: 18px; }
 .article-body .prose { line-height: 2.5; letter-spacing: .035em; }
 .article-body .prose p { margin-block: 0 40px; }
 .article-body .prose blockquote { margin: 0 0 40px; font-size: 14px; color: #717b8b; text-align: center; }
