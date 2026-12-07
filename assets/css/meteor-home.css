@@ -361,3 +361,11 @@
 @media (max-width: 420px) { .meteor-home .friends-page .friendlink-copy strong { font-size: 13px; } .meteor-home .friends-rules-grid { grid-template-columns: 1fr; gap: 22px; } .meteor-home .friends-page .friendlink-card { padding: 12px; gap: 8px; } }
 
 @media (max-width: 360px) { .meteor-home .friends-page .friendlinks-grid { grid-template-columns: 1fr; } }
+
+.meteor-home .article-feature-cover { display: block; width: 100%; max-height: 420px; object-fit: cover; border-radius: 12px; margin: 0 0 28px; }
+.meteor-home .article-media { margin-bottom: 28px; }
+.meteor-home .article-media h2, .meteor-home .article-download h2 { font-size: 20px; margin: 0 0 12px; }
+.meteor-home .article-media video { display: block; width: 100%; max-height: 520px; border-radius: 12px; background: #101b2d; }
+.meteor-home .article-download { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 18px; padding: 24px; margin: 28px 0; background: var(--panel); border-radius: 12px; }
+.meteor-home .article-download p { margin: 0; color: var(--muted); }
+.meteor-home .article-download a { background: var(--accent); color: #fff; padding: 12px 20px; border-radius: 8px; }

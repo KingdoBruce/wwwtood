@@ -10,7 +10,7 @@
 <link rel="alternate" type="application/rss+xml" title="拾光集 - Tood.win" href="/index.xml">
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/openai-image-api-migration/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/openai-image-api-migration/">
 <link rel="stylesheet" href="/assets/css/site.css?v=20261206-title-spacing">
-<link rel="stylesheet" href="/assets/css/meteor-home.css?v=20261207-friends-compact">
+<link rel="stylesheet" href="/assets/css/meteor-home.css?v=20261207-article-modules">
 <script src="/assets/js/language.js" defer></script>
 <script src="/assets/js/news.js?v=20261206-scroll-arrows" defer></script>
 </head>
@@ -68,6 +68,8 @@
 <article class="article-body">
 <header class="page-head article-head"><h1>旧图像模型退役，生成工作流应该怎样迁移？</h1><p>模型更换会影响构图、品牌颜色、文字和透明边缘，适合建立小样回归集。</p>
 <div class="metadata"><a class="article-byline" href="/about/">拾光集 - Tood.win</a><time datetime="2026-12-06">12.06</time><span>预计阅读约 1 分钟</span></div></header>
+
+
 <div class="prose"><p>OpenAI 的官方 API 文档显示，GPT Image 1.5 等旧图像接口模型于 12 月 1 日退役，并列出了 GPT Image 2.6 Sunburst 和 Flare 作为 Image API 的替代选项。这条公告针对 API 型号。依赖固定模型名的脚本，应排查配置和实际调用路径。</p>
 <h2 id="更换模型之后审核重点也会变化">更换模型之后，审核重点也会变化</h2>
 <p>提示词不变，新模型仍可能换构图、漏文字或重新理解留白。对品牌素材来说，一张看起来更好看的图，如果改变了标志拼写或出现底色，仍不符合需求。我会把不可改变的约束和审美偏好分开记录，先查品牌词、版式尺寸、文字安全区和背景透明度，最后才看画面风格。</p>
@@ -79,8 +81,10 @@
 <li><a href="https://developers.openai.com/api/docs/models/gpt-image-1.5" target="_blank" rel="noopener">GPT Image 1.5 模型状态</a></li>
 </ul>
 </div>
+
 <nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/image-generation/">Image Generation</a><a href="/tags/openai/">OpenAI</a></nav>
 <aside class="article-about"><h2><a href="/about/">拾光集 - Tood.win</a></h2><p>记录 AI、网站开发与数字工具的探索和实践，分享实用教程、技术笔记与问题解决经验。</p></aside>
+
 <nav class="article-neighbors" aria-label="文章">
 <a href="/posts/agent-builder-retirement/"><small>← 上一篇</small><strong>Agent Builder 退役后，怎样让自己的 AI 流程更好迁移？</strong></a>
 <a href="/posts/deepl-aure-live-translation/"><small>下一篇 →</small><strong>DeepL Aure v2：实时译音快了一截，开会就能放心交给 AI 吗？</strong></a>
@@ -109,6 +113,7 @@
 <div class="post-meta"><time datetime="2026-12-06">12.06</time><span>预计阅读约 1 分钟</span></div></div>
 </article>
 </section>
+
 
 <section class="article-disclaimer" aria-labelledby="disclaimer-title">
 

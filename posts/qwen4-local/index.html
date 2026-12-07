@@ -10,7 +10,7 @@
 <link rel="alternate" type="application/rss+xml" title="拾光集 - Tood.win" href="/index.xml">
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/qwen4-local/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/qwen4-local/">
 <link rel="stylesheet" href="/assets/css/site.css?v=20261206-title-spacing">
-<link rel="stylesheet" href="/assets/css/meteor-home.css?v=20261207-friends-compact">
+<link rel="stylesheet" href="/assets/css/meteor-home.css?v=20261207-article-modules">
 <script src="/assets/js/language.js" defer></script>
 <script src="/assets/js/news.js?v=20261206-scroll-arrows" defer></script>
 </head>
@@ -68,6 +68,8 @@
 <article class="article-body">
 <header class="page-head article-head"><h1><span class="title-latin">Qwen4 </span>发布：激活参数少，为什么本地运行仍吃内存？</h1><p>从模型权重、上下文缓存和量化三个角度理解新一代开放权重模型。</p>
 <div class="metadata"><a class="article-byline" href="/about/">拾光集 - Tood.win</a><time datetime="2026-12-06">12.06</time><span>预计阅读约 1 分钟</span></div></header>
+
+
 <div class="prose"><p>12 月 4 日，Qwen 团队发布 Qwen4-35B-A3B。官方模型卡给出了约 350 亿总参数、每个 token 约 30 亿激活参数，以及约百万 token 的原生上下文。vLLM 同日公布了首批适配硬件。对本地用户来说，这份新闻最容易被误读的是型号末尾的 A3B。</p>
 <h2 id="激活开销和加载开销是两笔账">激活开销和加载开销是两笔账</h2>
 <p>混合专家模型会按输入挑选一部分专家参与计算，所以每个 token 不必跑遍整个网络。但下一枚 token 可能选到不同的专家，推理引擎仍需要能访问相应权重。显存预算还要考虑缓存、临时缓冲区，以及图像输入等额外开销。只看激活参数容易把计算量误当成最低显存。</p>
@@ -79,8 +81,10 @@
 <li><a href="https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b" target="_blank" rel="noopener">vLLM 发布说明</a></li>
 </ul>
 </div>
+
 <nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/qwen/">Qwen</a><a href="/tags/local-ai/">Local AI</a></nav>
 <aside class="article-about"><h2><a href="/about/">拾光集 - Tood.win</a></h2><p>记录 AI、网站开发与数字工具的探索和实践，分享实用教程、技术笔记与问题解决经验。</p></aside>
+
 <nav class="article-neighbors" aria-label="文章">
 <a href="/posts/minimax-m4-benchmarks/"><small>← 上一篇</small><strong>MiniMax M4 的大招，应该怎样用自己的任务验证？</strong></a>
 <a href="/posts/qwen-max-fable-comparison/"><small>下一篇 →</small><strong>Qwen4-Max 和 Claude Fable 5.2 怎样公平对比？</strong></a>
@@ -109,6 +113,7 @@
 <div class="post-meta"><time datetime="2026-12-06">12.06</time><span>预计阅读约 1 分钟</span></div></div>
 </article>
 </section>
+
 
 <section class="article-disclaimer" aria-labelledby="disclaimer-title">
 
