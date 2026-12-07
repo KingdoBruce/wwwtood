@@ -298,3 +298,11 @@
 .meteor-home .tood-banner-art { width: 130px; flex-shrink: 0; fill: none; stroke: #ffa3b5; stroke-width: 1.5; opacity: .7; transition: opacity .2s ease; }
 .meteor-home .tood-banner:hover .tood-banner-art { opacity: 1; }
 @media (max-width: 600px) { .meteor-home .tood-banner { padding: 18px; gap: 12px; } .meteor-home .tood-banner-copy { max-width: 100%; } .meteor-home .tood-banner strong { font-size: 17px; } .meteor-home .tood-banner-art { position: absolute; right: -26px; width: 120px; opacity: .12; } }
+
+.meteor-home .friendlinks-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 28px 0 40px; }
+.meteor-home .friendlink-card { display: block; padding: 22px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--ink); }
+.meteor-home .friendlink-card strong { font-size: 17px; }
+.meteor-home .friendlink-card strong span { color: var(--accent); }
+.meteor-home .friendlink-card p { margin: 10px 0 0; font-size: 14px; line-height: 1.7; color: var(--muted); overflow-wrap: anywhere; }
+.meteor-home .friendlink-card:hover { border-color: var(--accent); }
+@media (max-width: 700px) { .meteor-home .friendlinks-grid { grid-template-columns: 1fr; } }

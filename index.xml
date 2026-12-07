@@ -183,5 +183,12 @@
       <guid>https://www.tood.win/privacy/</guid>
       <description>&lt;p&gt;拾光集重视访客的隐私。本说明介绍访问本站时可能涉及的信息、用途，以及你可以采取的管理方式。&lt;/p&gt;&#xA;&lt;h2 id=&#34;访问与基础服务&#34;&gt;访问与基础服务&lt;/h2&gt;&#xA;&lt;p&gt;本站通过 Cloudflare 提供页面分发和访问服务。访问网站时，网络请求可能包含 IP 地址、浏览器信息、访问时间和请求地址等技术信息，服务提供方可能为页面交付、安全防护和故障排查处理这些信息。有关其处理方式，请参阅 &lt;a href=&#34;https://www.cloudflare.com/privacypolicy/&#34;&gt;Cloudflare 隐私政策&lt;/a&gt;。&lt;/p&gt;&#xA;&lt;p&gt;本站会通过 Cloudflare 提供的地区信息选择初始界面语言。你可以手动切换语言，手动选择优先于自动判断。&lt;/p&gt;&#xA;&lt;h2 id=&#34;浏览器中的偏好与搜索&#34;&gt;浏览器中的偏好与搜索&lt;/h2&gt;&#xA;&lt;p&gt;本站使用浏览器本地或会话存储保存语言、深浅色主题等偏好，减少重复设置。你可以在浏览器的网站数据设置中清除这些记录；清除后，相关偏好可能恢复为默认状态。&lt;/p&gt;&#xA;&lt;p&gt;站内搜索使用静态文章索引，在浏览器中匹配关键词。搜索词可能出现在搜索页面的网址中，因此也可能保留在浏览器历史或随页面请求交由基础服务处理。请勿在搜索框中输入密码、身份信息或其他敏感内容。&lt;/p&gt;&#xA;&lt;h2 id=&#34;google-adsense-广告&#34;&gt;Google AdSense 广告&lt;/h2&gt;&#xA;&lt;p&gt;本站广告仅使用 Google AdSense。广告启用并加载时，Google 及其广告合作伙伴可能使用 Cookie 或类似技术，根据访问情况提供、衡量和管理广告。个性化广告是否可用，取决于地区、用户设置和适用的同意要求。&lt;/p&gt;&#xA;&lt;p&gt;你可以通过 &lt;a href=&#34;https://myadcenter.google.com/&#34;&gt;Google 我的广告中心&lt;/a&gt;管理广告个性化设置，并查看 &lt;a href=&#34;https://policies.google.com/privacy&#34;&gt;Google 隐私政策&lt;/a&gt;和 &lt;a href=&#34;https://policies.google.com/technologies/partner-sites&#34;&gt;Google 如何使用合作网站的数据&lt;/a&gt;。更多内容见本站&lt;a href=&#34;https://www.tood.win/advertising/&#34;&gt;广告说明&lt;/a&gt;。&lt;/p&gt;&#xA;&lt;h2 id=&#34;邮件与外部链接&#34;&gt;邮件与外部链接&lt;/h2&gt;&#xA;&lt;p&gt;如果你通过邮件联系我们，我们会收到你主动提供的邮箱地址、邮件内容及附件，并为回复、纠错或处理相关事项使用这些信息。请只提供解决问题所需的资料。&lt;/p&gt;&#xA;&lt;p&gt;文章中的外部网站、云盘及资源链接由各自运营方管理。访问这些服务时，其隐私政策和使用条款适用，本站无法控制它们的信息处理方式。&lt;/p&gt;&#xA;&lt;h2 id=&#34;你的选择与联系&#34;&gt;你的选择与联系&lt;/h2&gt;&#xA;&lt;p&gt;你可以通过浏览器管理 Cookie、清除网站数据，以及调整 Google 广告设置。限制存储或第三方服务后，部分偏好记忆或广告功能可能受到影响。&lt;/p&gt;&#xA;&lt;p&gt;本说明会随网站功能和服务变化调整。隐私相关问题请联系 &lt;a href=&#34;mailto:admin@tood.com&#34;&gt;admin@tood.com&lt;/a&gt;，并说明涉及的页面与具体问题。&lt;/p&gt;</description>
     </item>
+    <item>
+      <title>友情链接</title>
+      <link>https://www.tood.win/friendlinks/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://www.tood.win/friendlinks/</guid>
+      <description>&lt;p&gt;这里收录与本站交流的网站。欢迎分享关注技术、工具与实践的独立博客。&lt;/p&gt;&#xA;&lt;p&gt;如希望交换友情链接，请发邮件至 &lt;a href=&#34;mailto:admin@tood.com&#34;&gt;admin@tood.com&lt;/a&gt;，附上网站名称、网址与简短介绍。&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>

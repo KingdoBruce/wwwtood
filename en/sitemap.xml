@@ -702,6 +702,18 @@
                 href="https://www.tood.win/en/advertising/"
                 />
   </url><url>
+    <loc>https://www.tood.win/en/friendlinks/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/friendlinks/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/friendlinks/"
+                />
+  </url><url>
     <loc>https://www.tood.win/en/privacy/</loc>
     <xhtml:link
                 rel="alternate"
