@@ -306,3 +306,10 @@
 .meteor-home .friendlink-card p { margin: 10px 0 0; font-size: 14px; line-height: 1.7; color: var(--muted); overflow-wrap: anywhere; }
 .meteor-home .friendlink-card:hover { border-color: var(--accent); }
 @media (max-width: 700px) { .meteor-home .friendlinks-grid { grid-template-columns: 1fr; } }
+
+.meteor-home .friendlink-site-info { padding: 24px; margin: 30px 0 40px; background: var(--panel); }
+.meteor-home .friendlink-site-info h2 { margin: 0 0 20px; font-size: 20px; }
+.meteor-home .friendlink-site-info dl { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 14px 20px; margin: 0; font-size: 14px; line-height: 1.7; }
+.meteor-home .friendlink-site-info dt { color: var(--muted); }
+.meteor-home .friendlink-site-info dd { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 600px) { .meteor-home .friendlink-site-info dl { grid-template-columns: 1fr; gap: 6px; } .meteor-home .friendlink-site-info dd { margin-bottom: 12px; } }
