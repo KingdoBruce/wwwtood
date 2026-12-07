@@ -288,3 +288,13 @@
 .meteor-home .page-scroll-controls button:hover { color: #fff; background: linear-gradient(120deg, #fe4f70, #ffa387); }
 .meteor-home .page-scroll-controls button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 @media (max-width: 600px) { .meteor-home .page-scroll-controls { right: max(12px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); } .meteor-home .page-scroll-controls button { width: 36px; height: 36px; } }
+
+.meteor-home .tood-banner { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 24px; min-height: 130px; overflow: hidden; background: radial-gradient(ellipse at 95% 15%, #fe4f7040, transparent 55%), linear-gradient(115deg, #172943, #243e60); color: #fff; border: 1px solid #ffffff14; }
+.meteor-home .tood-banner-copy { position: relative; z-index: 1; max-width: 78%; }
+.meteor-home .tood-banner-brand { display: block; margin-bottom: 8px; font-size: 14px; font-weight: 700; letter-spacing: 2px; color: #ffa3b5; }
+.meteor-home .tood-banner-brand > span { font-size: 11px; letter-spacing: 0; color: #ffd1b7; }
+.meteor-home .tood-banner strong { display: block; font-size: 20px; font-weight: 600; line-height: 1.5; letter-spacing: .5px; }
+.meteor-home .tood-banner p { margin: 8px 0 0; color: #bfccde; font-size: 12px; line-height: 1.7; }
+.meteor-home .tood-banner-art { width: 130px; flex-shrink: 0; fill: none; stroke: #ffa3b5; stroke-width: 1.5; opacity: .7; transition: opacity .2s ease; }
+.meteor-home .tood-banner:hover .tood-banner-art { opacity: 1; }
+@media (max-width: 600px) { .meteor-home .tood-banner { padding: 18px; gap: 12px; } .meteor-home .tood-banner-copy { max-width: 100%; } .meteor-home .tood-banner strong { font-size: 17px; } .meteor-home .tood-banner-art { position: absolute; right: -26px; width: 120px; opacity: .12; } }
