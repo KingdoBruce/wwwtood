@@ -25,7 +25,7 @@ async function showResults() {
     if (input.value.trim() !== query) return;
     const terms = query.toLowerCase().split(/\s+/);
     const matches = posts.filter(post => {
-      const text = [post.title, post.description, ...post.topics, ...(post.tags ?? [])].join(' ').toLowerCase();
+      const text = [post.title, post.description, ...post.topics, ...(post.tags ?? []), ...(post.keywords ?? [])].join(' ').toLowerCase();
       return terms.every(term => text.includes(term));
     });
     status.textContent = matches.length ? search.dataset.matches.replace('{count}', matches.length) : search.dataset.none;
