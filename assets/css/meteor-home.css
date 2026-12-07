@@ -79,10 +79,10 @@
 .meteor-home .news-topics .topic-list a { background: var(--panel); border: 0; border-radius: 10px; padding: 20px; gap: 20px; }
 .meteor-home .news-topics .topic-list strong { font-size: 17.6px; font-weight: 500; margin-bottom: 7px; }
 .meteor-home .news-topics .topic-list small { font-size: 12.8px; }
-.meteor-home .news-topics .topic-icon { width: 60px; height: 60px; flex-basis: 60px; border-radius: 0; color: transparent; background: url('meteor/诊断导入.svg') center / contain no-repeat; }
-.meteor-home .news-topics li:nth-child(2) .topic-icon { background-image: url('meteor/icon-3.svg'); }
-.meteor-home .news-topics li:nth-child(3) .topic-icon { background-image: url('meteor/icon-6.svg'); }
-.meteor-home .news-topics li:nth-child(4) .topic-icon { background-image: url('meteor/icon-5.svg'); }
+.meteor-home .news-topics .topic-icon { width: 60px; height: 60px; flex-basis: 60px; border-radius: 0; color: transparent; background: url('../../meteor/诊断导入.svg') center / contain no-repeat; }
+.meteor-home .news-topics li:nth-child(2) .topic-icon { background-image: url('../../meteor/icon-3.svg'); }
+.meteor-home .news-topics li:nth-child(3) .topic-icon { background-image: url('../../meteor/icon-6.svg'); }
+.meteor-home .news-topics li:nth-child(4) .topic-icon { background-image: url('../../meteor/icon-5.svg'); }
 .meteor-home .news-columns { grid-template-columns: minmax(0, 7fr) minmax(0, 3fr); gap: 36px; }
 .meteor-home .meteor-banner { display: block; margin-bottom: 30px; overflow: hidden; border-radius: 10px; }
 .meteor-home .meteor-banner img { display: block; width: 100%; height: auto; }
