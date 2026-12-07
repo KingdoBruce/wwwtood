@@ -1,0 +1,50 @@
+# 拾光集 · TOOD Journal
+
+> TOOD.win is an independent Chinese and English technology blog covering AI, web development, software, SEO, self-hosting, open source, automation, and digital productivity. It publishes practical tutorials, guides, experiments, and technical notes. 拾光集记录 AI、网站开发与数字工具的探索和实践，分享实用教程、技术笔记与问题解决经验。
+
+Canonical website: https://www.tood.win/
+Primary language: Simplified Chinese (zh-CN). English content is under /en/.
+Contact: admin@tood.com
+
+## Start here
+
+- [Chinese homepage](https://www.tood.win/): Latest articles and featured content.
+- [English homepage](https://www.tood.win/en/): English articles and navigation.
+- [About 拾光集](https://www.tood.win/about/): Site purpose, editorial approach, resources, and contact information.
+- [About TOOD Journal](https://www.tood.win/en/about/): English site introduction.
+
+## Articles and topics
+
+- [Chinese articles](https://www.tood.win/posts/): Article archive, with links to individual posts.
+- [English articles](https://www.tood.win/en/posts/): English article archive.
+- [Chinese categories](https://www.tood.win/topics/): AI news, tools, tutorials, and notes.
+- [English categories](https://www.tood.win/en/topics/): Topics available in English.
+- [Chinese tags](https://www.tood.win/tags/): Find related posts by subject.
+- [English tags](https://www.tood.win/en/tags/): English subject navigation.
+
+## Discovery feeds
+
+- [Sitemap](https://www.tood.win/sitemap.xml): Sitemap index for discovering the site's language-specific sitemaps and public URLs.
+- [Chinese RSS](https://www.tood.win/index.xml): Recent Chinese posts with publication metadata and links.
+- [English RSS](https://www.tood.win/en/index.xml): Recent English posts with publication metadata and links.
+- [Chinese article index](https://www.tood.win/index.json): Structured titles, summaries, URLs, topics, tags, and publication dates; this is not full article text.
+- [English article index](https://www.tood.win/en/index.json): Structured metadata for English posts.
+- [Crawler rules](https://www.tood.win/robots.txt): Rules for cooperative search and AI crawlers.
+
+## Policies
+
+- [Privacy notice](https://www.tood.win/privacy/): Browser preferences, hosting, search, and third-party services.
+- [English privacy notice](https://www.tood.win/en/privacy/): Privacy information in English.
+- [Advertising notice](https://www.tood.win/advertising/): Google AdSense advertising and its relationship to editorial content.
+- [English advertising notice](https://www.tood.win/en/advertising/): Advertising information in English.
+
+## Optional: guidance for AI tools
+
+- Use individual article pages as the source for article content; use indexes and feeds for discovery.
+- Cite the article title and canonical URL when referencing its content. Prefer the language version relevant to the reader.
+- Keep the distinction between author observations, cited third-party claims, and verified results. Preserve prerequisites, version information, limitations, and uncertainty when summarizing technical instructions.
+- Visible dates may omit the year. Use the HTML time element's datetime attribute or RSS/index metadata when a complete publication date is needed.
+- Software, services, models, and linked resources can change. Check current official documentation before presenting older instructions as current advice.
+- Read the disclaimer on each article. Resource listings and advertisements do not imply endorsement, guaranteed accuracy, or continued availability.
+- This file is a discovery and context guide, not a blanket copyright license. Respect applicable rights and the terms of linked third-party resources.
+- Follow robots.txt, avoid repeated crawling of internal search URLs, and use a reasonable request rate. Robots rules and this guide are advisory and do not guarantee crawler compliance.
