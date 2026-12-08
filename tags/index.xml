@@ -6,29 +6,8 @@
     <description>Recent content in 标签 on 拾光集 - Tood.win</description>
     <generator>Hugo</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:43:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:10:00 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/tags/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>AI Agents</title>
-      <link>https://www.tood.win/tags/ai-agents/</link>
-      <pubDate>Tue, 08 Dec 2026 01:43:00 +0000</pubDate>
-      <guid>https://www.tood.win/tags/ai-agents/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Audio</title>
-      <link>https://www.tood.win/tags/audio/</link>
-      <pubDate>Tue, 08 Dec 2026 01:43:00 +0000</pubDate>
-      <guid>https://www.tood.win/tags/audio/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Coding</title>
-      <link>https://www.tood.win/tags/coding/</link>
-      <pubDate>Tue, 08 Dec 2026 01:43:00 +0000</pubDate>
-      <guid>https://www.tood.win/tags/coding/</guid>
-      <description></description>
-    </item>
     <item>
       <title>Local AI</title>
       <link>https://www.tood.win/tags/local-ai/</link>
@@ -65,6 +44,13 @@
       <description></description>
     </item>
     <item>
+      <title>AI Agents</title>
+      <link>https://www.tood.win/tags/ai-agents/</link>
+      <pubDate>Sun, 06 Dec 2026 12:08:00 +0800</pubDate>
+      <guid>https://www.tood.win/tags/ai-agents/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Muse.ai</title>
       <link>https://www.tood.win/tags/muse.ai/</link>
       <pubDate>Sun, 06 Dec 2026 12:08:00 +0800</pubDate>
@@ -83,6 +69,20 @@
       <link>https://www.tood.win/tags/gpu/</link>
       <pubDate>Sun, 06 Dec 2026 12:06:00 +0800</pubDate>
       <guid>https://www.tood.win/tags/gpu/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Coding</title>
+      <link>https://www.tood.win/tags/coding/</link>
+      <pubDate>Sun, 06 Dec 2026 12:05:00 +0800</pubDate>
+      <guid>https://www.tood.win/tags/coding/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Audio</title>
+      <link>https://www.tood.win/tags/audio/</link>
+      <pubDate>Sun, 06 Dec 2026 12:04:00 +0800</pubDate>
+      <guid>https://www.tood.win/tags/audio/</guid>
       <description></description>
     </item>
     <item>
