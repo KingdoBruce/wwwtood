@@ -10,10 +10,19 @@
 .resource-actions p { flex: 1 1 135px; min-width: 0; margin: 0; font-size: 14px; overflow-wrap: anywhere; }
 .resource-actions code { display: inline-block; padding: 2px 6px; border-radius: 6px; background: var(--panel); }
 .resource-links { display: flex; flex-wrap: wrap; gap: 8px; }
-.resource-links-multiple { display: grid; flex: 1 1 100%; grid-template-columns: minmax(0, 1fr); }
+.resource-card-multiple .resource-cover { align-self: start; }
+.resource-card-multiple .resource-actions { container-type: inline-size; }
+.resource-links-multiple { display: grid; flex: 1 1 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .resource-link-label { overflow-wrap: anywhere; }
 .resource-actions a { display: inline-flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; padding: 8px 14px; border-radius: 10px; background: linear-gradient(120deg, #fe4f70, #ffa387); color: #202333; font-weight: 700; }
 .resource-actions a:is(:hover, :focus-visible) { text-decoration: underline; }
+.resource-actions .resource-links-multiple a { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; min-width: 0; gap: 8px; padding: 7px 10px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); font-size: 14px; font-weight: 600; }
+.resource-actions .resource-links-multiple a:is(:hover, :focus-visible) { border-color: var(--accent); background: var(--mint); }
+.resource-link-number { padding: 3px 6px; border-radius: 6px; background: var(--mint); font-variant-numeric: tabular-nums; }
+.resource-links-multiple .resource-link-arrow { color: var(--accent); }
+@container (max-width: 380px) {
+  .resource-links-multiple { grid-template-columns: minmax(0, 1fr); }
+}
 @media (max-width: 640px) {
   .resource-card { grid-template-columns: minmax(0, 1fr); }
   .resource-cover img { aspect-ratio: 16 / 9; }
