@@ -9,6 +9,7 @@
 .resource-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 10px; border-radius: 14px; background: var(--surface); }
 .resource-actions p { flex: 1 1 135px; min-width: 0; margin: 0; font-size: 14px; overflow-wrap: anywhere; }
 .resource-actions code { display: inline-block; padding: 2px 6px; border-radius: 6px; background: var(--panel); }
+.resource-links { display: flex; flex-wrap: wrap; gap: 8px; }
 .resource-actions a { display: inline-flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; padding: 8px 14px; border-radius: 10px; background: linear-gradient(120deg, #fe4f70, #ffa387); color: #202333; font-weight: 700; }
 .resource-actions a:is(:hover, :focus-visible) { text-decoration: underline; }
 @media (max-width: 640px) {
