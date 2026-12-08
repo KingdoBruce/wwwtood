@@ -19,6 +19,17 @@
 .meteor-home .masthead nav { border: 0; margin: 0; justify-content: flex-end; gap: 20px; }
 .meteor-home .masthead nav a { font-size: 13px; font-weight: 400; background: none; border: 0; padding: 8px 0; transition: color .2s ease; }
 .meteor-home .masthead nav a[aria-current] { color: #fff; background: linear-gradient(120deg, #fe4f70, #ffa387); border-radius: 999px; padding: 8px 16px; }
+.meteor-home .masthead nav a:not([aria-current]) { position: relative; }
+.meteor-home .masthead nav a:not([aria-current])::after {
+  content: ""; position: absolute; inset: auto 0 3px; height: 2px;
+  border-radius: 2px; background: linear-gradient(120deg, #fe4f70, #ffa387);
+  pointer-events: none; transform: scaleX(0);
+  transition: transform .25s cubic-bezier(.2,.7,.3,1);
+}
+.meteor-home .masthead nav a:not([aria-current]):is(:hover, :focus-visible)::after { transform: scaleX(1); }
+@media (prefers-reduced-motion: reduce) {
+  .meteor-home .masthead nav a:not([aria-current])::after { transition: none; }
+}
 .meteor-home .masthead-actions { gap: 10px; }
 .meteor-home .masthead-actions button { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; border: 0; background: transparent; color: var(--ink); cursor: pointer; }
 .meteor-home .masthead-actions button svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
