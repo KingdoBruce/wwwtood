@@ -1,6 +1,5 @@
 .meteor-home .site-ad { width: 100%; min-width: 0; margin-block: 24px; }
 .meteor-home .site-ad-sidebar { margin-block: 12px; }
-.meteor-home .site-ad-label { display: block; margin-bottom: 4px; color: var(--muted); font-size: 12px; text-align: center; }
 .meteor-home .site-ad img { display: block; max-width: 100%; height: auto; margin-inline: auto; }
 .meteor-home .site-ad-text { display: block; white-space: pre-wrap; overflow-wrap: anywhere; padding: 12px; background: var(--panel); }
 .meteor-home .site-ad-frame { display: block; width: 100%; height: 250px; border: 0; }
