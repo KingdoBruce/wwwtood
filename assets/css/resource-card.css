@@ -19,7 +19,7 @@
 .resource-actions .resource-links-multiple a:is(:hover, :focus-visible) { border-color: var(--accent); background: var(--mint); }
 .resource-link-number { padding: 3px 6px; border-radius: 6px; background: var(--mint); font-variant-numeric: tabular-nums; }
 .resource-links-multiple .resource-link-arrow { color: var(--accent); }
-@container (max-width: 540px) {
+@media (max-width: 980px) {
   .resource-links-multiple { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @container (max-width: 380px) {
