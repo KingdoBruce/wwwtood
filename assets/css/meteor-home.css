@@ -148,13 +148,13 @@
 .meteor-home .news-sidebar .topic-icon { color: #fff; background: var(--coral); }
 .meteor-home .news-sidebar .sidebar-categories { background: var(--paper); padding: 0 10px; }
 .meteor-home .sidebar-categories h2 { font-size: 16px; font-weight: 400; letter-spacing: 0; margin-bottom: 15px; }
-.meteor-home .news-sidebar .sidebar-categories .topic-list { display: flex; flex-wrap: wrap; gap: 15px 16px; }
-.meteor-home .sidebar-categories .topic-list li { max-width: 100%; }
-.meteor-home .news-sidebar .sidebar-categories .topic-list a { display: inline-flex; gap: 5px; padding: 7px 16px; border-radius: 999px; background: var(--panel); color: #4e607a; }
-.meteor-home .sidebar-categories .topic-list strong { font-size: 13px; line-height: 1.5; font-weight: 400; }
+.meteor-home .news-sidebar .sidebar-categories .topic-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.meteor-home .news-sidebar .sidebar-categories .topic-list a { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); }
+.meteor-home .sidebar-categories .topic-list strong { min-width: 0; overflow-wrap: anywhere; font-size: 13px; line-height: 1.5; font-weight: 500; }
 .meteor-home .sidebar-categories .topic-list small { display: none; }
-.meteor-home .news-sidebar .sidebar-categories .topic-icon { width: 12px; height: 12px; flex-basis: 12px; border-radius: 0; font-size: 0; color: transparent; background: radial-gradient(circle at 3px 3px, #8f9bad 2.8px, transparent 3px), radial-gradient(circle at 9px 3px, #8f9bad 2.8px, transparent 3px), radial-gradient(circle at 3px 9px, #8f9bad 2.8px, transparent 3px), radial-gradient(circle at 9px 9px, #8f9bad 2.8px, transparent 3px); }
-.meteor-home .news-sidebar .sidebar-categories .topic-list a:hover { color: var(--accent); background: var(--mint); }
+.meteor-home .news-sidebar .sidebar-categories .topic-icon { width: 8px; height: 8px; flex: 0 0 8px; border-radius: 50%; font-size: 0; color: transparent; background: var(--coral); }
+.meteor-home .sidebar-categories .topic-list a::after { content: ""; width: 5px; height: 5px; flex: 0 0 5px; margin-left: auto; border-top: 1px solid currentColor; border-right: 1px solid currentColor; transform: rotate(45deg); }
+.meteor-home .news-sidebar .sidebar-categories .topic-list a:is(:hover, :focus-visible) { border-color: var(--accent); background: var(--mint); }
 :root[data-theme="dark"] .meteor-home .news-sidebar .sidebar-categories .topic-list a { color: var(--ink); }
 .meteor-home .news-sidebar .sidebar-tags { background: var(--paper); padding: 0 10px; }
 .meteor-home .sidebar-tags h2 { font-size: 16px; font-weight: 400; letter-spacing: 0; margin-bottom: 15px; }
