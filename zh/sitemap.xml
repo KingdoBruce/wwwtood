@@ -2,6 +2,45 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://www.tood.win/posts/ce-shi/</loc>
+    <lastmod>2026-12-08T13:33:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/ce-shi/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/ce-shi/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/</loc>
+    <lastmod>2026-12-08T13:33:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/posts/</loc>
+    <lastmod>2026-12-08T13:33:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/"
+                />
+  </url><url>
     <loc>https://www.tood.win/posts/234234/</loc>
     <lastmod>2026-12-08T01:43:00+00:00</lastmod>
   </url><url>
@@ -55,32 +94,6 @@
                 rel="alternate"
                 hreflang="zh-CN"
                 href="https://www.tood.win/tags/"
-                />
-  </url><url>
-    <loc>https://www.tood.win/</loc>
-    <lastmod>2026-12-08T01:43:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/"
-                />
-  </url><url>
-    <loc>https://www.tood.win/posts/</loc>
-    <lastmod>2026-12-08T01:43:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/posts/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/posts/"
                 />
   </url><url>
     <loc>https://www.tood.win/topics/ai/</loc>
