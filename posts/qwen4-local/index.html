@@ -11,7 +11,7 @@
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/qwen4-local/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/qwen4-local/">
 <link rel="stylesheet" href="/assets/css/site.css?v=20261206-title-spacing">
 <link rel="stylesheet" href="/assets/css/meteor-home.css?v=20261208-category-cards">
-<script src="/assets/js/language.js" defer></script>
+<link rel="stylesheet" href="/assets/css/ads.css?v=custom-creatives"><script src="/assets/js/language.js" defer></script>
 <script src="/assets/js/news.js?v=20261206-scroll-arrows" defer></script>
 </head>
 <body class="meteor-home">
@@ -73,7 +73,15 @@
 <div class="prose"><p>12 月 4 日，Qwen 团队发布 Qwen4-35B-A3B。官方模型卡给出了约 350 亿总参数、每个 token 约 30 亿激活参数，以及约百万 token 的原生上下文。vLLM 同日公布了首批适配硬件。对本地用户来说，这份新闻最容易被误读的是型号末尾的 A3B。</p>
 <h2 id="激活开销和加载开销是两笔账">激活开销和加载开销是两笔账</h2>
 <p>混合专家模型会按输入挑选一部分专家参与计算，所以每个 token 不必跑遍整个网络。但下一枚 token 可能选到不同的专家，推理引擎仍需要能访问相应权重。显存预算还要考虑缓存、临时缓冲区，以及图像输入等额外开销。只看激活参数容易把计算量误当成最低显存。</p>
-<h2 id="怎么判断它适不适合自己的机器">怎么判断它适不适合自己的机器</h2>
+<aside class="site-ad site-ad-article" aria-label="广告">
+    <span class="site-ad-label" aria-hidden="true">广告</span>
+    
+      
+      <span class="site-ad-text">2222222222222</span>
+      
+    
+  </aside>
+  <h2 id="怎么判断它适不适合自己的机器">怎么判断它适不适合自己的机器</h2>
 <p>我会先用短上下文跑三种真实任务，例如文档问答、图片识别、结构化输出，记录首字延迟、生成速度和实际内存峰值。再把最长一份工作文档放进去，看看长输入有没有拖慢到无法使用。量化版本之间也要用相同题目比较，重点看短小但难验的字段，例如表格里的单位或脚注。百万上下文适合当能力上限，日常配置应该由手头的材料决定。</p>
 <h2 id="来源">来源</h2>
 <ul>
@@ -164,7 +172,15 @@
 
 </ul>
 </section>
-
+<aside class="site-ad site-ad-sidebar" aria-label="广告">
+    <span class="site-ad-label" aria-hidden="true">广告</span>
+    
+      
+      <span class="site-ad-text">333333333333333333333</span>
+      
+    
+  </aside>
+  
 
 
 

@@ -11,7 +11,7 @@
 <link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/qwen4-local/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/qwen4-local/">
 <link rel="stylesheet" href="/assets/css/site.css?v=20261206-title-spacing">
 <link rel="stylesheet" href="/assets/css/meteor-home.css?v=20261208-category-cards">
-<script src="/assets/js/language.js" defer></script>
+<link rel="stylesheet" href="/assets/css/ads.css?v=custom-creatives"><script src="/assets/js/language.js" defer></script>
 <script src="/assets/js/news.js?v=20261206-scroll-arrows" defer></script>
 </head>
 <body class="meteor-home">
@@ -73,7 +73,15 @@
 <div class="prose"><p>On December 4, Qwen released Qwen4-35B-A3B. Its model card describes roughly 35 billion total parameters, about 3 billion active per token, and a native context window of around one million tokens. vLLM announced day-one support for several accelerator families. The most easily misunderstood part of the news is the A3B label.</p>
 <h2 id="compute-and-memory-are-separate-budgets">Compute and memory are separate budgets</h2>
 <p>In a mixture-of-experts model, each token selects a subset of the network. The next token may select different experts, so the runtime still needs access to the relevant weights. Memory also goes to context caches, temporary buffers, and any additional processing for images. Active parameters help explain per-token compute. They are a poor shortcut for the minimum memory needed to load the model.</p>
-<h2 id="try-your-workload-before-changing-hardware">Try your workload before changing hardware</h2>
+<aside class="site-ad site-ad-article" aria-label="Advertisement">
+    <span class="site-ad-label" aria-hidden="true">Advertisement</span>
+    
+      
+      <span class="site-ad-text">2222222222222</span>
+      
+    
+  </aside>
+  <h2 id="try-your-workload-before-changing-hardware">Try your workload before changing hardware</h2>
 <p>I would start with short examples from three real tasks: document questions, image interpretation, and structured extraction. Measure time to first token, generation speed, and peak memory, then repeat with your longest routine document. Compare quantizations with identical prompts and verify details such as units and footnotes. A million-token limit describes what the model can accept; your documents should determine what you routinely allocate.</p>
 <h2 id="sources">Sources</h2>
 <ul>
@@ -164,7 +172,15 @@
 
 </ul>
 </section>
-
+<aside class="site-ad site-ad-sidebar" aria-label="Advertisement">
+    <span class="site-ad-label" aria-hidden="true">Advertisement</span>
+    
+      
+      <span class="site-ad-text">333333333333333333333</span>
+      
+    
+  </aside>
+  
 
 
 
