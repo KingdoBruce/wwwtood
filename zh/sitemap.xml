@@ -2,6 +2,100 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://www.tood.win/tags/github/</loc>
+    <lastmod>2026-12-27T19:34:34+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/tags/github/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/tags/github/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/posts/github-trending-2026-12-27/</loc>
+    <lastmod>2026-12-27T19:34:34+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/github-trending-2026-12-27/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/github-trending-2026-12-27/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/tags/</loc>
+    <lastmod>2026-12-27T19:34:34+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/tags/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/topics/%E5%B7%A5%E5%85%B7/</loc>
+    <lastmod>2026-12-27T19:34:34+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/topics/tools/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/topics/%E5%B7%A5%E5%85%B7/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/tags/%E5%BC%80%E6%BA%90%E5%B7%A5%E5%85%B7/</loc>
+    <lastmod>2026-12-27T19:34:34+08:00</lastmod>
+  </url><url>
+    <loc>https://www.tood.win/</loc>
+    <lastmod>2026-12-27T19:34:34+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/topics/</loc>
+    <lastmod>2026-12-27T19:34:34+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/topics/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/topics/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/posts/</loc>
+    <lastmod>2026-12-27T19:34:34+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/"
+                />
+  </url><url>
     <loc>https://www.tood.win/topics/ai/</loc>
     <lastmod>2026-12-06T12:10:00+08:00</lastmod>
     <xhtml:link
@@ -67,58 +161,6 @@
                 href="https://www.tood.win/posts/qwen4-vision-local-notes/"
                 />
   </url><url>
-    <loc>https://www.tood.win/tags/</loc>
-    <lastmod>2026-12-06T12:10:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/tags/"
-                />
-  </url><url>
-    <loc>https://www.tood.win/</loc>
-    <lastmod>2026-12-06T12:10:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/"
-                />
-  </url><url>
-    <loc>https://www.tood.win/topics/</loc>
-    <lastmod>2026-12-06T12:10:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/topics/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/topics/"
-                />
-  </url><url>
-    <loc>https://www.tood.win/posts/</loc>
-    <lastmod>2026-12-06T12:10:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/posts/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/posts/"
-                />
-  </url><url>
     <loc>https://www.tood.win/tags/minimax/</loc>
     <lastmod>2026-12-06T12:09:00+08:00</lastmod>
     <xhtml:link
@@ -156,19 +198,6 @@
                 rel="alternate"
                 hreflang="zh-CN"
                 href="https://www.tood.win/posts/h3-vulkan-memory/"
-                />
-  </url><url>
-    <loc>https://www.tood.win/topics/%E5%B7%A5%E5%85%B7/</loc>
-    <lastmod>2026-12-06T12:09:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/topics/tools/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/topics/%E5%B7%A5%E5%85%B7/"
                 />
   </url><url>
     <loc>https://www.tood.win/tags/ai-agents/</loc>
@@ -738,18 +767,4 @@
                 href="https://www.tood.win/friendlinks/"
                 />
   </url>
-<url>
-    <loc>https://www.tood.win/posts/github-trending-2026-12-27/</loc>
-    <lastmod>2026-12-27T19:34:34+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/posts/github-trending-2026-12-27/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/posts/github-trending-2026-12-27/"
-                />
-  </url>
-  </urlset>
+</urlset>
