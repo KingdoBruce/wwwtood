@@ -6,8 +6,15 @@
     <description>Recent content in AI Agents on 拾光集 - Tood.win</description>
     <generator>Hugo</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:08:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:02:30 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/tags/ai-agents/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>用 Gemini DemoLab 做周报，先看懂多出来的 20 条咨询</title>
+      <link>https://www.tood.win/posts/demolab-research-visuals/</link>
+      <pubDate>Sun, 27 Dec 2026 20:02:30 +0800</pubDate>
+      <guid>https://www.tood.win/posts/demolab-research-visuals/</guid>
+      <description>&lt;p&gt;一周收到 120 条咨询，上周是 100 条。做周报的人很容易在页面顶端放一个醒目的“增长 20%”，配一条向上的绿箭头。可值班主管看到这里，最想问的还是那句：明天应该给哪个渠道多排一个人？&lt;/p&gt;&#xA;&lt;p&gt;Google 的 Gemini DemoLab 收录了团队制作演示时用到的一组技能。做周报可以借用其中三种思路：用 deep-research 核对材料，用 research-visuals 选择表达方式，再让 gemini-frontend-design 安排阅读顺序。下面用一组虚构的客服数据做设计练习，所有数字都能手算复核，方便你拿去检验自己的生成结果。&lt;/p&gt;&#xA;&lt;h2 id=&#34;先给数字写一份简短的使用说明&#34;&gt;先给数字写一份简短的使用说明&lt;/h2&gt;&#xA;&lt;p&gt;假设两个统计周期都是周一到周日，时间以同一时区为准。一条记录指一个新建工单，后续回复不重复计算。客户先发邮件、再转在线聊天，仍按首次建单的渠道归类。这样的说明只占几行，却决定了三个渠道能不能直接相加。&lt;/p&gt;&#xA;&lt;p&gt;如果手边只有两张导出的表，逐列对照就够了。资料分散在工单系统说明、业务周报和口径变更记录里时，再考虑引入研究工具。可以要求它给每个结论附上文件名、日期和原文位置。如果两份说明对“转接”有不同定义，先把冲突列出来，暂缓计算环比。&lt;/p&gt;&#xA;&lt;h2 id=&#34;把总量增量和占比分开&#34;&gt;把总量、增量和占比分开&lt;/h2&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://www.tood.win/uploads/demolab-research-visuals.webp&#34; alt=&#34;示例周报：邮件与电话咨询量不变，在线聊天从 30 条增加到 50 条&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;邮件两周都是 60 条，电话都是 10 条，在线聊天从 30 条变成 50 条。把三行的差值加起来，正好得到总量增加的 20 条。周报的主标题现在可以写成“本周多出 20 条咨询，增量全部来自在线聊天”。读者只看这一行，就知道应该去哪里继续查。&lt;/p&gt;&#xA;&lt;p&gt;再看两个经常被混在一起的指标。聊天量增长了 20 ÷ 30，约为 66.7%。聊天占全部咨询的比例则从 30% 升到约 41.7%，增加约 11.7 个百分点。前一个数字适合回答工作量变化，后一个回答渠道结构变化。把两者都标成“增长率”，读者就得自己猜分母。&lt;/p&gt;&#xA;&lt;h2 id=&#34;给生成工具一条可以验收的任务&#34;&gt;给生成工具一条可以验收的任务&lt;/h2&gt;&#xA;&lt;p&gt;可以直接试这段要求：&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;用给定的六个原始数值制作一页中文周报。首屏说明哪个渠道贡献了增量。保留可选中、可复制的原始表格，合计由明细计算。每个百分比写明分母。手机端先展示结论和渠道差值，随后展示原始数据。没有提供的原因一律标记为待核实。&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;三行数据用表格已经足够。如果要画图，建议用同一起点的成对横条，并在条尾直接标出数量。邮件和电话两组应当等长，聊天一组应明显拉开。把图缩到手机宽度，确认读者不依赖颜色也能区分两周。需要核对数字的地方保留网页原生表格，避免把关键数据锁进一张图片。&lt;/p&gt;&#xA;&lt;h2 id=&#34;改一个数字检查整页是否还可信&#34;&gt;改一个数字，检查整页是否还可信&lt;/h2&gt;&#xA;&lt;p&gt;把第二周聊天量从 50 改成 25，其他数字不动。总量应该变成 95，整体下降 5%，聊天占比约为 26.3%。如果图表变了，标题还在说“增长”，就说明那句结论被写死了。再把第一周聊天量改成零，观察页面能否明确写出“上周为零，无法计算相对增幅”。&lt;/p&gt;&#xA;&lt;p&gt;最后回到排班问题。聊天量上升值得调查，但仅凭周总量还无法判断要多排几个人。下一份最有用的材料是分时段的到达量、平均处理时间和等待时长。把这三项列在周报末尾，下一次会议就有了明确的核查方向。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/google-gemini/demolab&#34;&gt;Gemini DemoLab · GitHub&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/trending&#34;&gt;GitHub Trending&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>试用 Muse.ai，从一件不必联网账号的任务开始</title>
       <link>https://www.tood.win/posts/muse-agent-first-task/</link>

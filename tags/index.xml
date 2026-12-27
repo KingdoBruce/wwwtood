@@ -6,20 +6,34 @@
     <description>Recent content in 标签 on 拾光集 - Tood.win</description>
     <generator>Hugo</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:34:34 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:03:00 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>GitHub</title>
       <link>https://www.tood.win/tags/github/</link>
-      <pubDate>Sun, 27 Dec 2026 19:34:34 +0800</pubDate>
+      <pubDate>Sun, 27 Dec 2026 20:03:00 +0800</pubDate>
       <guid>https://www.tood.win/tags/github/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>OCR</title>
+      <link>https://www.tood.win/tags/ocr/</link>
+      <pubDate>Sun, 27 Dec 2026 20:03:00 +0800</pubDate>
+      <guid>https://www.tood.win/tags/ocr/</guid>
       <description></description>
     </item>
     <item>
       <title>开源工具</title>
       <link>https://www.tood.win/tags/%E5%BC%80%E6%BA%90%E5%B7%A5%E5%85%B7/</link>
-      <pubDate>Sun, 27 Dec 2026 19:34:34 +0800</pubDate>
+      <pubDate>Sun, 27 Dec 2026 20:03:00 +0800</pubDate>
       <guid>https://www.tood.win/tags/%E5%BC%80%E6%BA%90%E5%B7%A5%E5%85%B7/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>AI Agents</title>
+      <link>https://www.tood.win/tags/ai-agents/</link>
+      <pubDate>Sun, 27 Dec 2026 20:02:30 +0800</pubDate>
+      <guid>https://www.tood.win/tags/ai-agents/</guid>
       <description></description>
     </item>
     <item>
@@ -55,13 +69,6 @@
       <link>https://www.tood.win/tags/video-generation/</link>
       <pubDate>Sun, 06 Dec 2026 12:09:00 +0800</pubDate>
       <guid>https://www.tood.win/tags/video-generation/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>AI Agents</title>
-      <link>https://www.tood.win/tags/ai-agents/</link>
-      <pubDate>Sun, 06 Dec 2026 12:08:00 +0800</pubDate>
-      <guid>https://www.tood.win/tags/ai-agents/</guid>
       <description></description>
     </item>
     <item>
