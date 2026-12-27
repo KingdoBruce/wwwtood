@@ -9,6 +9,13 @@
     <lastBuildDate>Sun, 06 Dec 2026 12:10:00 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>GitHub 热门精选：双语简报、排程优化与语音转录</title>
+      <link>https://www.tood.win/posts/github-trending-2026-12-27/</link>
+      <pubDate>Sun, 27 Dec 2026 19:34:34 +0800</pubDate>
+      <guid>https://www.tood.win/posts/github-trending-2026-12-27/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://www.tood.win/brand/tech-chip_hu_300e25e00beecba2.jpg&#34; alt=&#34;芯片与计算硬件示意图&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;这次从 GitHub Trending 日榜挑出三个用途各异的项目。榜单会变化，下面按实际应用场景介绍。&lt;/p&gt;&#xA;&lt;h2 id=&#34;horizon把订阅信息做成双语简报&#34;&gt;Horizon：把订阅信息做成双语简报&lt;/h2&gt;&#xA;&lt;p&gt;Horizon 面向想自己整理新闻来源的人，可以用 AI 生成中英文简报。适合把每天重复浏览的信息源集中阅读。试用时，可以先从少量熟悉的来源开始，对照简报与原文，检查重要信息是否遗漏。&lt;a href=&#34;https://github.com/Thysrael/Horizon&#34;&gt;项目仓库&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;or-tools按约束安排班次和路线&#34;&gt;OR-Tools：按约束安排班次和路线&lt;/h2&gt;&#xA;&lt;p&gt;Google 的 OR-Tools 提供运筹优化工具，可用于排班、车辆路线和其他约束求解场景。以排班为例，可以先写明每个班次需要多少人、哪些人可以上班，再让求解器寻找满足条件的安排。&lt;a href=&#34;https://github.com/google/or-tools&#34;&gt;项目仓库&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;whisper把录音转成可校对的文字&#34;&gt;Whisper：把录音转成可校对的文字&lt;/h2&gt;&#xA;&lt;p&gt;Whisper 是 OpenAI 的多语言语音识别工具，适合给访谈、课程或视频做转录初稿。处理中文录音时，可以先用一小段样本检查术语、人名和多人交谈时的识别效果。&lt;a href=&#34;https://github.com/openai/whisper&#34;&gt;项目仓库&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/trending&#34;&gt;GitHub Trending 日榜&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  <item>
       <title>Qwen4 在家读图，先拿三份材料试试</title>
       <link>https://www.tood.win/posts/qwen4-vision-local-notes/</link>
       <pubDate>Sun, 06 Dec 2026 12:10:00 +0800</pubDate>

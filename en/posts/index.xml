@@ -9,6 +9,13 @@
     <lastBuildDate>Sun, 06 Dec 2026 12:10:00 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/en/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>GitHub Trending: Briefings, optimization, and transcription</title>
+      <link>https://www.tood.win/en/posts/github-trending-2026-12-27/</link>
+      <pubDate>Sun, 27 Dec 2026 19:34:34 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/github-trending-2026-12-27/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://www.tood.win/brand/tech-chip_hu_300e25e00beecba2.jpg&#34; alt=&#34;Illustration of computing hardware&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;These three projects appeared on GitHub&amp;rsquo;s daily Trending list. The list changes over time. Each project below serves a different practical use.&lt;/p&gt;&#xA;&lt;h2 id=&#34;horizon-turn-your-sources-into-bilingual-briefings&#34;&gt;Horizon: Turn your sources into bilingual briefings&lt;/h2&gt;&#xA;&lt;p&gt;Horizon uses AI to prepare daily briefings in English and Chinese. It can help readers consolidate sources they regularly check. Start with a few familiar sources and compare the summary against the originals for omissions. &lt;a href=&#34;https://github.com/Thysrael/Horizon&#34;&gt;Repository&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;or-tools-schedule-people-and-routes-under-constraints&#34;&gt;OR-Tools: Schedule people and routes under constraints&lt;/h2&gt;&#xA;&lt;p&gt;Google&amp;rsquo;s OR-Tools provides optimization tools for problems such as scheduling and vehicle routing. For a staffing example, specify required coverage and employee availability, then ask the solver to find a schedule that satisfies those constraints. &lt;a href=&#34;https://github.com/google/or-tools&#34;&gt;Repository&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  <item>
       <title>Three files to try with Qwen4 at home</title>
       <link>https://www.tood.win/en/posts/qwen4-vision-local-notes/</link>
       <pubDate>Sun, 06 Dec 2026 12:10:00 +0800</pubDate>
