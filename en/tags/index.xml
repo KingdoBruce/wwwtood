@@ -6,13 +6,34 @@
     <description>Recent content in Tags on TOOD Journal - Tood.win</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:03:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:07:07 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/en/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI Agents</title>
+      <link>https://www.tood.win/en/tags/ai-agents/</link>
+      <pubDate>Mon, 28 Dec 2026 07:07:07 +0800</pubDate>
+      <guid>https://www.tood.win/en/tags/ai-agents/</guid>
+      <description></description>
+    </item>
     <item>
       <title>GitHub</title>
       <link>https://www.tood.win/en/tags/github/</link>
-      <pubDate>Sun, 27 Dec 2026 20:03:00 +0800</pubDate>
+      <pubDate>Mon, 28 Dec 2026 07:07:07 +0800</pubDate>
       <guid>https://www.tood.win/en/tags/github/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Open Source</title>
+      <link>https://www.tood.win/en/tags/open-source/</link>
+      <pubDate>Mon, 28 Dec 2026 07:07:07 +0800</pubDate>
+      <guid>https://www.tood.win/en/tags/open-source/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>GPU</title>
+      <link>https://www.tood.win/en/tags/gpu/</link>
+      <pubDate>Mon, 28 Dec 2026 07:07:05 +0800</pubDate>
+      <guid>https://www.tood.win/en/tags/gpu/</guid>
       <description></description>
     </item>
     <item>
@@ -20,20 +41,6 @@
       <link>https://www.tood.win/en/tags/ocr/</link>
       <pubDate>Sun, 27 Dec 2026 20:03:00 +0800</pubDate>
       <guid>https://www.tood.win/en/tags/ocr/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Open Source</title>
-      <link>https://www.tood.win/en/tags/open-source/</link>
-      <pubDate>Sun, 27 Dec 2026 20:03:00 +0800</pubDate>
-      <guid>https://www.tood.win/en/tags/open-source/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>AI Agents</title>
-      <link>https://www.tood.win/en/tags/ai-agents/</link>
-      <pubDate>Sun, 27 Dec 2026 20:02:30 +0800</pubDate>
-      <guid>https://www.tood.win/en/tags/ai-agents/</guid>
       <description></description>
     </item>
     <item>
@@ -83,13 +90,6 @@
       <link>https://www.tood.win/en/tags/comfyui/</link>
       <pubDate>Sun, 06 Dec 2026 12:07:00 +0800</pubDate>
       <guid>https://www.tood.win/en/tags/comfyui/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>GPU</title>
-      <link>https://www.tood.win/en/tags/gpu/</link>
-      <pubDate>Sun, 06 Dec 2026 12:06:00 +0800</pubDate>
-      <guid>https://www.tood.win/en/tags/gpu/</guid>
       <description></description>
     </item>
     <item>

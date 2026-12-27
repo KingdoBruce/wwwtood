@@ -6,8 +6,22 @@
     <description>Recent content in Tools on TOOD Journal - Tood.win</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:03:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:07:07 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/en/topics/tools/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pi Web: how to keep two homepage designs ready for review</title>
+      <link>https://www.tood.win/en/posts/pi-web-2026-12-28/</link>
+      <pubDate>Mon, 28 Dec 2026 07:07:07 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/pi-web-2026-12-28/</guid>
+      <description>&lt;p&gt;You ask a coding assistant to put four homepage notices in a compact list. Then you try cards. Halfway through the second design, a colleague asks to see the two side by side. The first conversation is still there. The stylesheet on disk has already changed.&lt;/p&gt;&#xA;&lt;p&gt;Today’s GitHub Trending list included agegr/pi-web. This MIT-licensed interface for the Pi coding agent groups sessions by project, displays file differences and lets you switch Git worktrees. The December 27 v0.26.1 release also fixed a file-list issue where Enter or Escape could prematurely finish a rename while selecting characters with an input method.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NVIDIA Warp: why does a falling ball travel ten metres in one second?</title>
+      <link>https://www.tood.win/en/posts/nvidia-warp-2026-12-28/</link>
+      <pubDate>Mon, 28 Dec 2026 07:07:05 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/nvidia-warp-2026-12-28/</guid>
+      <description>&lt;p&gt;Drop a ball from rest. Round gravity to ten metres per second squared and ignore air resistance. After one second the ball should have fallen five metres. Two plausible lines of simulation logic can give you ten. Move the calculation to a GPU and a million balls can all travel five metres too far.&lt;/p&gt;&#xA;&lt;p&gt;NVIDIA/warp appeared on GitHub’s daily Trending list. The Apache-2.0 project compiles Python kernels for CPUs and GPUs and supports applications such as particle dynamics, geometry processing and robotics. December’s v1.20.1 release includes a fix for wp.launch. The numbers below are derived by hand. They offer a reference for checking your first simulation and make no claims about hardware performance.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>MinerU and PDF tables: how to spot a missing row</title>
       <link>https://www.tood.win/en/posts/mineru-pdf-table-check/</link>
