@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.tood.win/en/tags/ai-agents/</loc>
-    <lastmod>2026-12-28T07:07:07+08:00</lastmod>
+    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-CN"
@@ -16,7 +16,7 @@
                 />
   </url><url>
     <loc>https://www.tood.win/en/posts/</loc>
-    <lastmod>2026-12-28T07:07:07+08:00</lastmod>
+    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-CN"
@@ -29,7 +29,7 @@
                 />
   </url><url>
     <loc>https://www.tood.win/en/topics/</loc>
-    <lastmod>2026-12-28T07:07:07+08:00</lastmod>
+    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-CN"
@@ -42,7 +42,7 @@
                 />
   </url><url>
     <loc>https://www.tood.win/en/tags/github/</loc>
-    <lastmod>2026-12-28T07:07:07+08:00</lastmod>
+    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-CN"
@@ -55,23 +55,10 @@
                 />
   </url><url>
     <loc>https://www.tood.win/en/tags/open-source/</loc>
-    <lastmod>2026-12-28T07:07:07+08:00</lastmod>
-  </url><url>
-    <loc>https://www.tood.win/en/posts/pi-web-2026-12-28/</loc>
-    <lastmod>2026-12-28T07:07:07+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/posts/pi-web-2026-12-28/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/posts/pi-web-2026-12-28/"
-                />
+    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
   </url><url>
     <loc>https://www.tood.win/en/tags/</loc>
-    <lastmod>2026-12-28T07:07:07+08:00</lastmod>
+    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-CN"
@@ -83,8 +70,21 @@
                 href="https://www.tood.win/en/tags/"
                 />
   </url><url>
+    <loc>https://www.tood.win/en/posts/lusor-2026-12-29/</loc>
+    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/lusor-2026-12-29/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/lusor-2026-12-29/"
+                />
+  </url><url>
     <loc>https://www.tood.win/en/</loc>
-    <lastmod>2026-12-28T07:07:07+08:00</lastmod>
+    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-CN"
@@ -97,7 +97,7 @@
                 />
   </url><url>
     <loc>https://www.tood.win/en/topics/tools/</loc>
-    <lastmod>2026-12-28T07:07:07+08:00</lastmod>
+    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-CN"
@@ -107,6 +107,32 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://www.tood.win/en/topics/tools/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/posts/agent-sprite-forge-2026-12-29/</loc>
+    <lastmod>2026-12-29T07:08:38+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/agent-sprite-forge-2026-12-29/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/agent-sprite-forge-2026-12-29/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/posts/pi-web-2026-12-28/</loc>
+    <lastmod>2026-12-28T07:07:07+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/pi-web-2026-12-28/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/pi-web-2026-12-28/"
                 />
   </url><url>
     <loc>https://www.tood.win/en/tags/gpu/</loc>
