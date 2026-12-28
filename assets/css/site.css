@@ -85,7 +85,7 @@ span.result-mark { display: grid; place-items: center; text-align: center; font-
 .prose h2, .prose h3 { color: var(--accent); line-height: 1.35; }
 .prose img { max-width: 100%; height: auto; }
 .prose pre { overflow: auto; padding: 1rem; }
-.toc { position: sticky; top: 18px; max-height: calc(100vh - 36px); overflow: auto; padding: 15px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow-wrap: anywhere; }
+.toc { padding: 15px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow-wrap: anywhere; }
 .toc h2 { margin: 0 0 8px; font-size: 15px; }
 .toc ul { margin: 0; padding-inline-start: 13px; }
 .toc a { font-size: 13px; text-decoration: none; }
@@ -115,7 +115,6 @@ span.result-mark { display: grid; place-items: center; text-align: center; font-
   .topic-list a { padding: 9px; gap: 6px; }
   .topic-icon { flex-basis: 29px; height: 29px; font-size: 17px; }
   .reading-grid.has-toc { grid-template-columns: minmax(0, 1fr); }
-  .toc { position: static; max-height: none; }
 }
 @media (max-width: 360px) {
   .brand-copy span { display: none; }
@@ -233,7 +232,7 @@ span.result-mark { display: grid; place-items: center; text-align: center; font-
 }
 @media (max-width: 780px) {
   .news-lead, .news-columns { grid-template-columns: minmax(0, 1fr); }
-  .news-columns .toc { position: static; grid-row: 1; }
+  .news-columns .toc { grid-row: 1; }
 }
 @media (max-width: 680px) {
   .masthead { grid-template-columns: auto minmax(0, 1fr); column-gap: 8px; }
