@@ -6,8 +6,15 @@
     <description>Recent content in Coding on 拾光集 - Tood.win</description>
     <generator>Hugo</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:05:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:58:20 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/tags/coding/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>用 Superpowers 修复重复提交，先让第二次点击暴露问题</title>
+      <link>https://www.tood.win/posts/superpowers-2026-12-31/</link>
+      <pubDate>Thu, 31 Dec 2026 06:58:20 +0800</pubDate>
+      <guid>https://www.tood.win/posts/superpowers-2026-12-31/</guid>
+      <description>&lt;p&gt;陶艺工作坊只剩最后三个名额。小林点了一次报名，页面没动静，又点了一次。收件箱里很快出现两封确认信。运营同事想知道该退掉哪个名额，开发同事却还没弄清楚到底生成了几条预约。这个时候，直接让编程助手把按钮变灰，很可能让问题更难复现。&lt;/p&gt;&#xA;&lt;p&gt;12 月 31 日查看 GitHub Trending 日榜时，obra/superpowers 在列。这套采用 MIT 许可的技能把需求讨论、计划、测试和验证串在一起。近期的 7.1.0 版本调整了讨论时的提问数量、小修复的处理流程和工作树清理。下面用一个虚构的报名系统说明怎样缩小修复范围。文中的结果是预设的验收条件，实际项目要以记录为准。&lt;/p&gt;&#xA;&lt;h2 id=&#34;第一轮只问一件事重复的究竟是什么&#34;&gt;第一轮只问一件事：重复的究竟是什么&lt;/h2&gt;&#xA;&lt;p&gt;先让助手沿着一次报名寻找证据，暂时不要改文件。取一份去掉个人信息的测试记录，把浏览器发出的请求、服务器生成的预约编号、剩余名额和通知任务放在一起。两封信可能来自两个不同的预约，也可能只是同一个通知被重复投递。&lt;/p&gt;&#xA;&lt;p&gt;给负责讨论的 brainstorming 一个具体问题：同一人能否为朋友再订一个位置？如果可以，简单地禁止同一邮箱再次报名就会挡住正常操作。这里假定一次确认只订一席，同一次操作重试应返回原预约，用户明确开始的新预约则可以另占一席。&lt;/p&gt;&#xA;&lt;p&gt;有了这条约定，就能写出一句可验证的要求：初始余位为三，同一份报名连续提交两次，最终只产生一个预约编号，余位应为二。若第二次响应只是提示正在处理，也要能在处理结束后查到原编号。&lt;/p&gt;&#xA;&lt;h2 id=&#34;把两次点击放进同一个时间窗口&#34;&gt;把两次点击放进同一个时间窗口&lt;/h2&gt;&#xA;&lt;p&gt;平时在本机点得再快，第一次请求也可能已经结束。给测试环境加一个可控的等待点，让第一份请求已经发出、响应还没回来。此时触发第二次点击，然后放行第一次请求。不要把测试写成固定睡眠半秒，机器负载一变，两次点击就可能错开。&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://www.tood.win/uploads/superpowers-2026-12-31.webp&#34; alt=&#34;原创示意图：同一个印章在一张报名券上留下两个相邻印记&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;图里的双印记代表一张报名券被处理两次。测试时要把浏览器和服务端分开看。界面测试可以要求这个时间窗口内只发出一次请求。服务端测试则主动送入两次带相同操作标识的请求，模拟第一次已经写入、响应却在途中丢失的情况。按钮即使禁用得很及时，也无法替服务端回答这个问题。&lt;/p&gt;&#xA;&lt;h2 id=&#34;让计划里每一步都有能观察的结果&#34;&gt;让计划里每一步都有能观察的结果&lt;/h2&gt;&#xA;&lt;p&gt;用 writing-plans 拆分任务时，先让助手指出实际项目里的表单组件、预约写入位置和对应测试文件。第一步只添加能暴露错误的用例。运行后检查失败原因，确认确实多出一条预约或多扣一席。如果只是测试没有登录，修好测试前提再继续。&lt;/p&gt;&#xA;&lt;p&gt;接下来根据证据选择改动。前端可以在等待期间锁住重复点击，失败后恢复可操作状态。服务端需要让同一操作标识只对应一次有效写入，并让扣减库存与创建预约保持一致。并发场景下，两个请求可能同时查到记录为空，因此要核对存储层实际提供的唯一性和事务保证。&lt;/p&gt;&#xA;&lt;h2 id=&#34;再试一次故意的第二笔预约&#34;&gt;再试一次故意的第二笔预约&lt;/h2&gt;&#xA;&lt;p&gt;先重跑原来的失败用例，再用同一测试账号发起一笔新的预约。这次换一个操作标识，预期得到第二个编号，余位从二变成一。最后模拟一次明确失败且没有写入的请求，观察用户能否重新提交。三种情况分别检查，能防止助手用“一律忽略第二次请求”蒙混过关。&lt;/p&gt;&#xA;&lt;p&gt;提交前可以用 &lt;a href=&#34;https://www.tood.win/posts/inkling-mini-local-coding/&#34;&gt;Inkling 2 Mini 的小修复验收方法&lt;/a&gt;复查改动文件和回归范围。若预约表始终只有一行，余位也正确，问题就应转向通知投递。保留那份能说明问题的记录，下一位接手的人就不必从两封邮件重新猜起。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/obra/superpowers&#34;&gt;Superpowers · GitHub&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/obra/superpowers/commits/HEAD/&#34;&gt;Commit history&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/trending&#34;&gt;GitHub Trending&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Inkling 2 Mini 写代码，怎么判断改动能不能合并？</title>
       <link>https://www.tood.win/posts/inkling-mini-local-coding/</link>

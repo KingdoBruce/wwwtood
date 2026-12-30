@@ -6,8 +6,22 @@
     <description>Recent content on TOOD Journal - Tood.win</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:33:22 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:58:21 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/en/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Testing VoxCPM2 for bilingual museum tours: can visitors hear the time?</title>
+      <link>https://www.tood.win/en/posts/voxcpm-2026-12-31/</link>
+      <pubDate>Thu, 31 Dec 2026 06:58:21 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/voxcpm-2026-12-31/</guid>
+      <description>&lt;p&gt;You enter a gallery and hear a calm announcement about last admission. You hear four fifteen. Your friend hears four fifty. A polished recording can still cost someone a visit.&lt;/p&gt;&#xA;&lt;p&gt;OpenBMB/VoxCPM appeared on GitHub’s December 31 daily Trending list. The Apache-2.0 repository describes multilingual speech synthesis, voice design and 48 kHz output in VoxCPM2. Recent commits update documentation links and an ecosystem project name. The fictional museum exercise below gives editors a way to evaluate a guide, course narration or event announcement. It provides no measured accuracy figures.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Superpowers: make the second click count in a duplicate booking test</title>
+      <link>https://www.tood.win/en/posts/superpowers-2026-12-31/</link>
+      <pubDate>Thu, 31 Dec 2026 06:58:20 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/superpowers-2026-12-31/</guid>
+      <description>&lt;p&gt;Three pottery workshop seats remain. Lin clicks Book, sees no response and clicks again. Two confirmations arrive. The organiser wants to cancel the extra place. The developer still has to establish how many reservations exist. Disabling the button immediately might make the original problem harder to reproduce.&lt;/p&gt;&#xA;&lt;p&gt;GitHub’s December 31 daily Trending list included obra/superpowers. This MIT-licensed collection connects design discussions, planning, testing and verification. Release 7.1.0 adjusted brainstorming questions, small fixes and worktree cleanup. This fictional example sets out acceptance criteria for a booking system. Actual outcomes must come from your own records.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>RAGFlow and product manuals: keeping old specifications out of new answers</title>
       <link>https://www.tood.win/en/posts/ragflow-2026-12-30/</link>

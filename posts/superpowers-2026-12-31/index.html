@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>用 Superpowers 修复重复提交，先让第二次点击暴露问题 · 拾光集 - Tood.win</title>
+<meta name="description" content="拿一张工作坊报名表做练习，看看怎样把偶发的重复预约变成可反复验证的小测试。">
+<meta name="keywords" content="Superpowers, 重复提交, 测试驱动开发, 回归测试">
+<link rel="canonical" href="https://www.tood.win/posts/superpowers-2026-12-31/">
+<link rel="alternate" type="application/rss+xml" title="拾光集 - Tood.win" href="/index.xml">
+<link rel="alternate" hreflang="zh-CN" href="https://www.tood.win/posts/superpowers-2026-12-31/"><link rel="alternate" hreflang="en" href="https://www.tood.win/en/posts/superpowers-2026-12-31/">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261206-title-spacing">
+<link rel="stylesheet" href="/assets/css/meteor-home.css?v=20261208-category-cards">
+<script src="/assets/js/language.js" defer></script>
+<script src="/assets/js/news.js?v=20261206-scroll-arrows" defer></script>
+</head>
+<body class="meteor-home">
+<header class="wrap masthead">
+
+<a class="brand" href="/"><img src="/brand/tood_hu_f24d40be1281d197.png" width="320" height="81" alt="TOOD.win"></a>
+<div class="brand-copy"><strong>拾光集 - Tood.win</strong><span>独立科技博客</span></div>
+<nav id="site-navigation" aria-label="主导航">
+
+
+<a href="/">首页</a>
+
+
+<a href="/posts/" aria-current="true">文章</a>
+
+
+<a href="/topics/">分类</a>
+
+
+<a href="/tags/">标签</a>
+
+
+<a href="/search/">搜索</a>
+
+
+<a href="/about/">关于</a>
+
+</nav>
+<div class="masthead-actions">
+<button type="button" data-mobile-menu aria-controls="site-navigation" aria-expanded="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M8 12h12M4 18h16"/></svg><span class="visually-hidden">菜单</span></button>
+<button type="button" data-quick-search hidden><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="visually-hidden">快捷搜索</span></button>
+<button type="button" data-color-mode data-dark-label="深色" data-light-label="浅色" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span class="visually-hidden" data-theme-label>深色</span></button>
+
+
+
+
+
+<div class="language-control"><span aria-current="true">中文</span><a class="language-link" aria-label="English" lang="en" data-language="en" href="/en/posts/superpowers-2026-12-31/?lang=en">EN</a></div>
+
+</div>
+</header>
+<dialog id="quick-search" aria-labelledby="quick-search-heading">
+<button type="button" data-close-search aria-label="关闭搜索">×</button><h2 id="quick-search-heading">搜索</h2>
+<form class="search-form" action="/search/" role="search">
+<label for="quick-query">关键词</label><input id="quick-query" name="q" type="search" required><button>搜索</button></form>
+</dialog>
+<main class="wrap" id="main">
+
+
+
+
+<nav class="breadcrumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/topics/%E5%B7%A5%E5%85%B7/">工具</a><span aria-hidden="true">/</span><span aria-current="page">用 Superpowers 修复重复提交，先让第二次点击暴露问题</span></nav>
+<div class="news-columns detail-columns">
+<article class="article-body">
+<header class="page-head article-head"><h1>用 <span class="title-latin">Superpowers </span>修复重复提交，先让第二次点击暴露问题</h1><p>拿一张工作坊报名表做练习，看看怎样把偶发的重复预约变成可反复验证的小测试。</p>
+<div class="metadata"><a class="article-byline" href="/about/">拾光集 - Tood.win</a><time datetime="2026-12-31">12.31</time><span>预计阅读约 1 分钟</span></div></header>
+
+
+<div class="prose"><p>陶艺工作坊只剩最后三个名额。小林点了一次报名，页面没动静，又点了一次。收件箱里很快出现两封确认信。运营同事想知道该退掉哪个名额，开发同事却还没弄清楚到底生成了几条预约。这个时候，直接让编程助手把按钮变灰，很可能让问题更难复现。</p>
+<p>12 月 31 日查看 GitHub Trending 日榜时，obra/superpowers 在列。这套采用 MIT 许可的技能把需求讨论、计划、测试和验证串在一起。近期的 7.1.0 版本调整了讨论时的提问数量、小修复的处理流程和工作树清理。下面用一个虚构的报名系统说明怎样缩小修复范围。文中的结果是预设的验收条件，实际项目要以记录为准。</p>
+<h2 id="第一轮只问一件事重复的究竟是什么">第一轮只问一件事：重复的究竟是什么</h2>
+<p>先让助手沿着一次报名寻找证据，暂时不要改文件。取一份去掉个人信息的测试记录，把浏览器发出的请求、服务器生成的预约编号、剩余名额和通知任务放在一起。两封信可能来自两个不同的预约，也可能只是同一个通知被重复投递。</p>
+<p>给负责讨论的 brainstorming 一个具体问题：同一人能否为朋友再订一个位置？如果可以，简单地禁止同一邮箱再次报名就会挡住正常操作。这里假定一次确认只订一席，同一次操作重试应返回原预约，用户明确开始的新预约则可以另占一席。</p>
+<p>有了这条约定，就能写出一句可验证的要求：初始余位为三，同一份报名连续提交两次，最终只产生一个预约编号，余位应为二。若第二次响应只是提示正在处理，也要能在处理结束后查到原编号。</p>
+<h2 id="把两次点击放进同一个时间窗口">把两次点击放进同一个时间窗口</h2>
+<p>平时在本机点得再快，第一次请求也可能已经结束。给测试环境加一个可控的等待点，让第一份请求已经发出、响应还没回来。此时触发第二次点击，然后放行第一次请求。不要把测试写成固定睡眠半秒，机器负载一变，两次点击就可能错开。</p>
+<p><img src="/uploads/superpowers-2026-12-31.webp" alt="原创示意图：同一个印章在一张报名券上留下两个相邻印记"></p>
+<p>图里的双印记代表一张报名券被处理两次。测试时要把浏览器和服务端分开看。界面测试可以要求这个时间窗口内只发出一次请求。服务端测试则主动送入两次带相同操作标识的请求，模拟第一次已经写入、响应却在途中丢失的情况。按钮即使禁用得很及时，也无法替服务端回答这个问题。</p>
+<h2 id="让计划里每一步都有能观察的结果">让计划里每一步都有能观察的结果</h2>
+<p>用 writing-plans 拆分任务时，先让助手指出实际项目里的表单组件、预约写入位置和对应测试文件。第一步只添加能暴露错误的用例。运行后检查失败原因，确认确实多出一条预约或多扣一席。如果只是测试没有登录，修好测试前提再继续。</p>
+<p>接下来根据证据选择改动。前端可以在等待期间锁住重复点击，失败后恢复可操作状态。服务端需要让同一操作标识只对应一次有效写入，并让扣减库存与创建预约保持一致。并发场景下，两个请求可能同时查到记录为空，因此要核对存储层实际提供的唯一性和事务保证。</p>
+<h2 id="再试一次故意的第二笔预约">再试一次故意的第二笔预约</h2>
+<p>先重跑原来的失败用例，再用同一测试账号发起一笔新的预约。这次换一个操作标识，预期得到第二个编号，余位从二变成一。最后模拟一次明确失败且没有写入的请求，观察用户能否重新提交。三种情况分别检查，能防止助手用“一律忽略第二次请求”蒙混过关。</p>
+<p>提交前可以用 <a href="/posts/inkling-mini-local-coding/">Inkling 2 Mini 的小修复验收方法</a>复查改动文件和回归范围。若预约表始终只有一行，余位也正确，问题就应转向通知投递。保留那份能说明问题的记录，下一位接手的人就不必从两封邮件重新猜起。</p>
+<h2 id="来源">来源</h2>
+<ul>
+<li><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">Superpowers · GitHub</a></li>
+<li><a href="https://github.com/obra/superpowers/commits/HEAD/" target="_blank" rel="noopener">Commit history</a></li>
+<li><a href="https://github.com/trending" target="_blank" rel="noopener">GitHub Trending</a></li>
+</ul>
+</div>
+
+<nav class="tag-cloud article-tags" aria-label="标签"><a href="/tags/github/">GitHub</a><a href="/tags/%E5%BC%80%E6%BA%90%E5%B7%A5%E5%85%B7/">开源工具</a><a href="/tags/coding/">Coding</a></nav>
+<aside class="article-about"><h2><a href="/about/">拾光集 - Tood.win</a></h2><p>记录 AI、网站开发与数字工具的探索和实践，分享实用教程、技术笔记与问题解决经验。</p></aside>
+
+<nav class="article-neighbors" aria-label="文章">
+<a href="/posts/ragflow-2026-12-30/"><small>← 上一篇</small><strong>用 RAGFlow 查产品手册，怎样避免把旧型号的参数答给新客户？</strong></a>
+<a href="/posts/voxcpm-2026-12-31/"><small>下一篇 →</small><strong>用 VoxCPM2 做双语导览，先听清开放时间和展厅号</strong></a>
+</nav>
+
+
+<section class="related-posts"><div class="section-head"><h2>延伸阅读</h2></div>
+<article class="post-row">
+<img class="post-cover" src="/uploads/voxcpm-2026-12-31.webp" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/topics/%E5%B7%A5%E5%85%B7/">工具</a></div>
+<h3><a href="/posts/voxcpm-2026-12-31/">用 VoxCPM2 做双语导览，先听清开放时间和展厅号</a></h3><p>拿一段展馆广播试音，检查数字、专名和停顿，找出听起来很自然却会把人带错路的句子。</p>
+<div class="post-meta"><time datetime="2026-12-31">12.31</time><span>预计阅读约 1 分钟</span></div></div>
+</article>
+
+<article class="post-row">
+<img class="post-cover" src="/uploads/ragflow-2026-12-30.webp" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/topics/%E5%B7%A5%E5%85%B7/">工具</a></div>
+<h3><a href="/posts/ragflow-2026-12-30/">用 RAGFlow 查产品手册，怎样避免把旧型号的参数答给新客户？</a></h3><p>用两版说明书和三道有标准答案的问题，定位文档解析、检索和回答各自出了什么错。</p>
+<div class="post-meta"><time datetime="2026-12-30">12.30</time><span>预计阅读约 1 分钟</span></div></div>
+</article>
+
+<article class="post-row">
+<img class="post-cover" src="/uploads/impeccable-2026-12-30.webp" width="328" height="208" alt="" loading="lazy">
+<div><div class="post-topics"><a href="/topics/%E5%B7%A5%E5%85%B7/">工具</a></div>
+<h3><a href="/posts/impeccable-2026-12-30/">用 Impeccable 审一遍报名页，读者为什么总点错按钮？</a></h3><p>把一张活动海报改成可操作的报名页，用两轮检查分清视觉层级和交互故障。</p>
+<div class="post-meta"><time datetime="2026-12-30">12.30</time><span>预计阅读约 1 分钟</span></div></div>
+</article>
+</section>
+
+
+<section class="article-disclaimer" aria-labelledby="disclaimer-title">
+
+<h2 id="disclaimer-title">免责声明</h2>
+<p><strong>站点信息：</strong>本站网址：<a href="https://www.tood.wim">https://www.tood.wim</a> <span aria-hidden="true">|</span> 资源解压密码：<code>@tood.win</code></p>
+<p><strong>性质说明：</strong>资源源于网络收集，本站收取的费用仅为收集与整理的人工成本，并非资源本身之售价。</p>
+<p><strong>版权声明：</strong>内容仅供学习参考，如有侵权请联系邮箱 <a href="mailto:admin@tood.com">admin@tood.com</a>，我们将及时处理。</p>
+<p><strong>免责条款：</strong>资源不代表本站立场，本站不对其观点及真实性负责，请用户自行甄别。</p>
+<p><strong>合规声明：</strong>严禁以任何方式发布或转载违法违规信息，访客发现请向站长举报。</p>
+<p><strong>资源维护：</strong>资源多为云盘存储，如遇链接失效，请发邮件给到我们，我们会及时更新。</p>
+
+</section>
+
+</article>
+
+
+
+<aside class="news-sidebar">
+<section class="news-panel sidebar-intro"><h2><a href="/about/">拾光集 - Tood.win</a></h2><p>记录 AI、网站开发与数字工具的探索和实践，分享实用教程、技术笔记与问题解决经验。</p><a href="/index.xml">RSS 订阅 ↗</a></section>
+<form class="search-form sidebar-search" action="/search/" role="search">
+<label class="visually-hidden" for="sidebar-query">关键词</label><input id="sidebar-query" name="q" type="search" placeholder="输入关键词搜索、、、" required><button><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="visually-hidden">搜索</span></button>
+</form>
+<section class="toc news-panel"><h2>本文目录</h2><nav id="TableOfContents">
+  <ul>
+    <li><a href="#第一轮只问一件事重复的究竟是什么">第一轮只问一件事：重复的究竟是什么</a></li>
+    <li><a href="#把两次点击放进同一个时间窗口">把两次点击放进同一个时间窗口</a></li>
+    <li><a href="#让计划里每一步都有能观察的结果">让计划里每一步都有能观察的结果</a></li>
+    <li><a href="#再试一次故意的第二笔预约">再试一次故意的第二笔预约</a></li>
+    <li><a href="#来源">来源</a></li>
+  </ul>
+</nav></section>
+
+<section class="news-panel sidebar-categories"><h2>热门分类</h2><ul class="topic-list">
+
+
+
+<li><a href="/topics/ai/"><span class="topic-icon topic-icon-chip" aria-hidden="true">✧</span><span><strong>AI 热点</strong><small>13 篇</small></span></a></li>
+
+
+
+<li><a href="/topics/%E7%AC%94%E8%AE%B0/"><span class="topic-icon topic-icon-notes" aria-hidden="true">≡</span><span><strong>笔记</strong><small>3 篇</small></span></a></li>
+
+
+
+<li><a href="/topics/%E5%B7%A5%E5%85%B7/"><span class="topic-icon topic-icon-tools" aria-hidden="true">⌘</span><span><strong>工具</strong><small>14 篇</small></span></a></li>
+
+
+
+<li><a href="/topics/%E6%95%99%E7%A8%8B/"><span class="topic-icon topic-icon-tutorials" aria-hidden="true">›_</span><span><strong>教程</strong><small>2 篇</small></span></a></li>
+
+</ul>
+</section>
+
+
+
+
+<section class="news-panel sidebar-random sidebar-latest"><h2>最新文章</h2>
+<ul>
+
+<li><a href="/posts/voxcpm-2026-12-31/"><img src="/uploads/voxcpm-2026-12-31.webp" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">用 VoxCPM2 做双语导览，先听清开放时间和展厅号</span><time datetime="2026-12-31">12-31</time></span></a></li>
+
+<li><a href="/posts/ragflow-2026-12-30/"><img src="/uploads/ragflow-2026-12-30.webp" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">用 RAGFlow 查产品手册，怎样避免把旧型号的参数答给新客户？</span><time datetime="2026-12-30">12-30</time></span></a></li>
+
+<li><a href="/posts/impeccable-2026-12-30/"><img src="/uploads/impeccable-2026-12-30.webp" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">用 Impeccable 审一遍报名页，读者为什么总点错按钮？</span><time datetime="2026-12-30">12-30</time></span></a></li>
+
+<li><a href="/posts/lusor-2026-12-29/"><img src="/uploads/lusor-2026-12-29.webp" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">用 Lusor 做真机回归，键盘弹出后还能点到保存吗？</span><time datetime="2026-12-29">12-29</time></span></a></li>
+
+<li><a href="/posts/agent-sprite-forge-2026-12-29/"><img src="/uploads/agent-sprite-forge-2026-12-29.webp" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">用 Agent Sprite Forge 画一只奔跑的狐狸，怎么检查脚底打滑？</span><time datetime="2026-12-29">12-29</time></span></a></li>
+
+</ul></section>
+
+
+
+
+<section class="news-panel sidebar-tags"><h2><a href="/tags/">标签云 <span aria-hidden="true">⇀</span></a></h2><div class="tag-cloud"><a href="/tags/ai-agents/">AI Agents</a><a href="/tags/ai-safety/">AI Safety</a><a href="/tags/audio/">Audio</a><a href="/tags/claude/">Claude</a><a href="/tags/coding/">Coding</a><a href="/tags/comfyui/">ComfyUI</a><a href="/tags/cryptography/">Cryptography</a><a href="/tags/deepseek/">DeepSeek</a><a href="/tags/gemini/">Gemini</a><a href="/tags/github/">GitHub</a><a href="/tags/governance/">Governance</a><a href="/tags/gpu/">GPU</a><a href="/tags/image-generation/">Image Generation</a><a href="/tags/infrastructure/">Infrastructure</a><a href="/tags/local-ai/">Local AI</a><a href="/tags/minimax/">MiniMax</a><a href="/tags/multimodal/">Multimodal</a><a href="/tags/muse.ai/">Muse.ai</a><a href="/tags/ocr/">OCR</a><a href="/tags/openai/">OpenAI</a><a href="/tags/qwen/">Qwen</a><a href="/tags/tood/">TOOD</a><a href="/tags/transcription/">Transcription</a><a href="/tags/translation/">Translation</a><a href="/tags/video-generation/">Video Generation</a><a href="/tags/%E5%BC%80%E6%BA%90%E5%B7%A5%E5%85%B7/">开源工具</a></div></section>
+
+
+
+<section class="news-panel sidebar-random"><h2>猜你喜欢</h2>
+<ul data-random-posts>
+
+<li><a href="/posts/voxcpm-2026-12-31/"><img src="/uploads/voxcpm-2026-12-31.webp" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">用 VoxCPM2 做双语导览，先听清开放时间和展厅号</span><time datetime="2026-12-31">12-31</time></span></a></li>
+
+<li><a href="/posts/ragflow-2026-12-30/"><img src="/uploads/ragflow-2026-12-30.webp" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">用 RAGFlow 查产品手册，怎样避免把旧型号的参数答给新客户？</span><time datetime="2026-12-30">12-30</time></span></a></li>
+
+<li><a href="/posts/impeccable-2026-12-30/"><img src="/uploads/impeccable-2026-12-30.webp" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">用 Impeccable 审一遍报名页，读者为什么总点错按钮？</span><time datetime="2026-12-30">12-30</time></span></a></li>
+
+<li><a href="/posts/lusor-2026-12-29/"><img src="/uploads/lusor-2026-12-29.webp" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">用 Lusor 做真机回归，键盘弹出后还能点到保存吗？</span><time datetime="2026-12-29">12-29</time></span></a></li>
+
+<li><a href="/posts/agent-sprite-forge-2026-12-29/"><img src="/uploads/agent-sprite-forge-2026-12-29.webp" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">用 Agent Sprite Forge 画一只奔跑的狐狸，怎么检查脚底打滑？</span><time datetime="2026-12-29">12-29</time></span></a></li>
+
+<li hidden><a href="/posts/pi-web-2026-12-28/"><img src="/uploads/pi-web-2026-12-28.webp" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">用 Pi Web 给同一个首页做两版设计，怎样保留随时能退回的原稿？</span><time datetime="2026-12-28">12-28</time></span></a></li>
+
+<li hidden><a href="/posts/nvidia-warp-2026-12-28/"><img src="/uploads/nvidia-warp-2026-12-28.webp" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">用 NVIDIA Warp 模拟自由落体，为什么一秒会落下 10 米？</span><time datetime="2026-12-28">12-28</time></span></a></li>
+
+<li hidden><a href="/posts/mineru-pdf-table-check/"><img src="/uploads/mineru-pdf-table-check.webp" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">用 MinerU 把 PDF 转成表格，怎么发现少了一行？</span><time datetime="2026-12-27">12-27</time></span></a></li>
+
+<li hidden><a href="/posts/demolab-research-visuals/"><img src="/uploads/demolab-research-visuals.webp" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">用 Gemini DemoLab 做周报，先看懂多出来的 20 条咨询</span><time datetime="2026-12-27">12-27</time></span></a></li>
+
+<li hidden><a href="/posts/github-trending-2026-12-27/"><img src="/uploads/github-trending-2026-12-27-cover.webp" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">GitHub 热门精选：双语简报、排程优化与语音转录</span><time datetime="2026-12-27">12-27</time></span></a></li>
+
+<li hidden><a href="/posts/qwen4-vision-local-notes/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Qwen4 在家读图，先拿三份材料试试</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/h3-vulkan-memory/"><img src="/meteor/WX20240529-024840-scaled_hu_359208c5dfac6d24.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">低显存跑 MiniMax H3，省下的是哪部分？</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/muse-agent-first-task/"><img src="/meteor/WX20240529-024840-scaled_hu_359208c5dfac6d24.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">试用 Muse.ai，从一件不必联网账号的任务开始</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/video-motion-transfer-first-shot/"><img src="/meteor/IMG_202405299970_hu_ea9675cf2e9152b1.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">视频动作迁移，先做一个五秒镜头</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/sulphur3-vram-budget/"><img src="/meteor/61834f698a767_hu_9cb1dd3732b808fb.jpeg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Sulphur-3 模型文件的大小，能当显存预算吗？</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/inkling-mini-local-coding/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Inkling 2 Mini 写代码，怎么判断改动能不能合并？</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/local-lip-sync-workflow/"><img src="/meteor/IMG_202405299970_hu_ea9675cf2e9152b1.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">一张图做对口型，音频先处理好</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/small-distilled-model-test/"><img src="/meteor/61834f698a767_hu_9cb1dd3732b808fb.jpeg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">4B 和 9B 蒸馏模型，别光看它答得多不多</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/h3-image-resolution-editing/"><img src="/meteor/WX20240529-024840-scaled_hu_359208c5dfac6d24.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">MiniMax H3-Image，分辨率之外还该看什么？</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/qwen-max-fable-comparison/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Qwen4-Max 和 Claude Fable 5.2 怎样公平对比？</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/qwen4-local/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Qwen4 发布：激活参数少，为什么本地运行仍吃内存？</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/minimax-m4-benchmarks/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">MiniMax M4 的大招，应该怎样用自己的任务验证？</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/gemini-neon-agent-swarms/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Gemini 4 Neon 把照片做成表格：多 Agent 何时划算？</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/aws-ai-factories-on-prem/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">AWS AI Factories 进客户机房，企业应该算哪几笔账？</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/voxtral-transcribe-three/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Voxtral Transcribe 3：会议转写最难的是哪一步？</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/deepl-aure-live-translation/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">DeepL Aure v2：实时译音快了一截，开会就能放心交给 AI 吗？</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/openai-image-api-migration/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">旧图像模型退役，生成工作流应该怎样迁移？</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/agent-builder-retirement/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">Agent Builder 退役后，怎样让自己的 AI 流程更好迁移？</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/dumfries-ai-governance/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">AI 治理的新倡议，如何变成组织里可以验收的动作？</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/ai-cryptography-post-quantum/"><img src="/meteor/IMG_202405291729_hu_4e3585aac2b4cbe.jpg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">AI 发现密码学弱点：先分清数学研究和公众实际影响</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+<li hidden><a href="/posts/hello-tood/"><img src="/meteor/61834f698a767_hu_9cb1dd3732b808fb.jpeg" alt="" width="80" height="52" loading="lazy"><span class="random-post-copy"><span class="random-post-title">你好，欢迎来到拾光集</span><time datetime="2026-12-06">12-06</time></span></a></li>
+
+</ul></section>
+
+</aside>
+
+</div>
+
+</main>
+
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid">
+<section class="footer-intro"><a class="brand" href="/"><img src="/brand/tood_hu_f24d40be1281d197.png" width="320" height="81" alt="TOOD.win"></a><p>免责声明：本站内容仅供学习参考，如涉及版权问题或发现内容有误，请及时与本站联系。</p><div class="footer-social"><a href="/index.xml" aria-label="RSS"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/><path d="M3 10a11 11 0 0 1 11 11M3 3a18 18 0 0 1 18 18"/></svg></a><a href="mailto:admin@tood.com" aria-label="联系邮箱"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg></a></div></section>
+<section><h2>快速入口</h2><a href="/posts/">归档</a><a href="/tags/">标签</a><a href="/search/">搜索</a></section>
+<section><h2>内容推荐</h2><a href="/topics/ai/">AI 热点</a><a href="/topics/%E7%AC%94%E8%AE%B0/">笔记</a><a href="/topics/%E5%B7%A5%E5%85%B7/">工具</a></section>
+<section><h2>站点说明</h2><a href="/about/">关于</a><a href="/privacy/">隐私说明</a><a href="/advertising/">广告说明</a></section>
+<section class="footer-follow"><h2>交流关注</h2><div class="footer-qr-grid"><a href="/index.xml"><img src="/assets/images/footer-rss.png" alt="RSS 订阅二维码" width="96" height="96" loading="lazy"><span>扫码订阅 RSS</span></a><a href="mailto:admin@tood.com"><img src="/assets/images/footer-email.png" alt="联系邮箱二维码" width="96" height="96" loading="lazy"><span>扫码联系邮箱</span></a></div></section>
+</div>
+<div class="footer-bottom"><nav class="footer-resource-links" aria-label="友情链接"><a href="/friendlinks/">友情链接：</a><a href="https://www.tood.win" target="_blank" rel="noopener">拾光集 ↗</a><a href="https://www.iezyw.com" target="_blank" rel="noopener">壹资源网 ↗</a><a href="https://img.tood.win" target="_blank" rel="noopener">图片压缩 ↗</a></nav><div class="footer-copyright"><span>拾光集 - Tood.win © 2026. All Rights Reserved.</span><a href="mailto:admin@tood.com">admin@tood.com</a></div></div>
+</div></footer>
+
+<nav class="page-scroll-controls" aria-label="页面滚动">
+<button type="button" data-scroll-top aria-label="返回顶部" title="返回顶部"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg></button>
+<button type="button" data-scroll-bottom aria-label="前往底部" title="前往底部"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 10 6 6 6-6"/></svg></button>
+</nav>
+</body>
+</html>

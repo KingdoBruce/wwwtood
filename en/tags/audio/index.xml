@@ -6,8 +6,15 @@
     <description>Recent content in Audio on TOOD Journal - Tood.win</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:04:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:58:21 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/en/tags/audio/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Testing VoxCPM2 for bilingual museum tours: can visitors hear the time?</title>
+      <link>https://www.tood.win/en/posts/voxcpm-2026-12-31/</link>
+      <pubDate>Thu, 31 Dec 2026 06:58:21 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/voxcpm-2026-12-31/</guid>
+      <description>&lt;p&gt;You enter a gallery and hear a calm announcement about last admission. You hear four fifteen. Your friend hears four fifty. A polished recording can still cost someone a visit.&lt;/p&gt;&#xA;&lt;p&gt;OpenBMB/VoxCPM appeared on GitHub’s December 31 daily Trending list. The Apache-2.0 repository describes multilingual speech synthesis, voice design and 48 kHz output in VoxCPM2. Recent commits update documentation links and an ecosystem project name. The fictional museum exercise below gives editors a way to evaluate a guide, course narration or event announcement. It provides no measured accuracy figures.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A one-image lip-sync clip starts with clean audio</title>
       <link>https://www.tood.win/en/posts/local-lip-sync-workflow/</link>
