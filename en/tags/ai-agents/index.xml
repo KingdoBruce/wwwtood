@@ -6,8 +6,22 @@
     <description>Recent content in AI Agents on TOOD Journal - Tood.win</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:08:39 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:33:22 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/en/tags/ai-agents/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>RAGFlow and product manuals: keeping old specifications out of new answers</title>
+      <link>https://www.tood.win/en/posts/ragflow-2026-12-30/</link>
+      <pubDate>Wed, 30 Dec 2026 16:33:22 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/ragflow-2026-12-30/</guid>
+      <description>&lt;p&gt;A customer asks which cartridge fits a Pine B water pitcher. Support finds a confident answer with a manufacturer citation. The linked manual turns out to describe the two-year-old Pine A. Every word has a source, yet the customer would order the wrong part.&lt;/p&gt;&#xA;&lt;p&gt;This fictional support exercise gives you a small acceptance test before importing hundreds of manuals. GitHub’s December 30 daily Trending list included infiniflow/ragflow. This Apache-2.0 retrieval-augmented generation project offers document chunking templates, visual inspection of chunks and source citations. A recent parser fix preserves picture captions in Word files. The small line under a drawing can contain the only model restriction.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Reviewing a booking page with Impeccable: why do people click the wrong button?</title>
+      <link>https://www.tood.win/en/posts/impeccable-2026-12-30/</link>
+      <pubDate>Wed, 30 Dec 2026 16:33:21 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/impeccable-2026-12-30/</guid>
+      <description>&lt;p&gt;Two places remain in a pottery class. Several people ask whether adding the event to their calendar secured a seat. The calendar action is the only solid button on the page. Visitors did exactly what the design encouraged and booked nothing.&lt;/p&gt;&#xA;&lt;p&gt;This fictional exercise uses pbakaus/impeccable, listed on GitHub’s daily Trending page on December 30. The Apache-2.0 project supplies design tools for coding agents. Recent merges include work on a timing issue involving a lock in CLI tests. For a small website, start by separating the critique and audit passes.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Testing with Lusor: can you still reach Save with the keyboard open?</title>
       <link>https://www.tood.win/en/posts/lusor-2026-12-29/</link>

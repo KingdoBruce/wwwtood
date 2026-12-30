@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.tood.win/en/tags/ai-agents/</loc>
-    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
+    <lastmod>2026-12-30T16:33:22+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-CN"
@@ -16,7 +16,7 @@
                 />
   </url><url>
     <loc>https://www.tood.win/en/posts/</loc>
-    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
+    <lastmod>2026-12-30T16:33:22+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-CN"
@@ -29,7 +29,7 @@
                 />
   </url><url>
     <loc>https://www.tood.win/en/topics/</loc>
-    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
+    <lastmod>2026-12-30T16:33:22+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-CN"
@@ -42,7 +42,7 @@
                 />
   </url><url>
     <loc>https://www.tood.win/en/tags/github/</loc>
-    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
+    <lastmod>2026-12-30T16:33:22+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-CN"
@@ -55,10 +55,23 @@
                 />
   </url><url>
     <loc>https://www.tood.win/en/tags/open-source/</loc>
-    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
+    <lastmod>2026-12-30T16:33:22+08:00</lastmod>
+  </url><url>
+    <loc>https://www.tood.win/en/posts/ragflow-2026-12-30/</loc>
+    <lastmod>2026-12-30T16:33:22+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/ragflow-2026-12-30/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/ragflow-2026-12-30/"
+                />
   </url><url>
     <loc>https://www.tood.win/en/tags/</loc>
-    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
+    <lastmod>2026-12-30T16:33:22+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-CN"
@@ -68,6 +81,45 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://www.tood.win/en/tags/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/</loc>
+    <lastmod>2026-12-30T16:33:22+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/topics/tools/</loc>
+    <lastmod>2026-12-30T16:33:22+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/topics/%E5%B7%A5%E5%85%B7/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/topics/tools/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/en/posts/impeccable-2026-12-30/</loc>
+    <lastmod>2026-12-30T16:33:21+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/impeccable-2026-12-30/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/impeccable-2026-12-30/"
                 />
   </url><url>
     <loc>https://www.tood.win/en/posts/lusor-2026-12-29/</loc>
@@ -81,32 +133,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://www.tood.win/en/posts/lusor-2026-12-29/"
-                />
-  </url><url>
-    <loc>https://www.tood.win/en/</loc>
-    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/"
-                />
-  </url><url>
-    <loc>https://www.tood.win/en/topics/tools/</loc>
-    <lastmod>2026-12-29T07:08:39+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://www.tood.win/topics/%E5%B7%A5%E5%85%B7/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://www.tood.win/en/topics/tools/"
                 />
   </url><url>
     <loc>https://www.tood.win/en/posts/agent-sprite-forge-2026-12-29/</loc>
