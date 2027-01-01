@@ -925,6 +925,58 @@
                 href="https://www.tood.win/search/"
                 />
   </url><url>
+    <loc>https://www.tood.win/posts/2026/</loc>
+    <priority>0</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/2026/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/2026/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/posts/2026/12/</loc>
+    <priority>0</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/2026/12/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/2026/12/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/posts/2027/</loc>
+    <priority>0</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/2027/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/2027/"
+                />
+  </url><url>
+    <loc>https://www.tood.win/posts/2027/01/</loc>
+    <priority>0</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://www.tood.win/en/posts/2027/01/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://www.tood.win/posts/2027/01/"
+                />
+  </url><url>
     <loc>https://www.tood.win/privacy/</loc>
     <xhtml:link
                 rel="alternate"
