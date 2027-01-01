@@ -6,8 +6,15 @@
     <description>Recent content in Audio on TOOD Journal - Tood.win</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:58:21 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:00:13 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/en/tags/audio/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Speech-to-Speech: can you interrupt a ten-minute instruction and change it to three?</title>
+      <link>https://www.tood.win/en/posts/speech-to-speech-2027-01-02/</link>
+      <pubDate>Sat, 02 Jan 2027 07:00:13 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/speech-to-speech-2027-01-02/</guid>
+      <description>&lt;p&gt;“Repeat this back to me. Simmer for ten minutes, then turn off the heat.” As the assistant starts speaking, you check the recipe again. “Wait, make that three minutes.” What reaches your ears over the next second matters. The terminal might already say three while the speaker is still saying ten.&lt;/p&gt;&#xA;&lt;p&gt;On January 2 we found huggingface/speech-to-speech on GitHub’s daily Trending list. The Apache-2.0 project recently merged change #1013 concerning Silero voice activity detection loading. Separate stages handle speech boundaries, transcription, language generation and speech synthesis. That makes it useful for developers tracking down a conversational fault. This is a proposed listening exercise. We did not benchmark hardware or set a real timer.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Testing VoxCPM2 for bilingual museum tours: can visitors hear the time?</title>
       <link>https://www.tood.win/en/posts/voxcpm-2026-12-31/</link>

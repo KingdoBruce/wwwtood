@@ -6,8 +6,22 @@
     <description>Recent content in GitHub on TOOD Journal - Tood.win</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:21:20 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:00:14 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/en/tags/github/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Choosing a model for an 8 GB GPU with llmfit? Try a long document first</title>
+      <link>https://www.tood.win/en/posts/llmfit-2027-01-02/</link>
+      <pubDate>Sat, 02 Jan 2027 07:00:14 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/llmfit-2027-01-02/</guid>
+      <description>&lt;p&gt;An older PC has an 8 GB graphics card. A buyer wants to use it to extract the final shipping date from a week of supplier email. Several local models handle a one-line question. With a long thread, one slows down and another copies the date from the opening quote. Would a bigger GPU fix either problem?&lt;/p&gt;&#xA;&lt;p&gt;AlexsJones/llmfit appeared on GitHub’s daily Trending list when we checked on January 2. The MIT-licensed repository logged a web dependency refresh on January 1. The tool inspects hardware and considers model size, quantization and context length when estimating compatibility. This fictional purchasing exercise uses illustrative memory figures. We did not benchmark the machine.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Speech-to-Speech: can you interrupt a ten-minute instruction and change it to three?</title>
+      <link>https://www.tood.win/en/posts/speech-to-speech-2027-01-02/</link>
+      <pubDate>Sat, 02 Jan 2027 07:00:13 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/speech-to-speech-2027-01-02/</guid>
+      <description>&lt;p&gt;“Repeat this back to me. Simmer for ten minutes, then turn off the heat.” As the assistant starts speaking, you check the recipe again. “Wait, make that three minutes.” What reaches your ears over the next second matters. The terminal might already say three while the speaker is still saying ten.&lt;/p&gt;&#xA;&lt;p&gt;On January 2 we found huggingface/speech-to-speech on GitHub’s daily Trending list. The Apache-2.0 project recently merged change #1013 concerning Silero voice activity detection loading. Separate stages handle speech boundaries, transcription, language generation and speech synthesis. That makes it useful for developers tracking down a conversational fault. This is a proposed listening exercise. We did not benchmark hardware or set a real timer.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Firecrawl for help centers: keeping the exception beside the return policy</title>
       <link>https://www.tood.win/en/posts/firecrawl-2027-01-01/</link>
