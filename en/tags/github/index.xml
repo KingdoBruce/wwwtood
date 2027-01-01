@@ -6,8 +6,22 @@
     <description>Recent content in GitHub on TOOD Journal - Tood.win</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:58:21 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:21:20 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/en/tags/github/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Firecrawl for help centers: keeping the exception beside the return policy</title>
+      <link>https://www.tood.win/en/posts/firecrawl-2027-01-01/</link>
+      <pubDate>Fri, 01 Jan 2027 10:21:20 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/firecrawl-2027-01-01/</guid>
+      <description>&lt;p&gt;Can I return an engraved mug delivered yesterday? A support assistant links to the right page and quotes the fourteen-day window. Open the link and the very next paragraph excludes engraved products. A review that merely checks for a citation would pass this answer.&lt;/p&gt;&#xA;&lt;p&gt;This fictional shop exercise is for people preparing help-center material for search. The terms are invented. We found firecrawl/firecrawl on GitHub’s daily Trending list on January 1. The repository lists AGPL-3.0 and its releases include v2.11.0. Firecrawl can crawl multiple pages, but a single scrape makes it much easier to trace a missing sentence.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hatchet retries: one mug, one parcel, two shipping labels?</title>
+      <link>https://www.tood.win/en/posts/hatchet-2027-01-01/</link>
+      <pubDate>Fri, 01 Jan 2027 10:21:19 +0800</pubDate>
+      <guid>https://www.tood.win/en/posts/hatchet-2027-01-01/</guid>
+      <description>&lt;p&gt;One parcel sits on the packing bench. The carrier shows two charges a minute apart. The operator remembers seeing a single confirmation. Ask the carrier when the first label came into existence. It may predate the timeout that everyone took to mean the order had failed.&lt;/p&gt;&#xA;&lt;p&gt;We spotted hatchet-dev/hatchet on GitHub’s daily Trending list on January 1. The MIT-licensed repository lists v0.123.4 among its releases. Hatchet runs jobs on workers, keeps execution history and lets one step depend on another. This exercise for order-system developers uses a fictional carrier. No shipment was booked or billed.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Testing VoxCPM2 for bilingual museum tours: can visitors hear the time?</title>
       <link>https://www.tood.win/en/posts/voxcpm-2026-12-31/</link>

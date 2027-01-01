@@ -6,34 +6,41 @@
     <description>Recent content in 标签 on 拾光集 - Tood.win</description>
     <generator>Hugo</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:58:21 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:21:20 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/tags/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Audio</title>
-      <link>https://www.tood.win/tags/audio/</link>
-      <pubDate>Thu, 31 Dec 2026 06:58:21 +0800</pubDate>
-      <guid>https://www.tood.win/tags/audio/</guid>
-      <description></description>
-    </item>
     <item>
       <title>GitHub</title>
       <link>https://www.tood.win/tags/github/</link>
-      <pubDate>Thu, 31 Dec 2026 06:58:21 +0800</pubDate>
+      <pubDate>Fri, 01 Jan 2027 10:21:20 +0800</pubDate>
       <guid>https://www.tood.win/tags/github/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>RAG</title>
+      <link>https://www.tood.win/tags/rag/</link>
+      <pubDate>Fri, 01 Jan 2027 10:21:20 +0800</pubDate>
+      <guid>https://www.tood.win/tags/rag/</guid>
       <description></description>
     </item>
     <item>
       <title>开源工具</title>
       <link>https://www.tood.win/tags/%E5%BC%80%E6%BA%90%E5%B7%A5%E5%85%B7/</link>
-      <pubDate>Thu, 31 Dec 2026 06:58:21 +0800</pubDate>
+      <pubDate>Fri, 01 Jan 2027 10:21:20 +0800</pubDate>
       <guid>https://www.tood.win/tags/%E5%BC%80%E6%BA%90%E5%B7%A5%E5%85%B7/</guid>
       <description></description>
     </item>
     <item>
       <title>Coding</title>
       <link>https://www.tood.win/tags/coding/</link>
-      <pubDate>Thu, 31 Dec 2026 06:58:20 +0800</pubDate>
+      <pubDate>Fri, 01 Jan 2027 10:21:19 +0800</pubDate>
       <guid>https://www.tood.win/tags/coding/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Audio</title>
+      <link>https://www.tood.win/tags/audio/</link>
+      <pubDate>Thu, 31 Dec 2026 06:58:21 +0800</pubDate>
+      <guid>https://www.tood.win/tags/audio/</guid>
       <description></description>
     </item>
     <item>

@@ -6,8 +6,15 @@
     <description>Recent content in Coding on 拾光集 - Tood.win</description>
     <generator>Hugo</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:58:20 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:21:19 +0800</lastBuildDate>
     <atom:link href="https://www.tood.win/tags/coding/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>用 Hatchet 处理发货超时，怎样避免一只杯子打出两张面单？</title>
+      <link>https://www.tood.win/posts/hatchet-2027-01-01/</link>
+      <pubDate>Fri, 01 Jan 2027 10:21:19 +0800</pubDate>
+      <guid>https://www.tood.win/posts/hatchet-2027-01-01/</guid>
+      <description>&lt;p&gt;仓库里只剩一个包裹，后台却有两条扣费记录。第一笔发生在十点整，第二笔在十点零一分。值班同事只看到过一次成功提示。要查清这件事，可以先向承运商问一个很具体的问题：第一笔请求断开时，面单已经生成了吗？&lt;/p&gt;&#xA;&lt;p&gt;1 月 1 日查看 GitHub Trending 日榜时，hatchet-dev/hatchet 在榜。仓库采用 MIT 许可，近期发布列表可查 v0.123.4。它能把耗时操作交给后台工作进程，记录执行过程，并组织有依赖关系的步骤。下面是给维护订单系统的开发者设计的模拟练习，未连接真实承运商，也没有实际扣费。&lt;/p&gt;&#xA;&lt;h2 id=&#34;先给包裹一个稳定的名字&#34;&gt;先给包裹一个稳定的名字&lt;/h2&gt;&#xA;&lt;p&gt;准备订单 A17，里面有一只青釉陶杯，装进包裹 P1。给这次发货起一个业务编号 A17-P1-V1。仓库换了打印机，或者后台任务换了执行进程，这个编号都不变。把每次执行的编号另记一列，排查时就能看出同一次发货经历了几次尝试。&lt;/p&gt;&#xA;&lt;p&gt;为什么不能直接用订单号？假如顾客又买了一把长柄壶，需要分箱寄出，第二箱 P2 应该能正常拿到自己的面单。只按订单号去重，反而会把它拦下来。再想想地址修改的情况。已经出单的包裹要先确认原单能否取消，得到明确结果后才由业务人员决定是否开新版本。&lt;/p&gt;&#xA;&lt;h2 id=&#34;让服务端成功让客户端超时&#34;&gt;让服务端成功，让客户端超时&lt;/h2&gt;&#xA;&lt;p&gt;在测试环境准备一个模拟接口和一张运单表。给业务编号加唯一约束。第一次收到申请时，先把编号和运单号 L501 写入表并提交，然后故意延迟响应，超过调用方的等待时间。第二次收到同一个编号时，返回保存的 L501。记得核对地址摘要和重量，若同一个编号带来了不同内容，就停下来提示冲突。&lt;/p&gt;&#xA;&lt;p&gt;在 Hatchet 里把申请面单和打印拆成前后两个任务。让申请任务在调用超时后有一次重试机会，打印任务只接受已经确认的运单号。启动测试工作进程，提交 P1，再去执行记录里找第一次失败和随后那次成功。把两个执行编号与模拟接口的日志逐一对上。&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://www.tood.win/uploads/hatchet-2027-01-01.webp&#34; alt=&#34;发货场景示意图，工作人员扫描装有一只陶杯的纸箱上的条码&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;图中扫码员手里的条码给了我们一个检查方法。扫描纸箱上的标签，读到的编号应该能在运单表中找到，且属于 P1。即使任务记录显示两次申请，也只应有一个有效运单号。再核对扣费明细，避免漏掉同一运单被计费两次的情况。&lt;/p&gt;&#xA;&lt;h2 id=&#34;把三种失败分开处理&#34;&gt;把三种失败分开处理&lt;/h2&gt;&#xA;&lt;p&gt;断网发生在请求送出之前，模拟服务端应当查不到记录。断网发生在提交之后，记录已经存在，适合按原编号查询。若接口明确拒绝了邮编，反复提交同一份地址没有用，应把错误退回给录入人员。测试时每次只改变一个条件，保留其余输入，才知道是哪条处理规则起了作用。&lt;/p&gt;&#xA;&lt;p&gt;还可以照着&lt;a href=&#34;https://www.tood.win/posts/superpowers-2026-12-31/&#34;&gt;重复报名的回归测试&lt;/a&gt;同时送出两份相同请求。一个进程刚查到没有记录，另一个也可能得到同样答案。要验证数据库最终只接受一次创建，并且另一个请求能读回原结果。随后再送入 P2，确认系统没有把正常的第二箱也吞掉。&lt;/p&gt;&#xA;&lt;h2 id=&#34;换成真实物流前还差什么&#34;&gt;换成真实物流前还差什么&lt;/h2&gt;&#xA;&lt;p&gt;示例里的唯一约束建在模拟承运商一侧。若真实接口没有幂等支持，本地数据库只能约束本地写入。先问清对方能否按客户参考号查单、查询多久后可见、重复请求的保护期有多长。查询暂时为空时要考虑同步延迟。无法确认就保留待核对状态，让人工查账后再决定是否重发。&lt;/p&gt;&#xA;&lt;p&gt;最后单独拔掉测试打印机。面单已生成而纸张没出来，补救动作应该是重印 L501。把重印入口和重新申请入口分开，值班同事才不必用第二次购买运单来解决一次卡纸。&lt;/p&gt;&#xA;&lt;h2 id=&#34;来源&#34;&gt;来源&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/hatchet-dev/hatchet&#34;&gt;Hatchet · GitHub&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/hatchet-dev/hatchet/commits/HEAD/&#34;&gt;Commit history&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/trending&#34;&gt;GitHub Trending&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>用 Superpowers 修复重复提交，先让第二次点击暴露问题</title>
       <link>https://www.tood.win/posts/superpowers-2026-12-31/</link>
