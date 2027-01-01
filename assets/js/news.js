@@ -147,19 +147,4 @@ if (picks) {
   });
 }
 
-const filters = document.querySelector('.news-filter');
-if (filters) {
-  const articles = [...document.querySelectorAll('[data-feed-item]')];
-  const empty = document.querySelector('[data-empty-feed]');
-  const buttons = [...filters.querySelectorAll('button')];
-  filters.hidden = false;
-  for (const button of buttons) {
-    button.addEventListener('click', () => {
-      const topic = button.dataset.topicFilter;
-      for (const item of articles) item.hidden = !!topic && !item.dataset.topics.trim().split(/\s+/).includes(topic);
-      for (const choice of buttons) choice.setAttribute('aria-pressed', String(choice === button));
-      empty.hidden = articles.some(item => !item.hidden);
-    });
-  }
-}
 })();
